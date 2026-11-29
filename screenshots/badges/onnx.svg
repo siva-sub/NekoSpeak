@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="22" viewBox="0 0 152 22" role="img" aria-label="ONNX Runtime: 1.27.0">
+  <title>ONNX Runtime: 1.27.0</title>
+  <rect width="152" height="22" rx="4" fill="#325D80"/>
+  <path d="M4 0H98V22H4Q0 22 0 18V4Q0 0 4 0Z" fill="#364053"/>
+  <g fill="white" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12" text-anchor="middle">
+    <text x="49" y="15">ONNX Runtime</text>
+    <text x="125" y="15">1.27.0</text>
+  </g>
+</svg>
