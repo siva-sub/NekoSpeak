@@ -46,6 +46,10 @@ Optional model packs need a one-time download. Reading, recording and voice crea
 
 [See the full Android screenshot gallery](screenshots/README.md).
 
+## Handset benchmarks
+
+[1.5.7 on a OnePlus: ARM64 vs. universal](https://github.com/siva-sub/NekoSpeak/blob/bab2f4a78c683952e9a2853da5f2bf9d122cd269/docs/benchmarks/oneplus-157-starters/README.md) · [Earlier 24-model catalog measurements](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/docs/benchmarks/handset-catalog/README.md). The 1.5.7 comparison measures three bundled models using the ARM64 runtime in both installers.
+
 ## Build the release
 
 Use the [tagged 1.5.7 source](https://github.com/siva-sub/NekoSpeak/tree/v1.5.7) to build this release, rather than assuming `main` contains the same code.
