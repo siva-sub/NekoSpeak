@@ -1,8 +1,12 @@
+<p align="center">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="128" height="128" alt="NekoSpeak: a white cat with a speech waveform on purple">
+</p>
+
 # NekoSpeak
 
-<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="NekoSpeak app icon" width="96" height="96">
+[![Release: v1.5.7](screenshots/badges/release.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.7) [![Android 8.0 or newer](screenshots/badges/android.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.7) [![Kotlin 2.4.21](screenshots/badges/kotlin.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/gradle/libs.versions.toml) [![ONNX Runtime 1.27.0](screenshots/badges/onnx.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/gradle/libs.versions.toml) [![App code: MIT](screenshots/badges/license.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/LICENSE)
 
-[![GitHub release](https://img.shields.io/github/v/release/siva-sub/NekoSpeak)](https://github.com/siva-sub/NekoSpeak/releases) · Android 8.0+ · On-device text to speech
+[![Download ARM64 APK](screenshots/badges/download.svg)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-arm64.apk)
 
 Read a selection, a book or a document aloud through Android’s text-to-speech service. Speech is generated on the device. The starter voices work offline; additional models and voices require a one-time download. No account or cloud synthesis service is required.
 
@@ -72,11 +76,11 @@ On a OnePlus CPH2663 running Android 16, all **24 speech banks** rendered non-si
 
 ## Screenshots
 
-| Choose a voice | Set the Android speech engine |
-|---|---|
-| <a href="screenshots/voice-selection.png"><img src="screenshots/voice-selection.png" width="240" alt="Voice selection and preview"></a> | <a href="screenshots/android-tts-selection.png"><img src="screenshots/android-tts-selection.png" width="240" alt="Android settings with NekoSpeak selected"></a> |
+| Choose and preview a voice | Set a reading language | Browse Phonon voices |
+|---|---|---|
+| <a href="screenshots/voice-selection.png"><img src="screenshots/voice-selection.png" width="220" alt="Voice selector with a Create or import a voice button"></a> | <a href="screenshots/read-aloud-arabic.png"><img src="screenshots/read-aloud-arabic.png" width="220" alt="Arabic reading-language settings and a suggested Supertonic voice"></a> | <a href="screenshots/phonon-multilingual-voices.png"><img src="screenshots/phonon-multilingual-voices.png" width="220" alt="Phonon voice library filtered to Iker, Spanish (Spain)"></a> |
 
-[View all screenshots: onboarding, downloads, reading languages and voice creation](screenshots/README.md).
+[See the full Android screenshot gallery](screenshots/README.md).
 
 ## How cloning works
 
