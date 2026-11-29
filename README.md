@@ -16,6 +16,8 @@ The universal APK includes both ARM variants; it does not make ARM64-only models
 
 **Updating?** The APK uses the stable v1.4.2 signing certificate. The GitHub v1.5.0 prerelease used a different key. **Do not uninstall to force an update**: doing so can erase downloaded models and local voices. See [upgrade compatibility](docs/upgrade-verification.md).
 
+**What changed in 1.5.8:** Phonon uses preset or previously saved voices; the English model also imports compatible Gradium voice files. Recording-based Phonon enrollment is gone. Opening the update removes the retired encoder without deleting saved voices. Pocket and Reverb still support recording.
+
 ## 🎯 Motivation
 
 This project was born from two key inspirations:
