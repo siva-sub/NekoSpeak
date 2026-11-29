@@ -17,6 +17,8 @@ Reviewed all 23 issue threads again before publishing the development branch. A 
 
 Reports about OmniVoice, general model import, distribution and feature requests retain the individual dispositions below. A supported bank-specific import is not general-purpose sideloading.
 
+**Public evidence replies:** [#14](https://github.com/siva-sub/NekoSpeak/issues/14#issuecomment-7254861536) · [#24](https://github.com/siva-sub/NekoSpeak/issues/24#issuecomment-7254861959) · [#13](https://github.com/siva-sub/NekoSpeak/issues/13#issuecomment-7254862343) · [#5](https://github.com/siva-sub/NekoSpeak/issues/5#issuecomment-7254862687) · [#11](https://github.com/siva-sub/NekoSpeak/issues/11#issuecomment-7254863010). All five stayed open. Other threads had no new test result; their earlier replies are preserved below.
+
 **Clean-source verification:** The committed project files were exported to an empty directory. Android debug packaging succeeded; the core (22), audio (6), data (22) and engines (123) JVM test cases passed with no skips or failures. This did not run Android instrumentation or install anything on a handset.
 
 ## Incoming pull requests
