@@ -1,5 +1,11 @@
 # NekoSpeak release notes
 
+## [1.5.8 — Phonon presets and voice files](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8)
+
+- Removed the Phonon recording encoder and its download option. Opening the updated app removes the retired 1.5.7 encoder file, not your existing voices or speech models. Phonon English retains compatible Gradium voice-file import; both banks retain preset playback.
+- Unavailable Phonon previews report an error instead of speaking with a substitute voice. Saved private voices can be removed individually from their voice cards. Pocket and Reverb recording remain available.
+- Install over stable 1.5.7; do not uninstall or clear app data.
+
 ## [1.5.7 — Android reader and voice selection updates](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.7)
 
 - **Correction:** Phonon recording-based enrollment was withdrawn: it did not reliably reproduce the speaker. Previously published 1.5.7 APKs may still display the retired option; use presets or an existing compatible voice file instead.

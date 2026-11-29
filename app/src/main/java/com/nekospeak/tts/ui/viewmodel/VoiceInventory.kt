@@ -29,7 +29,7 @@ internal class VoiceInventory(private val context: Context, private val voiceDow
 
     private fun loadCatalog(currentModel: String): List<Voice> =
         when {
-            currentModel == PhononLibrary.MULTI -> PhononLibrary.available(context).map{ Voice(it.multiId,it.name,ReaderVoices.voiceIdToLanguageTag(it.multiId),it.gender.replaceFirstChar(Char::uppercase),it.group,modelType=currentModel) }
+            currentModel == PhononLibrary.MULTI -> PhononLibrary.available(context).map{ Voice(it.multiId,it.name,ReaderVoices.voiceIdToLanguageTag(it.multiId),it.gender.replaceFirstChar(Char::uppercase),it.group,modelType=currentModel, isCloned=PhononLibrary.isCustomVoice(it.multiId)) }
             currentModel == "supertonic" -> {
                 val language = SupertonicLocales.locale(PrefsManager.forApp(context).currentVoice).language
                 VoiceDefinitions.SUPERTONIC_VOICES.map { def ->
@@ -56,7 +56,8 @@ internal class VoiceInventory(private val context: Context, private val voiceDow
                 Voice(def.id, def.name, ReaderVoices.voiceIdToLanguageTag(def.id), def.gender, def.region,
                     downloadState = if (ModelRepository.isInstalled(context, currentModel)) DownloadState.Downloaded else DownloadState.NotDownloaded,
                     modelType = currentModel)
-            } + NativeCloneVoices.ids(context,currentModel).map{id->Voice(id,NativeCloneVoices.name(context,currentModel,id) ?: "Custom voice", ReaderVoices.voiceIdToLanguageTag(id),"Unknown","",downloadState=DownloadState.Downloaded,modelType=currentModel)}
+            } + NativeCloneVoices.ids(context,currentModel).map{id->Voice(id,NativeCloneVoices.name(context,currentModel,id) ?: "Custom voice", ReaderVoices.voiceIdToLanguageTag(id),"Unknown","",downloadState=DownloadState.Downloaded,modelType=currentModel,
+                isCloned=currentModel == NativeCloneVoices.REVERB || PhononLibrary.entries.none { it.localId == id })}
             currentModel == "kitten_nano" -> {
                 kittenVoices
             }

@@ -22,6 +22,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
+import com.nekospeak.tts.data.PhononImport
+import com.nekospeak.tts.data.PhononLibrary
 import com.nekospeak.tts.data.PrefsManager
 import com.nekospeak.tts.ui.components.VoiceCard
 import com.nekospeak.tts.ui.viewmodel.Voice
@@ -117,8 +119,8 @@ fun VoicesScreen(
     var deleteTarget by remember { mutableStateOf<Voice?>(null) }
     deleteTarget?.let { target -> AlertDialog(
         onDismissRequest = { deleteTarget = null }, title = { Text("Delete ${target.name}?") },
-        text = { Text("This removes the saved voice from this device. This cannot be undone.") },
-        confirmButton = { TextButton(onClick = { viewModel.deleteClonedVoice(target.id); deleteTarget = null }) { Text("Delete") } },
+        text = { Text("This deletes the app’s saved copy and any language variants of this voice. Your original recording is not deleted. This cannot be undone.") },
+        confirmButton = { TextButton(onClick = { viewModel.deleteClonedVoice(target); deleteTarget = null }) { Text("Delete") } },
         dismissButton = { TextButton(onClick = { deleteTarget = null }) { Text("Cancel") } },
     ) }
 
@@ -190,6 +192,7 @@ fun VoicesScreen(
                                     tts = tts,
                                     text = testText,
                                     voiceId = voiceId,
+                                    modelId = previewModel.takeIf { it == PhononImport.ID || it == PhononLibrary.MULTI },
                                     onFinished = { success ->
                                         if (!success) {
                                             scope.launch {

@@ -7,7 +7,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.*
@@ -93,7 +93,7 @@ fun VoiceCard(
                 }
                 if (voice.isCloned && onDelete != null) {
                     IconButton(onClick = onDelete) {
-                        Icon(Icons.Default.Close, "Delete Voice", tint = MaterialTheme.colorScheme.error)
+                        Icon(Icons.Default.Delete, "Delete ${voice.name}", tint = MaterialTheme.colorScheme.error)
                     }
                 }
             }

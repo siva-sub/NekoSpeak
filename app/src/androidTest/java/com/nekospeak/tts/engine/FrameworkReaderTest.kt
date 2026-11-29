@@ -25,7 +25,7 @@ class FrameworkReaderTest {
     }
 }
 
-internal fun readerWaveSampleRate(engine: String, modelId: String?, text: String = "A red kite in the sky.", timeoutSeconds: Long = 60, voice: String? = null, saveWave: File? = null, frameworkVoice: String? = null, expectedLanguage: String? = null): Int {
+internal fun readerWaveSampleRate(engine: String, modelId: String?, text: String = "A red kite in the sky.", timeoutSeconds: Long = 60, voice: String? = null, saveWave: File? = null, frameworkVoice: String? = null, expectedLanguage: String? = null, expectedError: Int? = null): Int {
     val instrumentation = InstrumentationRegistry.getInstrumentation()
     val context = instrumentation.targetContext
     val latch = CountDownLatch(1)
@@ -56,6 +56,10 @@ internal fun readerWaveSampleRate(engine: String, modelId: String?, text: String
         val args = Bundle().apply { if (modelId != null) putString("$engine.modelId", modelId); if (voice != null) putString("$engine.previewVoice", voice) }
         assertEquals(0, client.synthesizeToFile(text, args, file, token))
         assertTrue("Reader terminal callback", done.await(timeoutSeconds, TimeUnit.SECONDS))
+        if (expectedError != null) {
+            assertEquals("Requested preview must fail instead of substituting a voice", expectedError, terminal.get())
+            return 0
+        }
         assertEquals(0, terminal.get())
         val wav = file.readBytes()
         assertTrue("Nonempty PCM", wav.size > 1000)

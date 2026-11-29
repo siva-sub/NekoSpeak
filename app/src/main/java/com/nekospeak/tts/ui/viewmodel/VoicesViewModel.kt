@@ -403,17 +403,19 @@ class VoicesViewModel(
     /**
      * Delete a cloned voice.
      */
-    fun deleteClonedVoice(voiceId: String) {
+    fun deleteClonedVoice(target: Voice) {
+        if (!target.isCloned) return
         viewModelScope.launch(kotlinx.coroutines.Dispatchers.IO) {
             try {
-                val removed = clones.delete(voiceId)
-                if (!com.nekospeak.tts.data.PocketCloneFiles.exists(context.filesDir,voiceId)) {
-                    val prefs = PrefsManager.forApp(context)
-                    if (prefs.currentModel == "pocket_v1" && prefs.currentVoice == voiceId) {
-                        prefs.currentVoice = "alba"
-                        _uiState.update { it.copy(selectedVoiceId = "alba") }
+                val voiceId = target.id
+                val removed = if (target.modelType == "pocket_v1") {
+                    val ok = clones.delete(voiceId)
+                    if (!com.nekospeak.tts.data.PocketCloneFiles.exists(context.filesDir, voiceId)) {
+                        val prefs = PrefsManager.forApp(context)
+                        if (prefs.currentModel == "pocket_v1" && prefs.currentVoice == voiceId) prefs.currentVoice = "alba"
                     }
-                }
+                    ok
+                } else com.nekospeak.tts.data.NativeCloneVoices.removeSaved(context, target.modelType, voiceId)
                 if (!removed) _uiState.update { it.copy(cloneErrorMessage = "Could not remove all voice files. Please retry.") }
                 loadVoices()
             } catch (e: Exception) {

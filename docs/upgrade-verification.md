@@ -1,5 +1,7 @@
 # Android release upgrade check
 
+**1.5.8 (25) over stable 1.5.7 (24):** All three production APKs passed signature verification with the same stable signer and package ID. The universal APK retains both ARM variants; ARMv7 was checked statically, not on a 32-bit phone. On the OnePlus ARM64 handset, the isolated QA app updated in place from 24 to 25 and launched. With synthetic markers, it removed both named retired encoder files and kept an adjacent file. Preset/import discovery, saved voice removal, and the unavailable-preview regression passed. This was a QA-package upgrade on hardware, not a production-package install.
+
 The 1.5.5 ARM64 candidate (code 22, SHA-256 `0aac62b4061497b254992825e04cebb9ff08c62cbcba6606dabf92b334bdb17b`) has the stable package and signing certificate; the verifier accepted published stable 1.4.2 (16) → 1.5.5 (22). This check is static for this specific APK, not a new live upgrade test.
 
 Do **not** uninstall to get around an “incompatible update”. Uninstalling clears app-private downloads, settings and cloned voices. An APK with the same application ID but a different signing certificate is not an update.

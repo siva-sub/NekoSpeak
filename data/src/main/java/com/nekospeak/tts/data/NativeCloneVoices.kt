@@ -67,11 +67,35 @@ object NativeCloneVoices {
         }
     }
 
+    /** Delete a saved Phonon/Reverb voice and clear only selections that point at it. */
+    fun removeSaved(c: Context, model: String, id: String): Boolean {
+        val aliases = when (model) {
+            PhononLibrary.MULTI -> if (PhononLibrary.customName(c, id) != null) setOf(id) else return false
+            PhononImport.ID, REVERB -> {
+                if (id !in ids(c, model)) return false
+                if (model == REVERB) languages.map { "reverb:${it}_${key(id)}" }.toSet() else setOf(id)
+            }
+            else -> return false
+        }
+        val removed = if (model == PhononLibrary.MULTI) PhononLibrary.removeCustom(c, id) else remove(c, model, id)
+        if (removed) {
+            PrefsManager(c).forgetDeletedVoices(model, aliases)
+            val reader = ReaderPreferences(c)
+            for (lang in reader.languages()) {
+                val choice = reader.preferred(lang) ?: continue
+                if (choice.model == model && choice.voice in aliases) reader.forget(lang)
+            }
+        }
+        return removed
+    }
+
     @Synchronized
     fun remove(c: Context, m: String, id: String): Boolean {
         val folder = folder(c, m, id) ?: return false
-        if (m == PhononImport.ID)
-            File(c.filesDir, "phonon40/voices/${folder.name}.safetensors").delete()
+        if (m == PhononImport.ID) {
+            val linked = File(c.filesDir, "phonon40/voices/${folder.name}.safetensors")
+            if (linked.exists() && !linked.delete()) return false
+        }
         return folder.deleteRecursively()
     }
 

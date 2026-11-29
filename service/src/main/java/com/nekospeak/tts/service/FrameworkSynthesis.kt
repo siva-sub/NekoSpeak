@@ -371,9 +371,16 @@ internal class FrameworkSynthesis(
         // NOTE: For Pocket-TTS, celebrity/cloned voices may not be in availableVoices yet
         // because they are loaded on-demand. We pass the saved voice to the engine and
         // let it handle on-demand loading with its own fallback to alba.
-        val requestedVoice =
-            request.params.getString("${context.packageName}.previewVoice") ?: request.voiceName
+        val previewVoice = request.params.getString("${context.packageName}.previewVoice")
+        val requestedVoice = previewVoice ?: request.voiceName
         val availableVoices = engine.getVoices()
+        // Auditioning a missing Phonon voice must not sound like a successful clone.
+        if (previewVoice != null && (selectedModel == "phonon_40m_en" || selectedModel == "phonon_multi_onnx") &&
+            previewVoice !in availableVoices) {
+            callback.error(TextToSpeech.ERROR_INVALID_REQUEST)
+            callback.done()
+            return
+        }
         rendering = engine
 
         val voiceToUse =

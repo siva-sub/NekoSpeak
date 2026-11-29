@@ -24,7 +24,9 @@ internal fun NativeCloneControls(model: String, voice: String, onSelect: (String
     }
     if (show) NativeCloneDialog(model, onClose = { show = false }, onSelect = onSelect)
     val c = LocalContext.current
-    var deleting by remember { mutableStateOf(false) }
+    var deleting by remember(model, voice) { mutableStateOf(false) }
+    var removalFailed by remember(model, voice) { mutableStateOf(false) }
+    if (removalFailed) Text("Could not remove this voice. Please retry.")
     if (
         (if (model == PhononLibrary.MULTI) PhononLibrary.customName(c, voice)
         else NativeCloneVoices.name(c, model, voice)) != null
@@ -42,9 +44,8 @@ internal fun NativeCloneControls(model: String, voice: String, onSelect: (String
             confirmButton = {
                 TextButton(
                     onClick = {
-                        if (model == PhononLibrary.MULTI) PhononLibrary.removeCustom(c, voice)
-                        else NativeCloneVoices.remove(c, model, voice)
-                        onSelect(SpeechModelDefaults.voice(model))
+                        removalFailed = !NativeCloneVoices.removeSaved(c, model, voice)
+                        if (!removalFailed) onSelect(PrefsManager.forApp(c).currentVoice)
                         deleting = false
                     },
                 ) {

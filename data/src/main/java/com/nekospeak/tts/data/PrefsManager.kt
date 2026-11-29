@@ -15,7 +15,15 @@ class PrefsManager(
         @Volatile private var appInstance: PrefsManager? = null
         /** UI and long-lived app services share one listener for the process. */
         fun forApp(context: Context): PrefsManager = appInstance ?: synchronized(this) {
-            appInstance ?: PrefsManager(context.applicationContext).also { appInstance = it }
+            appInstance ?: PrefsManager(context.applicationContext).also { manager ->
+                // 1.5.7 downloaded this optional encoder separately from speakers and TTS models.
+                val dir = java.io.File(context.filesDir, "phonon_enrollment")
+                java.io.File(dir, "phonon-reference-encoder-v1.onnx").delete()
+                if (context.packageName == "com.nekospeak.tts.handsetqa") {
+                    java.io.File(dir, "independent-trial-v1.onnx").delete()
+                }
+                appInstance = manager
+            }
         }
 
         // Prefer the verified small graph on ARM64. Keep the existing Piper baseline on 32-bit devices.
@@ -98,6 +106,13 @@ class PrefsManager(
         if (model.startsWith("piper_")) edit.putString(LAST_PIPER,model)
         edit.putString(KEY_MODEL, model).putString(KEY_VOICE, voice).putString(voiceKey(model), voice).apply()
         voice
+    }
+
+    internal fun forgetDeletedVoices(model: String, ids: Set<String>) = synchronized(PrefsManager::class.java) {
+        val edit = prefs.edit()
+        if (prefs.getString(voiceKey(model), null) in ids) edit.remove(voiceKey(model))
+        if (currentModel == model && currentVoice in ids) edit.putString(KEY_VOICE, SpeechModelDefaults.voice(model))
+        edit.apply()
     }
 
     fun lastPiperModel(): String = prefs.getString(LAST_PIPER,null)?.takeIf {
