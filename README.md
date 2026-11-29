@@ -34,9 +34,9 @@ Optional model packs need a one-time download. Reading, recording and voice crea
 
 1. In Android’s **Text-to-speech output** settings, select **NekoSpeak** as the preferred engine.
 2. Open **Downloads** for optional models, then **Voices** to choose and preview a speaker.
-3. To create a voice locally, open **Voices → Create or import a voice**. For Phonon, select **Create from a recording**. Once the speech model and encoder are installed, no network connection is needed.
+3. For a recording-based voice, use Pocket or Reverb. For Phonon, choose a preset or import a compatible Gradium voice file in the English model. The experimental Phonon encoder did not reliably reproduce the speaker and is no longer supported.
 
-[Full 1.5.7 guide](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/README.md) · [Supported models and settings](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/docs/model-settings.md) · [Recording and WAV requirements](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/docs/phonon-on-phone.md) · [Screenshots](https://github.com/siva-sub/NekoSpeak/tree/v1.5.7/screenshots)
+[Current user guide](https://github.com/siva-sub/NekoSpeak/blob/fix/all-github-issues/README.md) · [Phonon voice guide](https://github.com/siva-sub/NekoSpeak/blob/fix/all-github-issues/docs/phonon-voice-library.md) · [Screenshots](screenshots/README.md)
 
 ## Screenshots
 
@@ -56,9 +56,9 @@ Use the [tagged 1.5.7 source](https://github.com/siva-sub/NekoSpeak/tree/v1.5.7)
 
 ## Credits & Acknowledgements
 
-Thank you to everyone who contributed models, voices, Android code, documentation, bug reports and device tests. In particular, thanks to the readers who reported missing sentences and broken downloads, and to the OnePlus tester who confirmed offline cloning and explained why longer recordings matter.
+Thank you to everyone who contributed models, voices, Android code, documentation, bug reports and device tests. In particular, thanks to the readers who reported missing sentences and broken downloads, and to the OnePlus tester who tested playback and identified the Phonon speaker-likeness failure.
 
-* Thanks to [Gradium](https://huggingface.co/gradium) for Phonon and the voice catalog, [melser](https://huggingface.co/melser/phonon-40m-multilingual-onnx) for the multilingual ONNX export, and [eustlb](https://huggingface.co/eustlb/pocket-tts-audio-tokenizer) for publishing the Pocket audio encoder. The experimental Pocket-to-Phonon adapter is NekoSpeak’s, not an official Gradium encoder.
+* Thanks to [Gradium](https://huggingface.co/gradium) for Phonon and the voice catalog, [melser](https://huggingface.co/melser/phonon-40m-multilingual-onnx) for the multilingual ONNX export, and [eustlb](https://huggingface.co/eustlb/pocket-tts-audio-tokenizer) for publishing the Pocket audio encoder. The retired Phonon experiment was independent of Gradium.
 
 * Thanks to [Supertone](https://huggingface.co/Supertone/supertonic-3), [sahilmahendrakar](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3), [Sulabh Katiyar](https://huggingface.co/collections/sulabhkatiyar/indic-tiny-tts-models), and the [Mithi team](https://huggingface.co/Oomni) for their speech models; to [Software Mansion AI Labs](https://huggingface.co/software-mansion/Reverb-TTS) for Reverb, and [JRufer](https://huggingface.co/JRufer/Reverb-TTS-GGUF) for its GGUF conversion. See the [model-specific credits and licenses](https://github.com/siva-sub/NekoSpeak/tree/v1.5.7/app/src/main/assets/licenses).
 * Thanks to [guan-tends (#27)](https://github.com/siva-sub/NekoSpeak/pull/27) and [psthi (#26)](https://github.com/siva-sub/NekoSpeak/pull/26) for investigating the Pocket download and installation paths.
