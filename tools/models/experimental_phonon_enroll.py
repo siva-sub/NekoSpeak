@@ -1,7 +1,7 @@
-"""Experimental, offline Phonon voice approximation. No Gradium service or network fallback."""
+"""Historical fixture evaluation helpers, not a supported voice-enrollment tool."""
 import os
 os.environ["HF_HUB_OFFLINE"] = "1"
-import argparse, math
+import  math
 from pathlib import Path
 import numpy as np
 import soundfile as sf
@@ -9,7 +9,6 @@ import torch
 from scipy.signal import resample_poly
 from huggingface_hub import hf_hub_download
 from safetensors.torch import load_file
-from safetensors.numpy import save_file
 from transformers import PocketTTSAudioTokenizerConfig, PocketTTSAudioTokenizerModel
 
 def load_codec():
@@ -50,13 +49,3 @@ def audio(path):
     x,rate=sf.read(path,dtype="float32",always_2d=True); x=x.mean(1); d=math.gcd(rate,24000)
     if not np.isfinite(x).all() or np.sqrt(np.mean(x*x))<1e-4: raise ValueError("Silent or invalid reference")
     return resample_poly(x,24000//d,rate//d) if rate!=24000 else x
-
-def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument("--adapter",type=Path,required=True);ap.add_argument("reference",type=Path);ap.add_argument("output",type=Path);args=ap.parse_args()
-    if args.output.suffix!=".safetensors" or args.output.exists(): ap.error("Choose a new .safetensors output file")
-    clip=audio(args.reference)
-    with np.load(args.adapter,allow_pickle=False) as state: tensor=prompt(state,features(load_codec(),clip))
-    save_file({"speaker_wavs":tensor},args.output,metadata={"model_ext":"ba7a5a45@300","source":"NekoSpeak experimental offline ridge, not a Gradium enrollment"})
-    print("Saved an experimental Phonon voice approximation locally; speaker similarity is not guaranteed.")
-
-if __name__=="__main__": main()

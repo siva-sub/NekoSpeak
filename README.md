@@ -51,13 +51,13 @@ A single selection such as `Upcoming Events (நாட்காட்டி)` ca
 | Supertonic 3 | Optional, 401 MB; 64-bit | Ten presets across 31 languages. Uses the [official FP32 weights](https://huggingface.co/Supertone/supertonic-3); Chinese and Tamil need a different bank. |
 | KittenTTS 2 Nano / Mini | Separate optional English banks | English only in this app. Nano and Mini have different speaker inventories. |
 | Pocket-TTS | Optional | English speech and local voice cloning. Only enroll recordings you have permission to use; a clone does not automatically become multilingual. |
-| Phonon 40M English | Optional, about 75 MB; ARM64 | Default speaker, 37 English presets, Gradium voice-file import, or experimental [on-phone voice creation](docs/phonon-on-phone.md). |
+| Phonon 40M English | Optional, about 75 MB; ARM64 | Default speaker, 37 English presets or a compatible Gradium voice-file import. |
 | Phonon 40M Multilingual ONNX | Optional FP32 CPU model, about 194 MiB | English, French, German, Spanish and Portuguese; five starter speakers and 102 catalog choices in total. [Model, voices and license](docs/phonon-voice-library.md). |
 | Reverb-TTS Q8 | Optional, about 875 MB; ARM64, Android 9+ | Sixteen presets in seven languages, plus local cloning from WAV and matching transcript. CPU generation can be slow; try a short preview before choosing it for a book. |
 
 **Basic offline voice** is a fallback, not another neural bank. Pronunciation components such as Libtashkeel and Misaki BART are not voices. The app no longer offers OmniVoice or MOSS Nano. See the [Mithi, Indic, Reverb and Phonon notes](docs/refactor/models/indic-mithi-reverb.md) and [Supertonic model details](docs/refactor/models/supertonic-3-reader.md) for downloads, limitations and licenses.
 
-**Use your own voice:** Open **Voices → Create or import a voice**. Choose **Pocket** for English recording, **Reverb** for multilingual recording with a transcript, or **Phonon → Create from a recording** to [encode a voice on the phone](docs/phonon-on-phone.md) with the optional experimental encoder. Existing Gradium voice-file import is still available. [Step-by-step instructions](docs/model-voice-cloning.md). In **1.5.7**, Phonon can record or import up to two minutes; shorter samples still work. The handset tests used a short reference, and the two-minute limit was verified separately in automated tests.
+**Use your own voice:** In **Voices → Create or import a voice**, choose **Pocket** for English recording or **Reverb** for multilingual recording with a transcript. Phonon supports [presets and compatible voice files](docs/phonon-voice-library.md), not cloning from a recording. [Voice guide](docs/model-voice-cloning.md).
 
 [Voice and model settings](docs/model-settings.md) · [All guides and test reports](docs/README.md).
 
@@ -86,7 +86,7 @@ On a OnePlus CPH2663 running Android 16, all **24 speech banks** rendered non-si
 
 ## How cloning works
 
-Pocket, Reverb and Phonon can use the same private recorder, **not** the same voice representation. The optional [on-device Phonon encoder](docs/phonon-on-phone.md) turns a recording into a private voice file without uploading it. Its [public model mirror](https://huggingface.co/sivasub987/nekospeak-phonon-offline) requires no login. The [trained adapter](docs/benchmarks/phonon-trained-adapter.md) approximates a voice; speaker identity is not guaranteed.
+Pocket and Reverb accept recordings; each uses its own voice representation. Phonon uses precomputed voices. Its recording-based enrollment experiment was withdrawn because it did not reliably reproduce the speaker.
 
 ```mermaid
 flowchart TD
@@ -94,8 +94,6 @@ flowchart TD
   P --> E[Saved Pocket speaker embedding]
   Mic --> R[Reverb: review exact transcript]
   R --> H[Private WAV and transcript: Higgs encoder at synthesis]
-  Mic --> A[Phonon: optional local encoder and adapter]
-  A --> F
   G[Import authorized Gradium voice file] --> F[Phonon: validate speaker latents or embedding]
   E --> V[Installed model and voice inventory]
   H --> V
@@ -114,9 +112,9 @@ Release signing is optional for local debug builds. To sign a release with your 
 
 ## Credits & Acknowledgements
 
-Thank you to everyone who contributed models, voices, Android code, documentation, bug reports and device tests. In particular, thanks to the readers who reported missing sentences and broken downloads, and to the OnePlus tester who confirmed offline cloning and explained why longer recordings matter.
+Thank you to everyone who contributed models, voices, Android code, documentation, bug reports and device tests. In particular, thanks to the readers who reported missing sentences and broken downloads, and to the OnePlus tester who tested playback and identified the Phonon speaker-likeness failure.
 
-* Thanks to [Gradium](https://huggingface.co/gradium) for Phonon and the voice catalog, [melser](https://huggingface.co/melser/phonon-40m-multilingual-onnx) for the multilingual ONNX export, and [eustlb](https://huggingface.co/eustlb/pocket-tts-audio-tokenizer) for publishing the Pocket audio encoder. The experimental Pocket-to-Phonon adapter is NekoSpeak’s, not an official Gradium encoder.
+* Thanks to [Gradium](https://huggingface.co/gradium) for Phonon and the voice catalog, [melser](https://huggingface.co/melser/phonon-40m-multilingual-onnx) for the multilingual ONNX export, and [eustlb](https://huggingface.co/eustlb/pocket-tts-audio-tokenizer) for publishing the Pocket audio encoder. The retired Phonon experiment was independent of Gradium.
 
 * Thanks to [Supertone](https://huggingface.co/Supertone/supertonic-3), [sahilmahendrakar](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3), [Sulabh Katiyar](https://huggingface.co/collections/sulabhkatiyar/indic-tiny-tts-models), and the [Mithi team](https://huggingface.co/Oomni) for their speech models; to [Software Mansion AI Labs](https://huggingface.co/software-mansion/Reverb-TTS) for Reverb, and [JRufer](https://huggingface.co/JRufer/Reverb-TTS-GGUF) for its GGUF conversion. See the [model-specific credits and licenses](app/src/main/assets/licenses).
 * Thanks to [guan-tends (#27)](https://github.com/siva-sub/NekoSpeak/pull/27) and [psthi (#26)](https://github.com/siva-sub/NekoSpeak/pull/26) for investigating the Pocket download and installation paths.

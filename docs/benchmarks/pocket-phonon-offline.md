@@ -1,6 +1,8 @@
 # Can the Pocket encoder enroll a voice for multilingual Phonon offline?
 
-**Early, untrained experiment.** These results apply to the projections tested here. The later [trained adapter](phonon-trained-adapter.md) is available through the [Android recorder](../phonon-on-phone.md).
+> **Historical experiment, not a supported encoder.** Speaker likeness failed in actual use. For current Phonon options see the [voice library](../phonon-voice-library.md).
+
+**Early, untrained experiment.** These results apply to the projections tested here. The later [trained adapter](phonon-trained-adapter.md) was also [withdrawn from Android](../phonon-on-phone.md).
 
 Three ten-second synthetic recordings (Zoey, Easton and Juniper), no microphone or external service. Different reference and test text. Strict-loaded the actual licensed [`eustlb/pocket-tts-mimi`](https://huggingface.co/eustlb/pocket-tts-mimi) checkpoint in offline mode. Tested the real Phonon core/flow/decoder graphs. Nothing personal was recorded, downloaded or uploaded for this experiment.
 

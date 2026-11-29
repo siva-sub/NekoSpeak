@@ -47,42 +47,18 @@ class CustomVoiceDiscoveryTest {
         error("Not clickable: ${n.text}")
     }
 
-    private fun click(s: String) = click(text(s))
+    private fun click(s: String) {
+        // During a bottom-sheet transition its non-clickable title can have the same text as the launcher.
+        awaitNode("clickable $s") { node ->
+            if (node.text?.toString() != s) false
+            else generateSequence(node) { it.parent }.any { it.isClickable && it.performAction(Node.ACTION_CLICK) }
+        }
+    }
 
     private fun back() {
         inst.uiAutomation.performGlobalAction(
             android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK,
         )
-    }
-
-    @Test
-    fun experimentalRecordingOpensPrivateRecorder() {
-        val c = inst.targetContext
-        require(c.packageName.endsWith(".handsetqa"))
-        org.junit.Assume.assumeTrue(com.nekospeak.tts.data.PhononEncoderPack.ready(c))
-        com.nekospeak.tts.data.PhononTerms.accept(c, com.nekospeak.tts.data.PhononLibrary.MULTI)
-        c.startActivity(
-            Intent(c, MainActivity::class.java)
-                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK),
-        )
-        click("Create or import a voice")
-        click("Create or browse multilingual voices")
-        click("Create from a recording")
-        text("Create a Phonon voice")
-        text("Choose a WAV file")
-        click("Voice language: English")
-        click("Spanish")
-        text("Voice language: Spanish")
-        click("Record a sample")
-        text("Phonon reference · up to 2 minutes")
-        awaitNode("long Spanish reading passage") {
-            it.text?.toString()?.startsWith("El sábado por la mañana") == true &&
-                it.text.length > 230
-        }
-        awaitNode("recorder is ready, not recording") {
-            it.contentDescription?.toString() == "Start Recording"
-        }
-        back()
     }
 
     @Test
@@ -99,14 +75,19 @@ class CustomVoiceDiscoveryTest {
             listOf(
                 "Clone with Pocket",
                 "Clone with Reverb",
-                "Create or import with Phonon",
-                "Create or browse multilingual voices",
+                "Browse or import Phonon voices",
+                "Browse multilingual presets",
             )) {
             click("Create or import a voice")
+            if (method == "Clone with Pocket" && !com.nekospeak.tts.data.ModelRepository.isInstalled(ctx,"pocket_v1")) {
+                text("Get Pocket TTS model")
+                back()
+                continue
+            }
             click(method)
             if (
-                method == "Create or import with Phonon" ||
-                    method == "Create or browse multilingual voices"
+                method == "Browse or import Phonon voices" ||
+                    method == "Browse multilingual presets"
             ) {
                 val marker =
                     awaitNode("terms or voice library") {
@@ -134,14 +115,14 @@ class CustomVoiceDiscoveryTest {
                     text("Exact reference transcript")
                     back()
                 }
-                "Create or import with Phonon" -> {
-                    text("Create from a recording")
+                "Browse or import Phonon voices" -> {
+                    assertFalse(nodes().any { it.text?.toString() == "Create from a recording" })
                     click("Import a .safetensors voice")
                     text("Choose .safetensors file")
                     back()
                 }
                 else -> {
-                    text("Create from a recording")
+                    assertFalse(nodes().any { it.text?.toString() == "Create from a recording" })
                     click("Browse 102 Gradium voices")
                     val input = awaitNode("search") { it.isEditable }
                     assertTrue(

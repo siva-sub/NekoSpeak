@@ -19,7 +19,7 @@ internal fun NativeCloneControls(model: String, voice: String, onSelect: (String
     FilledTonalButton(onClick = { show = true }) {
         Text(
             if (model == NativeCloneVoices.REVERB) "Clone a Reverb voice"
-            else "Create or choose a Phonon voice",
+            else "Choose a Phonon voice",
         )
     }
     if (show) NativeCloneDialog(model, onClose = { show = false }, onSelect = onSelect)
@@ -68,10 +68,6 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
     val scope = rememberCoroutineScope()
     val reverb = model == NativeCloneVoices.REVERB
     var method by remember(model) { mutableStateOf(if (reverb) "record" else "choose") }
-    val enroll = !reverb && method == "record"
-    var lang by remember { mutableStateOf("en") }
-    var selectLanguage by remember { mutableStateOf(false) }
-    var installed by remember { mutableStateOf(PhononEncoderPack.ready(c)) }
     var name by remember { mutableStateOf("") }
     var text by remember { mutableStateOf("") }
     var message by remember { mutableStateOf("") }
@@ -84,21 +80,7 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
         val file = draft
         onDispose { file?.delete() }
     }
-    val prompt =
-        if (!enroll) "The river runs beside the garden. I like the sound of the water."
-        else
-            when (lang) {
-                "es" ->
-                    "El sábado por la mañana abrí la ventana y oí el timbre de una bicicleta. Una vecina me saludó desde la acera y me preguntó si iba al mercado. Caminamos juntos, hablando de la lluvia, del olor a pan recién hecho y de las pequeñas flores amarillas que habían aparecido junto a la puerta del jardín.\n\nAl llegar vimos que el puesto de fruta todavía estaba cerrado. Mientras esperábamos, mi vecina me contó que había aprendido a hacer pan con su abuelo. ¿Qué era lo más difícil? Según ella, tener paciencia y dejar la masa en paz. Cuando por fin abrió el puesto, elegimos unas peras maduras y volvimos a casa por el camino largo."
-                "fr" ->
-                    "Samedi matin, j’ai ouvert la fenêtre et entendu la sonnette d’un vélo dans la rue. Une voisine m’a fait signe et m’a demandé si j’allais au marché. En chemin, nous avons parlé de la pluie, de l’odeur du pain frais et des petites fleurs jaunes qui avaient poussé près du jardin.\n\nAu marché, le marchand de fruits n’avait pas encore ouvert. En attendant, ma voisine m’a raconté comment son grand-père lui avait appris à faire du pain. Quel était le secret ? D’après elle, il fallait surtout de la patience et savoir laisser la pâte tranquille. Nous avons finalement choisi quelques poires mûres et pris le chemin du retour en passant par la rivière."
-                "de" ->
-                    "Am Samstagmorgen öffnete ich das Fenster und hörte eine Fahrradklingel auf der anderen Straßenseite. Eine Nachbarin winkte mir zu und fragte, ob ich auch zum Markt wollte. Unterwegs sprachen wir über den Regen, den Duft von frischem Brot und die kleinen gelben Blumen, die über Nacht neben dem Gartentor aufgeblüht waren.\n\nAuf dem Markt war der Obststand noch geschlossen. Während wir warteten, erzählte mir meine Nachbarin, wie sie von ihrem Großvater das Brotbacken gelernt hatte. Was war daran am schwierigsten? Sie lachte: Man brauche Geduld und müsse den Teig einfach ruhen lassen. Schließlich kauften wir ein paar reife Birnen und gingen am Fluss entlang nach Hause."
-                "pt" ->
-                    "No sábado de manhã, abri a janela e ouvi a campainha de uma bicicleta na rua. Uma vizinha acenou e perguntou se eu ia ao mercado. Fomos juntos, conversando sobre a chuva, o cheiro de pão fresco e as pequenas flores amarelas que tinham aparecido durante a noite ao lado do portão do jardim.\n\nQuando chegámos, a banca de fruta ainda estava fechada. Enquanto esperávamos, a minha vizinha contou como tinha aprendido a fazer pão com o avô. Qual era a parte mais difícil? Ela sorriu e disse que era preciso ter paciência e deixar a massa descansar. Por fim, escolhemos algumas peras maduras e voltámos para casa pelo caminho junto ao rio."
-                else ->
-                    "On Saturday morning, I opened the window and heard a bicycle bell across the street. A neighbor waved and asked if I was heading to the market. We walked together, talking about the rain, the smell of fresh bread, and the little yellow flowers that had appeared overnight beside the garden gate.\n\nAt the market, the fruit stall was still closed. While we waited, my neighbor told me how her grandfather had taught her to bake. What was the hardest part? She laughed and said it was leaving the dough alone long enough to rise. By the time the shutters opened, the sun was out. We chose a few ripe pears and took the long way home by the river."
-            }
+    val prompt = "The river runs beside the garden. I like the sound of the water."
     val pick =
         rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { picked ->
             if (picked != null) {
@@ -115,8 +97,6 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
             com.nekospeak.tts.ui.screens.VoiceRecorderScreen(
                 onBack = { recording = false },
                 prompt = prompt,
-                referenceHeading = if (enroll) "Phonon reference · up to 2 minutes" else null,
-                durationLimitMs = if (enroll) com.nekospeak.tts.engine.phonon.PhononEnrollment.MAX_SECONDS * 1000L else 10_000L,
             ) { id, _ ->
                 val file =
                     com.nekospeak.tts.engine.pocket
@@ -144,8 +124,7 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
             title = { Text(if (multi) "Phonon multilingual voices" else "Phonon English voices") },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Make a voice on this phone or choose a ready-to-use preset.")
-                    Button(onClick = { method = "record" }) { Text("Create from a recording") }
+                    Text("Choose a Gradium preset or use a previously saved voice.")
                     OutlinedButton(onClick = { library = true }) {
                         Text(if (multi) "Browse 102 Gradium voices" else "Browse 37 Gradium voices")
                     }
@@ -159,16 +138,12 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
         )
         return
     }
-    if (enroll && !installed) {
-        PhoneEncoderDownload(onClose = { method = "choose" }, onReady = { installed = true })
-        return
-    }
     AlertDialog(
         onDismissRequest = { if (!busy) onClose() },
         title = {
             Text(
                 if (reverb) "Clone locally with Reverb"
-                else if (enroll) "Create a Phonon voice" else "Import a Gradium voice",
+                else "Import a Gradium voice",
             )
         },
         text = {
@@ -179,50 +154,22 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
                 Text(
                     if (reverb)
                         "Record here or choose a 3–10 second mono 16-bit PCM WAV. Before saving, check the transcript matches exactly what was said."
-                    else if (enroll)
-                        "Experimental · Voice similarity varies. Record clear speech or choose a PCM WAV. Try a minute of clear speech. You can record up to two minutes, read your own words, or stop early. Speech across the recording is encoded on this phone; no transcript or upload."
                     else
                         "Choose a compatible English Gradium .safetensors voice. No file is uploaded.",
                 )
-                if (enroll && multi) {
-                    val languages =
-                        mapOf(
-                            "en" to "English",
-                            "fr" to "French",
-                            "de" to "German",
-                            "pt" to "Portuguese",
-                            "es" to "Spanish",
-                        )
-                    Box {
-                        OutlinedButton(onClick = { selectLanguage = true }) {
-                            Text("Voice language: ${languages[lang]}")
-                        }
-                        DropdownMenu(selectLanguage, { selectLanguage = false }) {
-                            languages.forEach { (key, label) ->
-                                DropdownMenuItem(
-                                    text = { Text(label) },
-                                    onClick = {
-                                        lang = key
-                                        selectLanguage = false
-                                    },
-                                )
-                            }
-                        }
-                    }
-                }
                 Text(
-                    if (reverb || enroll) "1. Add a voice sample"
+                    if (reverb) "1. Add a voice sample"
                     else "1. Choose your Gradium voice file",
                     style = MaterialTheme.typography.titleSmall,
                 )
-                if (reverb || enroll)
+                if (reverb)
                     Button(onClick = { recording = true }, enabled = !busy) {
                         Text("Record a sample")
                     }
                 OutlinedButton(onClick = { pick.launch(arrayOf("*/*")) }, enabled = !busy) {
                     Text(
                         if (uri != null) "Choose a different file"
-                        else if (reverb || enroll) "Choose a WAV file"
+                        else if (reverb) "Choose a WAV file"
                         else "Choose .safetensors file",
                     )
                 }
@@ -271,15 +218,7 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
                         try {
                             val id =
                                 withContext(Dispatchers.IO) {
-                                    if (enroll)
-                                        com.nekospeak.tts.engine.phonon.PhononEnrollment.encode(
-                                            c,
-                                            source,
-                                            name.trim(),
-                                            model,
-                                            lang,
-                                        )
-                                    else NativeCloneVoices.add(c, model, source, name, text)
+                                    NativeCloneVoices.add(c, model, source, name, text)
                                 }
                             onSelect(id)
                             onClose()
@@ -294,8 +233,7 @@ internal fun NativeCloneDialog(model: String, onClose: () -> Unit, onSelect: (St
                 },
             ) {
                 Text(
-                    if (busy && enroll) "Encoding on this phone…"
-                    else if (busy) "Saving…" else if (enroll) "Create and use" else "Save and use",
+                    if (busy) "Saving…" else "Save and use",
                 )
             }
         },

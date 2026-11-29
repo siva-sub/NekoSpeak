@@ -1,6 +1,6 @@
 # Gradium Phonon voice index
 
-These links go directly to the official, pinned voice files. A voice file is about 250 KiB. Use the in-app library to download and verify it, or follow a link to inspect it before importing. **Use the multilingual model for non-English voices.** [Playback and cloning explained](phonon-voice-library.md).
+These links go directly to the official, pinned voice files. A voice file is about 250 KiB. Use the in-app library to download and verify it, or follow a link to inspect it before importing. **Use the multilingual model for non-English voices.** [Using Phonon presets](phonon-voice-library.md).
 
 Source: [Gradium voice catalog and audio previews](https://huggingface.co/gradium/phonon-voices/blob/0ee17205f254b5abc43b266c8a0f215565c352f7/README.md), Apache-2.0.
 

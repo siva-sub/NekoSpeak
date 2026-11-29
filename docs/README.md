@@ -6,7 +6,7 @@ These guides describe [NekoSpeak 1.5.7 for Android](https://github.com/siva-sub/
 |---|---|
 | Set up an Android reader | [Getting started](../README.md#start-reading) · [Android screenshots](../screenshots/README.md) |
 | Pick a language, model or speaker | [Model settings](model-settings.md) · [Per-language reader choices](refactor/models/automatic-read-aloud.md) |
-| Use my own voice | [Compare Pocket, Reverb and Phonon](model-voice-cloning.md) · [Record a Phonon voice](phonon-on-phone.md) |
+| Use my own voice | [Pocket and Reverb recording](model-voice-cloning.md) · [Phonon presets and file import](phonon-voice-library.md) |
 | Find a Phonon preset | [Use the voice library](phonon-voice-library.md) · [Browse all 102 presets](phonon-voices-index.md) |
 
 ## Evidence and development

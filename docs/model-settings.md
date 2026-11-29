@@ -12,8 +12,8 @@
 | Mithi Tiny / Edge / Flash | Pick a named speaker and language; use preview speed. A named speaker is shared across the supported languages of its own bank. |
 | Indic Tiny | Choose the installed language-specific bank and its male/female preset; preview speed. Presets from different banks are not presented as the same person. |
 | Pocket-TTS | Choose a stock voice or a local clone; advanced controls expose generation and buffering options. A clone uses the English Pocket model, not a translation or a new multilingual model. |
-| Phonon English | Use the optional offline encoder to create a voice, import a compatible file, or browse 37 presets. No speed slider. |
-| Phonon Multilingual ONNX | Choose a speaker for the text language. Use one of five starter voices, browse the [102-voice catalog](phonon-voices-index.md), or [create a local voice](phonon-on-phone.md) for one of the five languages. Downloads are optional; installed voices run locally. |
+| Phonon English | Import a compatible Gradium voice file or browse 37 presets. No speed slider. |
+| Phonon Multilingual ONNX | Choose from five starters or browse the [102-voice catalog](phonon-voices-index.md). Installed voices run locally. |
 | Reverb | Choose among its language-specific presets or record or import a WAV and confirm its exact transcript to clone locally. CPU render time can be long; a voice preview is a useful check before reading a chapter. |
 
 Change one setting at a time and preview the same sentence. Extra CPU threads can increase heat or battery use; do not assume that the largest setting is fastest.

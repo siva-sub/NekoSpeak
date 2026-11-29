@@ -1,8 +1,10 @@
 # Offline Phonon enrollment: trained adapter probe
 
-**Scope:** This report measures the desktop adapter. For the Android implementation, see [on-phone enrollment and handset checks](../phonon-on-phone.md).
+> **Historical experiment, not a supported encoder.** Speaker likeness failed in actual use. For current Phonon options see the [voice library](../phonon-voice-library.md).
 
-**Experimental speaker-similarity results.** The fit uses only local synthesis, an authorized cached Pocket audio encoder and 94 public Gradium voice files; the standalone inference command uses only the prefit coefficients and local codec weights. There is no upload, audio retention beyond user-selected files, or preset lookup by speaker name. No microphone recordings from real people were used for validation.
+**Scope:** This report measures the desktop adapter. For the withdrawal notice, see [Phonon enrollment status](../phonon-on-phone.md).
+
+**Experimental speaker-similarity results.** The fit uses only local synthesis, an authorized cached Pocket audio encoder and 94 public Gradium voice files. There is no upload, audio retention beyond user-selected files, or preset lookup by speaker name. No microphone recordings from real people were used for validation.
 
 ## What changed
 
@@ -19,16 +21,6 @@ A single, fixed-regularization ridge regression maps the means and standard devi
 [Per-utterance scores and transcripts](phonon-trained-adapter-results.csv). Six of eight excluded Phonon voices ranked correctly on both sentences. Official controls were for evaluation only; no excluded voice file was used to compute the predicted prompt.
 
 **Stricter transfer test:** For eight synthetic English reference voices from other engines, never generated with a Phonon preset, the whole-prompt adapter matched only **6/16**, with median target cosine 0.310 and median margin −0.051. Only one of eight voices ranked correctly on both sentences. These noncatalog reference clips lasted 2.32–3.42 seconds; this test does not establish performance with longer microphone recordings. Chance rank-one on this closed set is 1/8; two utterances per voice are not independent speakers. [Cross-engine scores](phonon-trained-adapter-transfer.csv).
-
-## Try it privately
-
-Use the experimental local kit on a desktop (tested CPU Python 3.12). Install its dependencies and cache the authorized Pocket checkpoint once. After that, disconnect from the network. Use only your own recording or one you have permission to use. The command refuses to overwrite an existing output.
-
-```sh
-python experimental_phonon_enroll.py --adapter ridge-full.npz your-voice.wav new-voice.safetensors
-```
-
-This desktop command writes a local Phonon-format voice file. It is not a hosted Gradium voice. The 1.5.5 candidate could import such files; the 1.5.7 source also supports creating them directly on the phone. Neither method guarantees speaker identity.
 
 ## Reproduction and credits
 

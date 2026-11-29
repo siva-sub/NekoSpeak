@@ -37,14 +37,14 @@ private val methods =
         VoiceMethod(
             PhononImport.ID,
             "Phonon",
-            "Create an experimental voice from a recording on your phone, import a voice file, or browse 37 English presets.",
-            "Create or import with Phonon",
+            "Browse 37 English presets or import a compatible Gradium voice file.",
+            "Browse or import Phonon voices",
         ),
         VoiceMethod(
             "phonon_multi_onnx",
             "Phonon Multilingual",
-            "Try recording a voice offline or choose from 102 Gradium presets in five languages.",
-            "Create or browse multilingual voices",
+            "Choose from 102 Gradium presets in five languages.",
+            "Browse multilingual presets",
         ),
     )
 
