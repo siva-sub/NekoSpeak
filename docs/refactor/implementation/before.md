@@ -2,7 +2,7 @@
 
 **比较范围：**主机可以分开验证“工厂走哪个构造分支”和“已有采样怎样交给回调”。两者之间的真实模型加载和文本推理须另用 Android 验证；不要把两个主机检查拼成一次真实朗读。
 
-**取样版本：**`fix/all-github-issues`，HEAD `7da75c4c59460899bfca935feb4dd36d20c7d239`，不是干净检出。在新增本页前，`git status --porcelain=v1 -uall | cut -c1-2 | sort | uniq -c` 显示 37 个 `??`、4 个 ` A`、1 个 ` D`、29 个 ` M`；20 个未跟踪文件在 `app/src` 下。`git diff --binary HEAD -- app/src | sha256sum` 的跟踪差异指纹为 `83c312a98b026818d4e453e00d3557c32cdf3e136b4106ae01bd8511c4574e2b`。该指纹不含未跟踪内容。[原工厂](../../../app/src/main/java/com/nekospeak/tts/engine/EngineFactory.kt) SHA-256 `faf83b6ccb41ea5864f4a2498ff5f1b342fab9951bf2ad556bbc4fcd03bf8f1d`；[音色规则](../../../data/src/main/java/com/nekospeak/tts/data/SpeechModelDefaults.kt)（未跟踪）`c5842eb39bdcc18cc06a181bc3055dfcc0f248f6012ebc9753ab000930bbf464`；[偏好](../../../data/src/main/java/com/nekospeak/tts/data/PrefsManager.kt) `770c0055cfc70a1f521da54ef62f90e94182d24b9b39a182d44b958236d15e59`。
+**取样版本：**`fix/all-github-issues`，HEAD `7da75c4c59460899bfca935feb4dd36d20c7d239`，不是干净检出。在新增本页前，`git status --porcelain=v1 -uall | cut -c1-2 | sort | uniq -c` 显示 37 个 `??`、4 个 ` A`、1 个 ` D`、29 个 ` M`；20 个未跟踪文件在 `app/src` 下。`git diff --binary HEAD -- app/src | sha256sum` 的跟踪差异指纹为 `83c312a98b026818d4e453e00d3557c32cdf3e136b4106ae01bd8511c4574e2b`。该指纹不含未跟踪内容。[原工厂](../../../service/src/main/java/com/nekospeak/tts/engine/EngineFactory.kt) SHA-256 `faf83b6ccb41ea5864f4a2498ff5f1b342fab9951bf2ad556bbc4fcd03bf8f1d`；[音色规则](../../../data/src/main/java/com/nekospeak/tts/data/SpeechModelDefaults.kt)（未跟踪）`c5842eb39bdcc18cc06a181bc3055dfcc0f248f6012ebc9753ab000930bbf464`；[偏好](../../../data/src/main/java/com/nekospeak/tts/data/PrefsManager.kt) `770c0055cfc70a1f521da54ef62f90e94182d24b9b39a182d44b958236d15e59`。
 
 ## 同一输入应得到什么
 
@@ -18,7 +18,7 @@
 |kitten_nano|kokoro_v1.0|KokoroEngine|kokoro_v1.0|
 |piper|kokoro_v1.0|PiperEngine:piper|kokoro_v1.0|
 
-[生产输出管线](../../../app/src/main/java/com/nekospeak/tts/engine/SynthesisCallbackPipeline.kt)单独输入 `[-1,0,1]`，22,050 Hz，关闭归一化，接收缓冲 4 字节。应报 `start(22050,2,1)`，再依次收到十六进制 `01800000`、`ff7f`；随后正常结束只报一次 `done`。另一例在同样两块之后 `stop`，再送 `[1]` 返回 false，并且只报 `error`，不报 `done`。未开始就结束的空管线只报 `start`、`done`。各项字符、回调次序、字节和布尔值**零容差**；不比较耗时。此处的 2 是 Android 的 16 位 PCM 编码常量。
+[生产输出管线](../../../service/src/main/java/com/nekospeak/tts/engine/SynthesisCallbackPipeline.kt)单独输入 `[-1,0,1]`，22,050 Hz，关闭归一化，接收缓冲 4 字节。应报 `start(22050,2,1)`，再依次收到十六进制 `01800000`、`ff7f`；随后正常结束只报一次 `done`。另一例在同样两块之后 `stop`，再送 `[1]` 返回 false，并且只报 `error`，不报 `done`。未开始就结束的空管线只报 `start`、`done`。各项字符、回调次序、字节和布尔值**零容差**；不比较耗时。此处的 2 是 Android 的 16 位 PCM 编码常量。
 
 ## 复跑（仓库根目录）
 

@@ -14,7 +14,7 @@
 
 ## 推荐改哪里
 
-让[工厂](../../app/src/main/java/com/nekospeak/tts/engine/EngineFactory.kt#L19-L79)和[音色默认值与兼容规则](../../data/src/main/java/com/nekospeak/tts/data/SpeechModelDefaults.kt#L5-L48)共用一个无副作用的模型识别函数。输入为原始 ID，结果要区分已知模型、携带音色的 Piper ID、废弃的 OmniVoice 和未知 ID。**识别相同不等于处理相同**：未知 ID 在工厂可回落 Kokoro，不代表它能接受 Kokoro 音色；原始 ID 只在现有规则要求时回写。显式 ID 优先于偏好，旧前端名称仍由偏好读取层转换。资产目录只回答要装什么，不创建引擎。
+让[工厂](../../service/src/main/java/com/nekospeak/tts/engine/EngineFactory.kt#L19-L79)和[音色默认值与兼容规则](../../data/src/main/java/com/nekospeak/tts/data/SpeechModelDefaults.kt#L5-L48)共用一个无副作用的模型识别函数。输入为原始 ID，结果要区分已知模型、携带音色的 Piper ID、废弃的 OmniVoice 和未知 ID。**识别相同不等于处理相同**：未知 ID 在工厂可回落 Kokoro，不代表它能接受 Kokoro 音色；原始 ID 只在现有规则要求时回写。显式 ID 优先于偏好，旧前端名称仍由偏好读取层转换。资产目录只回答要装什么，不创建引擎。
 
 保留[引擎接口与输出管线的分工](engine-dependencies.md#L7-L12)：服务负责请求和 Android 回调，引擎负责初始化、文本处理、模型运行、提供自身采样率和响应取消；音频块交给公共管线。不设统一推理父类，避免替 Piper 和 Matcha 决定如何分块；也不做动态插件发现——现有实现由工厂静态创建，安装模型文件与安装可执行代码不是一件事。[现有后端决策](../adr/ADR-006-additive-model-backends.md#L7-L33)要求逐模型验证，不因运行时支持某个文件格式就开放入口。
 

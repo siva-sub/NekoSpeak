@@ -80,7 +80,7 @@ passed. The independent host CPU oracle matches 70,656 samples at 22050 Hz,
 correlation **0.9999999567**, relative RMSE **0.0003343**. This is one English
 fixture, not general intelligibility, GPU, memory or performance certification.
 Evidence: `.cache/model-integration/evidence/matcha-device-test.txt` and
-`matcha-reference.json`. The production catalog/factory remain unchanged. Live device identity: `<device-serial>`, CPH2663, Android 16,
+`matcha-reference.json`. The production catalog/factory remain unchanged. Test device: OnePlus CPH2663, Android 16,
 `ro.soc.model=SM7675` (earlier Snapdragon 8 Elite assumptions were incorrect).
 CPU baseline first; do not transfer SME2 or Pixel-device benchmarks to this phone.
 

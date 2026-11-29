@@ -1,5 +1,7 @@
 # NekoSpeak: Mithi, Indic Tiny, Reverb and Phonon
 
+**Historical handset report (1.5.0 candidate).** For current setup and cloning options, see [model settings](../../model-settings.md) and [voice creation](../../model-voice-cloning.md).
+
 ## What is installable
 
 | App download | Model source | Transfer / device behavior |

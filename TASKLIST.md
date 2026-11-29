@@ -48,7 +48,7 @@ several engines half-migrated.
       semantics, ≥48dp touch targets, all icon buttons labelled
 - Verification: suite green + `lintDebug` has no new a11y errors
 
-## P2 — On-device QA (OnePlus CPH2663, Android 16 — `<device-serial>`)
+## P2 — On-device QA (OnePlus CPH2663, Android 16)
 
 - [x] **P2.1** Install debug build, cold-launch, walk onboarding → Voices → Settings → Audio
 - [x] **P2.2** Test Speech bar: preview speaks through selected stream (Media + Call + speaker toggle)
@@ -139,7 +139,7 @@ All seven requested bundles (including Inflect Nano v2) stay in scope; unchecked
 - [ ] **P8.1 / M0–M1** Pinned artifact integrity, Kotlin ownership/lifetime boundaries,
       LiteRT dependency/ABI verification and pure host tests.
 - [ ] **P8.2 / M2** Matcha full release gate. Seeded CPU synthesis/cancellation/backpressure
-      passed on `<device-serial>`; 70,656 samples match the independent host reference
+      passed on the OnePlus test phone; 70,656 samples match the independent host reference
       (correlation 0.9999999567, relative RMSE 0.0003343). Broader audio/performance
       coverage and release exposure remain pending.
 - [ ] **P8.2b / M2b** Inflect Nano v2 FP32 pipeline and device gate (new requested bundle).
@@ -153,7 +153,7 @@ All seven requested bundles (including Inflect Nano v2) stay in scope; unchecked
 
 ## P9 — Unresolved follow-ups retained
 
-- [x] Fix the actual all-model download failure on `<device-serial>`: relative HF redirects,
+- [x] Fix the actual all-model download failure on the OnePlus test phone: relative HF redirects,
       atomic `.part` promotion, bounded 416 retry, validated resume and small JSON
       acceptance. Production JVM regression: 3 failing tests before, 8 passing after.
       Device: all 7 current catalog models install; all 53 file sizes match upstream.
@@ -171,7 +171,7 @@ All seven requested bundles (including Inflect Nano v2) stay in scope; unchecked
       GB OOV is still RED: language tag `en-gb` is not a voice identifier (`en`).
       Language-property selection fix awaits native rebuild/device check.
 - [x] Verify Piper card redesign (vector icons, wrapping full-width metadata) at
-      320dp width / fontScale 1.5 on `<device-serial>`: both Compose tests pass, selection
+      320dp width / fontScale 1.5 on the OnePlus test phone: both Compose tests pass, selection
       and download callbacks remain separate, progress suppresses duplicate action.
       Screenshot inspected: `.cache/model-integration/evidence/voice-card-large-font.png`;
       run `voice-card-unlocked.txt`. Aligning BOM2025.08.00 also removes the observed

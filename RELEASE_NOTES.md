@@ -1,4 +1,12 @@
-# Unreleased - Kokoro Voice Catalog Expansion
+# NekoSpeak release notes
+
+## 1.5.7 development branch (not a GitHub release)
+
+- [Phonon recording and WAV import](docs/phonon-on-phone.md) accept up to two minutes. Voice creation and playback run on the device after the optional encoder download.
+- [Android reader setup](README.md#start-reading) and [per-model settings](docs/model-settings.md) describe how to choose an installed voice for a reading language.
+- See [test evidence](docs/github-issue-triage.md) for what was verified. Use [GitHub Releases](https://github.com/siva-sub/NekoSpeak/releases) for published APKs and check [upgrade compatibility](docs/upgrade-verification.md) before installing.
+
+## Earlier development notes: Kokoro voice catalog expansion
 
 ## Removed
 
@@ -208,7 +216,7 @@ Drop-in upgrade from v1.4.0. No data migration required.
 
 ## 💡 Upgrade Notes
 
-This is a drop-in upgrade from v1.1.0. No data migration required.
+This note applies only to v1.1.0 → v1.2.0. For later versions, see the [signing and upgrade guide](docs/upgrade-verification.md).
 
 ---
 **Full Changelog**: [v1.1.0...v1.2.0](https://github.com/siva-sub/NekoSpeak/compare/v1.1.0...v1.2.0)

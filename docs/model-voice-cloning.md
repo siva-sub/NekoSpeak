@@ -1,7 +1,5 @@
 # Which models can use a reference voice?
 
-**Android 1.5.6:** [Create a Phonon voice directly on the phone](phonon-on-phone.md) using the optional NekoSpeak experimental encoder. The publisher’s missing official speaker encoder and the older import-only workflow are distinct from this new option.
-
 Open **Voices → Create or import a voice**. You can start here no matter which model is currently selected. If a model is missing, its button opens Downloads filtered to that model. Canceling the chooser does not switch your voice.
 
 | Installed bank | What you can do in NekoSpeak |
@@ -11,6 +9,8 @@ Open **Voices → Create or import a voice**. You can start here no matter which
 | Phonon Multilingual ONNX | **Create from a recording** or browse 102 Gradium presets. When recording, choose a reader language; the optional offline adapter approximates the speaker. |
 | Phonon 40M English | **Create from a recording**, import a compatible Gradium voice file, or browse 37 English presets. |
 | Kokoro, Kitten Nano/Mini, Paradee, Piper, Indic Tiny, Mithi, Supertonic 3 | These installed banks use learned voices, preset IDs or precomputed styles. None has a verified, distributed, local arbitrary-audio-to-voice encoder in this app. Choosing a Mithi speaker in several languages or a Supertonic style is not cloning. The separately named large Kitten model is not the installed Nano/Mini checkpoint. |
+
+Both Phonon banks use the same optional 66.8 MB encoder. [Follow the on-phone steps](phonon-on-phone.md) to record or import up to two minutes of clear speech. No transcript is required.
 
 **What encoder is used?** The app’s optional NekoSpeak adapter learns to turn Pocket audio features into Phonon speaker conditioning; it is not Gradium’s unpublished speaker encoder. Existing Pocket `.bin` states and Reverb references are not interchangeable with Phonon voice files. No hosted cloning API is contacted.
 

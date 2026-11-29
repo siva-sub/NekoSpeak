@@ -1,6 +1,8 @@
 # Offline Phonon enrollment: trained adapter probe
 
-**Status: experimental desktop tooling, not verified Android microphone cloning.** The fit uses only local synthesis, an authorized cached Pocket audio encoder and 94 public Gradium voice files; the standalone inference command uses only the prefit coefficients and local codec weights. There is no upload, audio retention beyond user-selected files, or preset lookup by speaker name. No microphone recordings from real people were used for validation.
+**Scope:** This report measures the desktop adapter. For the Android implementation, see [on-phone enrollment and handset checks](../phonon-on-phone.md).
+
+**Experimental speaker-similarity results.** The fit uses only local synthesis, an authorized cached Pocket audio encoder and 94 public Gradium voice files; the standalone inference command uses only the prefit coefficients and local codec weights. There is no upload, audio retention beyond user-selected files, or preset lookup by speaker name. No microphone recordings from real people were used for validation.
 
 ## What changed
 
@@ -26,7 +28,7 @@ Use the experimental local kit on a desktop (tested CPU Python 3.12). Install it
 python experimental_phonon_enroll.py --adapter ridge-full.npz your-voice.wav new-voice.safetensors
 ```
 
-This outputs a local Phonon-format voice file, not a hosted Gradium voice. The published Android 1.5.5 app has an existing file import in **Voices → Create or import a voice → Import a Phonon voice** for the English bank; the microphone enrollment step above runs on the desktop, not in the app. Do not rely on this for speaker identity.
+This desktop command writes a local Phonon-format voice file. It is not a hosted Gradium voice. The 1.5.5 candidate could import such files; the 1.5.7 source also supports creating them directly on the phone. Neither method guarantees speaker identity.
 
 ## Reproduction and credits
 

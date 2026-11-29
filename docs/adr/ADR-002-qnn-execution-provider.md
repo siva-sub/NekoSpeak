@@ -115,7 +115,7 @@ This requires **re-exporting from PyTorch source**, not just ONNX conversion.
 
 ## Artifacts Cleaned Up
 
-- `/home/siva/Projects/NekoSpeak/qnn_models/` - Removed (contained downloaded ONNX files)
+- `qnn_models/` - Removed (contained downloaded ONNX files)
   - `kokoro/kokoro_82m.onnx`
   - `pocket_originals/flow_lm_main.onnx`
   - `pocket_originals/mimi_decoder_int8.onnx`

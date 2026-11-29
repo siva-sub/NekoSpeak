@@ -72,7 +72,7 @@ The Pocket-TTS model architecture (autoregressive transformer) is not well-suite
 
 ### What Was Done
 
-1. **Verified QNN SDK installed**: v2.42.0 at `/home/siva/SDKs/qairt/qairt/2.42.0.251225`
+1. **Verified QNN SDK installed**: v2.42.0 (build 2.42.0.251225)
 2. **Attempted to import QnnPartitioner**
 
 ### Blocker

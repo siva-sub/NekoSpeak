@@ -6,7 +6,21 @@
 
 Read a selection, a book or a document aloud through Android’s text-to-speech service. Speech is generated on the device. The starter voices work offline; additional models and voices require a one-time download. No account or cloud synthesis service is required.
 
-**Install:** choose an APK from [GitHub Releases](https://github.com/siva-sub/NekoSpeak/releases). Use `arm64-v8a` for a modern ARM64 phone; choose the universal APK if you are unsure. The stable v1.4.2 and the GitHub v1.5.0 prerelease use different signing certificates. **Do not uninstall to force an update**: this can erase models and clones. See [which upgrades Android accepts](docs/upgrade-verification.md). The catalog and settings described below are for this checkout; older published APKs can differ.
+**Install:** choose an APK from [GitHub Releases](https://github.com/siva-sub/NekoSpeak/releases). Use `arm64-v8a` for a modern ARM64 phone; choose the universal APK if you are unsure. The stable v1.4.2 and the GitHub v1.5.0 prerelease use different signing certificates. **Do not uninstall to force an update**: this can erase models and clones. See [which upgrades Android accepts](docs/upgrade-verification.md). **This guide describes the 1.5.7 development branch, not a 1.5.7 GitHub release.**
+
+## 🎯 Motivation
+
+This project was born from two key inspirations:
+
+1. **Accessibility and Custom Voices** - While watching **Ahren Belisle**, a non-verbal stand-up comedian with cerebral palsy who uses a text-to-speech app on his phone to deliver his comedy routines, I was struck by how powerful TTS technology can be as a voice for those who need it. It made me wonder about custom voices and how high-quality, expressive TTS could be a life-changing quality-of-life improvement for many people.
+
+2. **Natural Audiobook Reading** - I wanted to read books from my **MoonReader** app and have them sound somewhat natural without relying on cloud-based services.
+
+The first and foremost consideration was **fully offline functionality** - no internet required, no data sent anywhere, complete privacy.
+
+Optional model packs need a one-time download. Reading, recording and voice creation do not send your text or audio to a server.
+
+> **Future Plans**: Newer models like **Qwen 3-TTS** are very promising, and I plan to experiment with quantized ONNX versions if they become available. The goal is always to maintain offline-first functionality.
 
 ## Start reading
 
@@ -29,7 +43,7 @@ A single selection such as `Upcoming Events (நாட்காட்டி)` ca
 | Supertonic 3 | Optional, 401 MB; 64-bit | Ten presets across 31 languages. Uses the [official FP32 weights](https://huggingface.co/Supertone/supertonic-3); Chinese and Tamil need a different bank. |
 | KittenTTS 2 Nano / Mini | Separate optional English banks | English only in this app. Nano and Mini have different speaker inventories. |
 | Pocket-TTS | Optional | English speech and local voice cloning. Only enroll recordings you have permission to use; a clone does not automatically become multilingual. |
-| Phonon 40M English | Optional, about 75 MB; ARM64 | Default speaker, 37 downloadable English voices, and local Gradium voice-file import. |
+| Phonon 40M English | Optional, about 75 MB; ARM64 | Default speaker, 37 English presets, Gradium voice-file import, or experimental [on-phone voice creation](docs/phonon-on-phone.md). |
 | Phonon 40M Multilingual ONNX | Optional FP32 CPU model, about 194 MiB | English, French, German, Spanish and Portuguese; five starter speakers and 102 catalog choices in total. [Model, voices and license](docs/phonon-voice-library.md). |
 | Reverb-TTS Q8 | Optional, about 875 MB; ARM64, Android 9+ | Sixteen presets in seven languages, plus local cloning from WAV and matching transcript. CPU generation can be slow; try a short preview before choosing it for a book. |
 
@@ -37,15 +51,13 @@ A single selection such as `Upcoming Events (நாட்காட்டி)` ca
 
 **Use your own voice:** Open **Voices → Create or import a voice**. Choose **Pocket** for English recording, **Reverb** for multilingual recording with a transcript, or **Phonon → Create from a recording** to [encode a voice on the phone](docs/phonon-on-phone.md) with the optional experimental encoder. Existing Gradium voice-file import is still available. [Step-by-step instructions](docs/model-voice-cloning.md). In the **1.5.7 source**, Phonon can record or import up to two minutes; shorter samples still work. The handset tests used a short reference, and the two-minute limit was verified separately in automated tests.
 
-[Why some voices had a loud high-pitched ending, and what changed](docs/benchmarks/handset-catalog/audio-tail.md).
-
-**Configuration:** [Model-specific controls and voice selection](docs/model-settings.md).
+[Voice and model settings](docs/model-settings.md) · [All guides and test reports](docs/README.md).
 
 ## Handset benchmark
 
 On a OnePlus CPH2663 running Android 16, all **24 speech banks** rendered non-silent audio. Each case ran three times, then again with bank order reversed. These are medians of the warm runs, not cold startup or Bluetooth playback times. RTF below 1 means synthesis was faster than the generated audio.
 
-| English fixture | Time to first audio | Real-time factor |
+| Model (English unless noted) | Time to first audio | Real-time factor |
 |---|---:|---:|
 | Phonon 40M English | 113 ms | 0.23 |
 | [Phonon 40M Multilingual ONNX](docs/benchmarks/phonon-multilingual-handset.md) | 729–949 ms (language medians) | 0.28–0.34 |
@@ -58,41 +70,11 @@ On a OnePlus CPH2663 running Android 16, all **24 speech banks** rendered non-si
 
 ## Screenshots
 
-These are Android device captures, not mockups. Tap an image to enlarge it. OEM system menus may look different.
-
-| 1 · Onboarding: pick a reading language | 2 · Choose a speaker |
+| Choose a voice | Set the Android speech engine |
 |---|---|
-| <a href="screenshots/onboarding.png"><img src="screenshots/onboarding.png" width="240" alt="Onboarding step one: English reading language and installed models"></a> | <a href="screenshots/onboarding-speaker.png"><img src="screenshots/onboarding-speaker.png" width="240" alt="Onboarding step two: English Reverb speakers"></a> |
+| <a href="screenshots/voice-selection.png"><img src="screenshots/voice-selection.png" width="240" alt="Voice selection and preview"></a> | <a href="screenshots/android-tts-selection.png"><img src="screenshots/android-tts-selection.png" width="240" alt="Android settings with NekoSpeak selected"></a> |
 
-| Voice selection and preview | Settings: current engine and voice |
-|---|---|
-| <a href="screenshots/voice-selection.png"><img src="screenshots/voice-selection.png" width="240" alt="Filter and preview voices in the Voices screen"></a> | <a href="screenshots/settings-overview.png"><img src="screenshots/settings-overview.png" width="240" alt="Speech settings showing the selected Reverb engine and clone controls"></a> |
-
-| Downloads: installed and optional models | Android: set the preferred TTS engine |
-|---|---|
-| <a href="screenshots/voice-downloader.png"><img src="screenshots/voice-downloader.png" width="240" alt="Downloads screen showing installed models and their license information"></a> | <a href="screenshots/android-tts-selection.png"><img src="screenshots/android-tts-selection.png" width="240" alt="Android text-to-speech settings with NekoSpeak as the preferred engine"></a> |
-
-| Select text → Read aloud | Android Accessibility reads the selection |
-|---|---|
-| <a href="screenshots/android-selection-menu.png"><img src="screenshots/android-selection-menu.png" width="240" alt="Selected text with the Android Read aloud action"></a> | <a href="screenshots/system-read-aloud.png"><img src="screenshots/system-read-aloud.png" width="240" alt="Android accessibility playback controls reading the English and Tamil heading"></a> |
-
-| Override one reading language | Compare two speakers before saving |
-|---|---|
-| <a href="screenshots/read-aloud-arabic.png"><img src="screenshots/read-aloud-arabic.png" width="240" alt="Arabic read-aloud recommendation and override"></a> | <a href="screenshots/voice-comparison.png"><img src="screenshots/voice-comparison.png" width="240" alt="Reference audition and candidate voice filters"></a> |
-
-| Choose a cloning method | Pocket: record or import |
-|---|---|
-| <a href="screenshots/custom-voice-chooser.png"><img src="screenshots/custom-voice-chooser.png" width="240" alt="Pocket, Reverb and Phonon actions in the Create or import a voice sheet"></a> | <a href="screenshots/pocket-clone-options.png"><img src="screenshots/pocket-clone-options.png" width="240" alt="Pocket voice cloning choices: record a sample or import a WAV"></a> |
-
-| Phonon: import an existing voice | Reverb: record or choose a sample, then check the words |
-|---|---|
-| <a href="screenshots/phonon-import.png"><img src="screenshots/phonon-import.png" width="240" alt="Phonon Gradium voice-file import with no microphone option"></a> | <a href="screenshots/reverb-clone.png"><img src="screenshots/reverb-clone.png" width="240" alt="Reverb recorder, WAV picker and reference transcript"></a> |
-
-| Shared microphone recorder |
-|---|
-| <a href="screenshots/clone-recorder.png"><img src="screenshots/clone-recorder.png" width="240" alt="Shared recorder showing the Reverb reference passage"></a> |
-
-[See the multilingual Phonon library filtered to Spanish speaker Iker](screenshots/phonon-multilingual-voices.png).
+[View all screenshots: onboarding, downloads, reading languages and voice creation](screenshots/README.md).
 
 ## How cloning works
 
@@ -104,6 +86,8 @@ flowchart TD
   P --> E[Saved Pocket speaker embedding]
   Mic --> R[Reverb: review exact transcript]
   R --> H[Private WAV and transcript: Higgs encoder at synthesis]
+  Mic --> A[Phonon: optional local encoder and adapter]
+  A --> F
   G[Import authorized Gradium voice file] --> F[Phonon: validate speaker latents or embedding]
   E --> V[Installed model and voice inventory]
   H --> V
@@ -119,20 +103,6 @@ flowchart TD
 Open the project in Android Studio with the Android SDK and NDK installed. Build the `app` module. The Android-facing modules include `app`, `service`, `engines`, `data`, `audio` and `core`. See the [technical deep dive](TECHNICAL_DEEP_DIVE.md) and [architecture decisions](docs/adr/).
 
 Release signing is optional for local debug builds. To sign a release with your own key, set `NEKOSPEAK_KEYSTORE`, `NEKOSPEAK_KEY_ALIAS`, `NEKOSPEAK_STORE_PASSWORD` and `NEKOSPEAK_KEY_PASSWORD` outside Git. Do not share a signing key or its credentials.
-
-## 🎯 Motivation
-
-This project was born from two key inspirations:
-
-1. **Accessibility and Custom Voices** - While watching **Ahren Belisle**, a non-verbal stand-up comedian with cerebral palsy who uses a text-to-speech app on his phone to deliver his comedy routines, I was struck by how powerful TTS technology can be as a voice for those who need it. It made me wonder about custom voices and how high-quality, expressive TTS could be a life-changing quality-of-life improvement for many people.
-
-2. **Natural Audiobook Reading** - I wanted to read books from my **MoonReader** app and have them sound somewhat natural without relying on cloud-based services.
-
-The first and foremost consideration was **fully offline functionality** - no internet required, no data sent anywhere, complete privacy.
-
-Optional model packs need a one-time download. Reading, recording and voice creation do not send your text or audio to a server.
-
-> **Future Plans**: Newer models like **Qwen 3-TTS** are very promising, and I plan to experiment with quantized ONNX versions if they become available. The goal is always to maintain offline-first functionality.
 
 ## Credits & Acknowledgements
 

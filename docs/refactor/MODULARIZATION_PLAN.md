@@ -4,7 +4,7 @@
 **Date:** 2026-11-28 (Asia/Singapore).
 **Baseline analyzed:** local branch `fix/all-github-issues` at `7da75c4` plus the dirty working tree (see [1.9](#19-upstream-and-working-tree-state)).
 **Upstream at analysis time:** `origin/main` = `8248728` (v1.5.0 release line), `origin/fix/all-github-issues` = `73673cd`; remote heads unchanged when fetched with `git ls-remote`.
-**Scope:** restructure for modularity without changing observable TTS behavior, model IDs, preference keys, or engine algorithms. Backend work stays governed by [ADR-006](adr/ADR-006-additive-model-backends.md).
+**Scope:** restructure for modularity without changing observable TTS behavior, model IDs, preference keys, or engine algorithms. Backend work stays governed by [ADR-006](../adr/ADR-006-additive-model-backends.md).
 
 ---
 
@@ -210,7 +210,7 @@ Single module means no compile isolation and no enforced dependency direction. 2
 
 Do not throw these away while restructuring:
 
-- `TtsEngine` / `SynthesisRequest` / `TtsAudioSink` is a small, sensible seam; keep it and its suspend boundary ([ADR-006](adr/ADR-006-additive-model-backends.md) ownership rules).
+- `TtsEngine` / `SynthesisRequest` / `TtsAudioSink` is a small, sensible seam; keep it and its suspend boundary ([ADR-006](../adr/ADR-006-additive-model-backends.md) ownership rules).
 - [`SynthesisCallbackPipeline`](../../service/src/main/java/com/nekospeak/tts/engine/SynthesisCallbackPipeline.kt) has a careful callback state machine, PCM-16 contract and range-reporting math - its logic is right, its Android coupling is not.
 - `OnnxRuntimeManager`/`OrtModelLoader` (FN-056) centralize session creation and the ARMv7 SIGBUS mitigation; keep them as the ONNX adapter.
 - `SentenceBuffer`, `DurationEstimator`, `G2pCache`, `DevicePerformanceProfile` are already extracted helpers; reuse them rather than reimplementing.
@@ -218,7 +218,7 @@ Do not throw these away while restructuring:
 
 ### 2.10 Constraint check against the existing decisions
 
-[ADR-006](adr/ADR-006-additive-model-backends.md) already decided most of the target semantics: keep existing ONNX engines, IDs, voice IDs and preferences unchanged; model metadata owns identity, artifacts and capability limits; downloading owns transport only; share only demonstrated duplication; **no universal inference framework**; per-backend release gates. This plan keeps all of that and only revisits one line - ADR-006's *"no broad package shuffle"* - because the maintainer is now explicitly asking for a modularity refactor. Phase 0 should add a short **ADR-007: modularization and dependency direction** that records the target module graph, the behavior-neutral rule, and the per-phase gates. ADR-006 remains the governing decision for backend scope.
+[ADR-006](../adr/ADR-006-additive-model-backends.md) already decided most of the target semantics: keep existing ONNX engines, IDs, voice IDs and preferences unchanged; model metadata owns identity, artifacts and capability limits; downloading owns transport only; share only demonstrated duplication; **no universal inference framework**; per-backend release gates. This plan keeps all of that and only revisits one line - ADR-006's *"no broad package shuffle"* - because the maintainer is now explicitly asking for a modularity refactor. Phase 0 should add a short **ADR-007: modularization and dependency direction** that records the target module graph, the behavior-neutral rule, and the per-phase gates. ADR-006 remains the governing decision for backend scope.
 
 ---
 
@@ -541,7 +541,7 @@ The repository already has the right instincts - evidence before claims, per-tas
 
 ### 5.1 The behavior contract to freeze
 
-From [`docs/refactor/mobile-contract.md`](mobile-contract.md), [`docs/refactor/engine-dependencies.md`](engine-dependencies.md) and [`docs/adr/ADR-006-additive-model-backends.md`](adr/ADR-006-additive-model-backends.md):
+From [`docs/refactor/mobile-contract.md`](mobile-contract.md), [`docs/refactor/engine-dependencies.md`](engine-dependencies.md) and [`docs/adr/ADR-006-additive-model-backends.md`](../adr/ADR-006-additive-model-backends.md):
 
 | Area | Must stay identical |
 |---|---|
@@ -687,7 +687,7 @@ Follow the existing pattern: each phase lands a `docs/refactor/implementation/ph
 | [`docs/refactor/mobile-contract.md`](mobile-contract.md) | behavior contract -> 5.1 freeze list |
 | [`docs/refactor/implementation/before.md`](implementation/before.md) | 10-assertion factory/pipeline harness -> Phase 0.3 |
 | [`docs/refactor/implementation/legacy-device-after.md`](implementation/legacy-device-after.md) | 17 routing cases passing on API 36 emulator -> P1/P3 gate |
-| [`docs/adr/ADR-006-additive-model-backends.md`](adr/ADR-006-additive-model-backends.md) | backend scope, IDs preserved, metadata ownership -> constraints |
+| [`docs/adr/ADR-006-additive-model-backends.md`](../adr/ADR-006-additive-model-backends.md) | backend scope, IDs preserved, metadata ownership -> constraints |
 | [`TASKLIST.md`](../../TASKLIST.md) | red-build history and verification discipline -> Phase 0 gates |
 
 ### D. Vocabulary (from the codebase-design skill)

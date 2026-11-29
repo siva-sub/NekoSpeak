@@ -171,7 +171,7 @@ explicit marker removal. The old unit test asserting that `ˈru`/`ˈen` must be
 removed encoded the wrong contract; it now checks preservation, alongside an
 exact Russian regression.
 
-#### Focused verification (2026-09-23, CPH2663 / Android 16, `<device-serial>`)
+#### Focused verification (2026-09-23, CPH2663 / Android 16)
 
 - `EspeakInitializationTest` alone: **1/1 passed**, missing-data JNI returns and
   valid data can subsequently initialize and phonemize.
@@ -192,7 +192,7 @@ The new fixture generator is `scripts/g2p/gen_entry_point_fixtures.py`, run with
 Re-run each device selection above with:
 
 ```sh
-adb -s <device-serial> shell am instrument -w -r -e class \
+adb -s "$ANDROID_SERIAL" shell am instrument -w -r -e class \
   'com.nekospeak.tts.engine.PhonemizerEntryPointTest#japaneseHanMatchesUpstreamOnFirstCall' \
   com.nekospeak.tts.dev.test/androidx.test.runner.AndroidJUnitRunner
 ```

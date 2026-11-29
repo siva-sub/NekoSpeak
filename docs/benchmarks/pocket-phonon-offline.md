@@ -1,5 +1,7 @@
 # Can the Pocket encoder enroll a voice for multilingual Phonon offline?
 
+**Early, untrained experiment.** These results apply to the projections tested here. The later [trained adapter](phonon-trained-adapter.md) is available through the [Android recorder](../phonon-on-phone.md).
+
 Three ten-second synthetic recordings (Zoey, Easton and Juniper), no microphone or external service. Different reference and test text. Strict-loaded the actual licensed [`eustlb/pocket-tts-mimi`](https://huggingface.co/eustlb/pocket-tts-mimi) checkpoint in offline mode. Tested the real Phonon core/flow/decoder graphs. Nothing personal was recorded, downloaded or uploaded for this experiment.
 
 Pocket encode returned `[1,125,32]`; direct prefill rejected it. Two shape-compatible candidates were serialized as F32 `speaker_wavs` files and read back: (1) Pocket’s own 32→512 `latent_proj`; (2) its 512-channel pre-downsample encoder state averaged over each 16-frame window. Both had valid Phonon `[1,512,125]` shape. Each was tried raw and with per-channel mean/std calibration computed from 95 other public voice presets, explicitly excluding the three reference speakers. No speaker identity was used to select a prior.

@@ -75,7 +75,7 @@ adb -s <serial> pull /sdcard/Android/data/com.nekospeak.tts.dev/files/matcha-dev
 .cache/model-integration/venv/bin/python tools/models/verify_matcha.py --device-wav .cache/model-integration/evidence/matcha-device.wav
 ```
 
-Verified on `<device-serial>` / SM7675: 70,656 samples, correlation 0.9999999567,
+Verified on a OnePlus CPH2663 (SM7675): 70,656 samples, correlation 0.9999999567,
 relative RMSE 0.0003343. The seeded fixture passes; broader audio, hardware
 acceleration, memory and shipping gates remain unchecked in the plan.
 
