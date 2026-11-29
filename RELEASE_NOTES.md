@@ -4,7 +4,7 @@
 
 - [Phonon recording and WAV import](docs/phonon-on-phone.md) accept up to two minutes. Voice creation and playback run on the device after the optional encoder download.
 - [Android reader setup](README.md#start-reading) and [per-model settings](docs/model-settings.md) describe how to choose an installed voice for a reading language.
-- [Download the ARM64 APK](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-arm64.apk). This version does not include a universal or 32-bit APK. Check [upgrade compatibility](docs/upgrade-verification.md) before installing over an older version.
+- Choose one installer: [ARM64 / ARMv8 (`arm64-v8a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-arm64.apk) · [32-bit ARM (`armeabi-v7a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-armeabi-v7a.apk) · [Universal](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-universal.apk). See [upgrade compatibility](docs/upgrade-verification.md) before updating.
 - [Test evidence](docs/github-issue-triage.md) distinguishes physical handset verification from automated tests. The two-minute limit was tested automatically; it is not a guarantee of improved voice similarity.
 
 ## Earlier development notes: Kokoro voice catalog expansion
