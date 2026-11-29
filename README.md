@@ -16,6 +16,8 @@ The universal APK includes both ARM variants; it does not make ARM64-only models
 
 **Updating?** The APK uses the stable v1.4.2 signing certificate. The GitHub v1.5.0 prerelease used a different key. **Do not uninstall to force an update**: doing so can erase downloaded models and local voices. See [upgrade compatibility](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/upgrade-verification.md).
 
+**What changed in 1.5.8:** Phonon uses preset or previously saved voices; the English model also imports compatible Gradium voice files. Recording-based Phonon enrollment is gone. Opening the update removes the retired encoder without deleting saved voices. Pocket and Reverb still support recording.
+
 ## 🎯 Motivation
 
 This project was born from two key inspirations:
@@ -46,13 +48,15 @@ Optional model packs need a one-time download. Reading, recording and voice crea
 
 [See the full Android screenshot gallery](screenshots/README.md).
 
-## Handset benchmarks
+## Release checks and earlier benchmarks
 
-[1.5.7 on a OnePlus: ARM64 vs. universal](https://github.com/siva-sub/NekoSpeak/blob/bab2f4a78c683952e9a2853da5f2bf9d122cd269/docs/benchmarks/oneplus-157-starters/README.md) · [Earlier 24-model catalog measurements](https://github.com/siva-sub/NekoSpeak/blob/v1.5.7/docs/benchmarks/handset-catalog/README.md). The 1.5.7 comparison measures three bundled models using the ARM64 runtime in both installers.
+[1.5.8 upgrade checks](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/upgrade-verification.md): all three release APKs passed signature and version checks. The ARM64 OnePlus also passed an in-place QA update and tests for voice selection, deletion, and preview errors.
+
+For earlier performance measurements, see the [ARM64 vs. universal starter benchmark](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/benchmarks/oneplus-157-starters/README.md) and the [24-model catalog](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/benchmarks/handset-catalog/README.md). These timings were not remeasured for 1.5.8.
 
 ## Build the release
 
-Use the [tagged 1.5.7 source](https://github.com/siva-sub/NekoSpeak/tree/v1.5.7) to build this release, rather than assuming `main` contains the same code.
+Use the [tagged 1.5.8 source](https://github.com/siva-sub/NekoSpeak/tree/v1.5.8) to build this release, rather than assuming `main` contains the same code.
 
 ## Credits & Acknowledgements
 
@@ -60,7 +64,7 @@ Thank you to everyone who contributed models, voices, Android code, documentatio
 
 * Thanks to [Gradium](https://huggingface.co/gradium) for Phonon and the voice catalog, [melser](https://huggingface.co/melser/phonon-40m-multilingual-onnx) for the multilingual ONNX export, and [eustlb](https://huggingface.co/eustlb/pocket-tts-audio-tokenizer) for publishing the Pocket audio encoder. The retired Phonon experiment was independent of Gradium.
 
-* Thanks to [Supertone](https://huggingface.co/Supertone/supertonic-3), [sahilmahendrakar](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3), [Sulabh Katiyar](https://huggingface.co/collections/sulabhkatiyar/indic-tiny-tts-models), and the [Mithi team](https://huggingface.co/Oomni) for their speech models; to [Software Mansion AI Labs](https://huggingface.co/software-mansion/Reverb-TTS) for Reverb, and [JRufer](https://huggingface.co/JRufer/Reverb-TTS-GGUF) for its GGUF conversion. See the [model-specific credits and licenses](https://github.com/siva-sub/NekoSpeak/tree/v1.5.7/app/src/main/assets/licenses).
+* Thanks to [Supertone](https://huggingface.co/Supertone/supertonic-3), [sahilmahendrakar](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3), [Sulabh Katiyar](https://huggingface.co/collections/sulabhkatiyar/indic-tiny-tts-models), and the [Mithi team](https://huggingface.co/Oomni) for their speech models; to [Software Mansion AI Labs](https://huggingface.co/software-mansion/Reverb-TTS) for Reverb, and [JRufer](https://huggingface.co/JRufer/Reverb-TTS-GGUF) for its GGUF conversion. See the [model-specific credits and licenses](https://github.com/siva-sub/NekoSpeak/tree/v1.5.8/app/src/main/assets/licenses).
 * Thanks to [guan-tends (#27)](https://github.com/siva-sub/NekoSpeak/pull/27) and [psthi (#26)](https://github.com/siva-sub/NekoSpeak/pull/26) for investigating the Pocket download and installation paths.
 * **[Pocket-TTS (Original Model)](https://github.com/kyutai-labs/pocket-tts)**
   * Thanks to **Kyutai Labs** for the original Pocket-TTS model and default voices.
