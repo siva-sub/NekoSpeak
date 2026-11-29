@@ -1,5 +1,7 @@
 # Speech bank benchmark — OnePlus CPH2663, Android 16
 
+[1.5.7 follow-up: ARM64 vs. universal on the same OnePlus](../oneplus-157-starters/README.md) — three bundled models, 36 fresh requests. The historical catalog figures below are unchanged.
+
 24 banks, 31 bank/language combinations, two runs in reverse order, three requests per combination per run (186 requests). Isolated QA package on physical ARM64 hardware. All cases required finite, non-silent PCM directly from the registered engine; there was no automatic fallback. Codec, text and voice affect results. This is not a battery or fleet-wide ranking.
 
 **Method.** Engine initialized once per bank/pass. Warm values exclude the first request for each language; intervals are min–max over the four remaining requests. TTFA is time to the first non-silent model buffer, not Android speaker latency. RTF = synthesis wall time / generated audio duration; lower is faster. Initialization is separate and may reuse OS file caches. English uses the same sentence; other languages use native-language fixtures. USB power connected; thermal and battery readings before each bank are in the CSV. No cooling or CPU pinning was imposed.
