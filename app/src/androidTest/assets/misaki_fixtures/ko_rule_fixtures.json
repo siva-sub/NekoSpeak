@@ -1,0 +1,11 @@
+[
+  {"ruleId":"5.1","input":"가져","expectedPronounced":"가저"},
+  {"ruleId":"5.3","input":"희망","expectedPronounced":"히망"},
+  {"ruleId":"10.1","input":"밟다","expectedPronounced":"밥따"},
+  {"ruleId":"11.1","input":"읽고","expectedPronounced":"일꼬"},
+  {"ruleId":"12.4","input":"놓아","expectedPronounced":"노아"},
+  {"ruleId":"13","input":"옷이","expectedPronounced":"오시"},
+  {"ruleId":"14","input":"앉아","expectedPronounced":"안자"},
+  {"ruleId":"16","input":"디귿이","expectedPronounced":"디그시"},
+  {"ruleId":"17","input":"닫히다","expectedPronounced":"다치다"}
+]

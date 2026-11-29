@@ -1,0 +1,7822 @@
+[
+  {
+    "input": "xin chào",
+    "expected": "sin1 caw2"
+  },
+  {
+    "input": "Tôi tên là Nguyễn Văn A.",
+    "expected": "toj1 ten1 la2 ŋwʷiən3 văn1 ɤ̆j1"
+  },
+  {
+    "input": "Việt Nam",
+    "expected": "viət6 nam1"
+  },
+  {
+    "input": "nghiêng người",
+    "expected": "ŋiəŋ1 ŋɯəj2"
+  },
+  {
+    "input": "quyển sách",
+    "expected": "kwiɛn4 ʂatʃ5"
+  },
+  {
+    "input": "giường",
+    "expected": "jɯəŋ2"
+  },
+  {
+    "input": "trường học",
+    "expected": "ʈɯəŋ2 hɔk͡p6"
+  },
+  {
+    "input": "khuyến mãi",
+    "expected": "xwʷiən5 maj3"
+  },
+  {
+    "input": "đường phố",
+    "expected": "dɯəŋ2 fo5"
+  },
+  {
+    "input": "thuyền",
+    "expected": "tʰwʷiən2"
+  },
+  {
+    "input": "khuya",
+    "expected": "xwʷiə1"
+  },
+  {
+    "input": "tuyết",
+    "expected": "twʷiət5"
+  },
+  {
+    "input": "ương",
+    "expected": "ɯəŋ1"
+  },
+  {
+    "input": "hoa",
+    "expected": "hwʷa1"
+  },
+  {
+    "input": "quả",
+    "expected": "kwa4"
+  },
+  {
+    "input": "quốc",
+    "expected": "kwok͡p5"
+  },
+  {
+    "input": "quang",
+    "expected": "kwaŋ1"
+  },
+  {
+    "input": "loắt choắt",
+    "expected": "lwʷăt5 cwʷăt5"
+  },
+  {
+    "input": "ngoằn ngoèo",
+    "expected": "ŋwʷăn2 ŋwew2"
+  },
+  {
+    "input": "đêm khuya",
+    "expected": "dem1 xwʷiə1"
+  },
+  {
+    "input": "ạ ơi",
+    "expected": "a6 ɤj1"
+  },
+  {
+    "input": "ừ",
+    "expected": "ɯ2"
+  },
+  {
+    "input": "à",
+    "expected": "a2"
+  },
+  {
+    "input": "bác",
+    "expected": "bak5"
+  },
+  {
+    "input": "tách",
+    "expected": "tatʃ5"
+  },
+  {
+    "input": "ngạch",
+    "expected": "ŋatʃ6"
+  },
+  {
+    "input": "ếch",
+    "expected": "etʃ5"
+  },
+  {
+    "input": "óc",
+    "expected": "ɔk͡p5"
+  },
+  {
+    "input": "ụp",
+    "expected": "up6"
+  },
+  {
+    "input": "ịt",
+    "expected": "it6"
+  },
+  {
+    "input": "ượt",
+    "expected": "ɯət6"
+  },
+  {
+    "input": "ập",
+    "expected": "ɤ̆p6"
+  },
+  {
+    "input": "ịch",
+    "expected": "itʃ6"
+  },
+  {
+    "input": "TP.HCM",
+    "expected": "tʰɛɲ2 fo5 ho2 ci5 miɲ1"
+  },
+  {
+    "input": "UBND",
+    "expected": "uj4 ban1 ɲɤ̆n1 zɤ̆n1"
+  },
+  {
+    "input": "TV",
+    "expected": "ti1 vi1"
+  },
+  {
+    "input": "VN",
+    "expected": "viət6 nam1"
+  },
+  {
+    "input": "A.I",
+    "expected": "ɤ̆j1 mot6"
+  },
+  {
+    "input": "BLÔK",
+    "expected": "be1 lok͡p1"
+  },
+  {
+    "input": "F.C.",
+    "expected": "ɛp5 ke1 ."
+  },
+  {
+    "input": "GS. Nguyễn",
+    "expected": "jaw5 ʂɯ1 . ŋwʷiən3"
+  },
+  {
+    "input": "ThS. Trần",
+    "expected": "tʰak6 ʂi3 . ʈɤ̆n2"
+  },
+  {
+    "input": "NVIDIA",
+    "expected": "nɤ2 vi1 ziə1"
+  },
+  {
+    "input": "III",
+    "expected": "ba1"
+  },
+  {
+    "input": "IV",
+    "expected": "bon5"
+  },
+  {
+    "input": "XIV",
+    "expected": "mɯəj2 bon5"
+  },
+  {
+    "input": "quý III/2024",
+    "expected": "kwi5 ba1 swʷiət6 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "chương V",
+    "expected": "cɯəŋ1 năm1"
+  },
+  {
+    "input": "LLC",
+    "expected": "lɤ2 lɤ2 ke1"
+  },
+  {
+    "input": "năm 2024",
+    "expected": "năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "1234",
+    "expected": "mot6 ŋin2 haj1 ʈăm1 ba1 mɯəj1 bon5"
+  },
+  {
+    "input": "1.234.567",
+    "expected": "mot6 ʈiəw6 haj1 ʈăm1 ba1 mɯəj1 bon5 ŋin2 năm1 ʈăm1 ʂăw5 mɯəj1 băj4"
+  },
+  {
+    "input": "1 234 567",
+    "expected": "mot6 ʈiəw6 haj1 ʈăm1 ba1 mɯəj1 bon5 ŋin2 năm1 ʈăm1 ʂăw5 mɯəj1 băj4"
+  },
+  {
+    "input": "12,5",
+    "expected": "mot6 ʈăm1 haj1 mɯəj1 lăm1"
+  },
+  {
+    "input": "-10",
+    "expected": "mɯəj2"
+  },
+  {
+    "input": "thứ 1",
+    "expected": "tʰɯ5 ɲɤ̆t5"
+  },
+  {
+    "input": "thứ 4",
+    "expected": "tʰɯ5 tɯ1"
+  },
+  {
+    "input": "hạng 2",
+    "expected": "haŋ6 haj1"
+  },
+  {
+    "input": "3x4",
+    "expected": "ba1 ɲɤ̆n1 bon5"
+  },
+  {
+    "input": "3 x 4",
+    "expected": "ba1 ɲɤ̆n1 bon5"
+  },
+  {
+    "input": "từ 3-5",
+    "expected": "tɯ2 ba1 năm1"
+  },
+  {
+    "input": "từ 10 đến 20",
+    "expected": "tɯ2 mɯəj2 den5 haj1 mɯəj1"
+  },
+  {
+    "input": "SĐT 0912345678",
+    "expected": "ʂo5 diən6 tʰwaj6 xoŋ͡m1 cin5 mot6 haj1 ba1 bon5 năm1 ʂăw5 băj4 tam5"
+  },
+  {
+    "input": "03-12345678",
+    "expected": "ba1 ŋin2 mot6 ʈăm1 haj1 mɯəj1 ba1 [4] năm1 ŋin2 ʂăw5 ʈăm1 băj4 mɯəj1 tam5"
+  },
+  {
+    "input": "+84912345678",
+    "expected": "koŋ͡m6 tam5 bon5 cin5 mot6 haj1 ba1 bon5 năm1 ʂăw5 băj4 tam5"
+  },
+  {
+    "input": "00843912345678",
+    "expected": "xoŋ͡m1 xoŋ͡m1 tam5 bon5 ba1 cin5 mot6 haj1 ba1 bon5 năm1 ʂăw5 băj4 tam5"
+  },
+  {
+    "input": "15%",
+    "expected": "mɯəj2 lăm1 fɤ̆n2 ʈăm1"
+  },
+  {
+    "input": "5%",
+    "expected": "năm1 fɤ̆n2 ʈăm1"
+  },
+  {
+    "input": "20kg",
+    "expected": "haj1 mɯəj1 ki1 lo1 ɣam1"
+  },
+  {
+    "input": "5km",
+    "expected": "năm1 ki1 lo1 mɛt5"
+  },
+  {
+    "input": "3,5m",
+    "expected": "ba1 mɯəj1 lăm1 mɛt5"
+  },
+  {
+    "input": "100$",
+    "expected": "mot6 ʈăm1 do1 la1"
+  },
+  {
+    "input": "50€",
+    "expected": "năm1 mɯəj1 e1 ʐo1"
+  },
+  {
+    "input": "20₫",
+    "expected": "haj1 mɯəj1 doŋ͡m2"
+  },
+  {
+    "input": "3x",
+    "expected": "ba1 it5"
+  },
+  {
+    "input": "1s",
+    "expected": "mot6 jɤ̆j1"
+  },
+  {
+    "input": "2h",
+    "expected": "haj1 jɤ2"
+  },
+  {
+    "input": "10GB",
+    "expected": "mɯəj2 zi1 ɣa1 baj1"
+  },
+  {
+    "input": "5m2",
+    "expected": "năm1 mɛt5 vuəŋ1"
+  },
+  {
+    "input": "3m3",
+    "expected": "ba1 mɛt5 xoj5"
+  },
+  {
+    "input": "&",
+    "expected": "va2"
+  },
+  {
+    "input": "@",
+    "expected": "ɤ̆j1 kɔŋ͡m2"
+  },
+  {
+    "input": "a+b",
+    "expected": "ɤ̆j1 koŋ͡m6 be1"
+  },
+  {
+    "input": "a//b",
+    "expected": "ɤ̆j1 swʷiət6 be1"
+  },
+  {
+    "input": "12/04/2024",
+    "expected": "ŋăj2 mɯəj2 haj1 tʰaŋ5 tɯ1 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "ngày 15/4/2026",
+    "expected": "ŋăj2 mɯəj2 lăm1 tʰaŋ5 tɯ1 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 ʂăw5"
+  },
+  {
+    "input": "1/2/2000",
+    "expected": "ŋăj2 mot6 tʰaŋ5 haj1 năm1 haj1 ŋin2"
+  },
+  {
+    "input": "32/13/2020",
+    "expected": "ba1 mɯəj1 haj1 swʷiət6 mɯəj2 ba1 swʷiət6 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1"
+  },
+  {
+    "input": "05-06-1999",
+    "expected": "năm1 ʂăw5 ŋin2 mot6 ʈăm1 cin5 mɯəj1 cin5 [9]"
+  },
+  {
+    "input": "20.08.2014",
+    "expected": "ŋăj2 haj1 mɯəj1 tʰaŋ5 tam5 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 mɯəj2 bon5"
+  },
+  {
+    "input": "2014/08/20",
+    "expected": "haj1 ŋin2 xoŋ͡m1 ʈăm1 mɯəj2 bon5 swʷiət6 tam5 swʷiət6 haj1 mɯəj1"
+  },
+  {
+    "input": "tháng 4/2024",
+    "expected": "tʰaŋ5 tɯ1 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "4/2024",
+    "expected": "tʰaŋ5 tɯ1 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "ngày 3-5/4/2024",
+    "expected": "ŋăj2 ba1 ŋăj2 năm1 tʰaŋ5 tɯ1 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "tháng 4-6/2024",
+    "expected": "tʰaŋ5 tɯ1 tʰaŋ5 ʂăw5 năm1 haj1 ŋin2 xoŋ͡m1 ʈăm1 haj1 mɯəj1 bon5"
+  },
+  {
+    "input": "8:30",
+    "expected": "tam5 jɤ2 ba1 mɯəj1 fut5"
+  },
+  {
+    "input": "08:03:05",
+    "expected": "tam5 jɤ2 ba1 fut5 năm1 jɤ̆j1"
+  },
+  {
+    "input": "12h30",
+    "expected": "mɯəj2 haj1 jɤ2 ba1 mɯəj1 fut5"
+  },
+  {
+    "input": "8g30p",
+    "expected": "tam5 jɤ2 ba1 mɯəj1 fut5"
+  },
+  {
+    "input": "10:20:50",
+    "expected": "mɯəj2 jɤ2 haj1 mɯəj1 fut5 năm1 mɯəj1 jɤ̆j1"
+  },
+  {
+    "input": "25:99",
+    "expected": "haj1 mɯəj1 lăm1 haj1 cɤ̆m5 cin5 mɯəj1 cin5"
+  },
+  {
+    "input": "v.v",
+    "expected": "vɤ̆n1 vɤ̆n1 ."
+  },
+  {
+    "input": "v/v kế hoạch",
+    "expected": "ve2 viək6 ke5 hwʷatʃ6"
+  },
+  {
+    "input": "đ/c",
+    "expected": "diə6 ci4"
+  },
+  {
+    "input": "k/g",
+    "expected": "kiɲ5 ɣɯj4"
+  },
+  {
+    "input": "ko bit",
+    "expected": "xoŋ͡m1 biət5"
+  },
+  {
+    "input": "bit",
+    "expected": "biət5"
+  },
+  {
+    "input": "bik",
+    "expected": "biət5"
+  },
+  {
+    "input": "môtô",
+    "expected": "mo1 to1"
+  },
+  {
+    "input": "ôtô",
+    "expected": "o1 to1"
+  },
+  {
+    "input": "youtube",
+    "expected": "zu1 tup5"
+  },
+  {
+    "input": "facebook",
+    "expected": "fɤ̆j1 buk͡p5"
+  },
+  {
+    "input": "tiktok",
+    "expected": "tik5 tɔt5"
+  },
+  {
+    "input": "covid",
+    "expected": "ko1 vit5"
+  },
+  {
+    "input": "coronavirus",
+    "expected": "ko1 ʐo1 na1 vaj1 ʐɤt5"
+  },
+  {
+    "input": "sars-cov",
+    "expected": "ʂa1 ʐɤ2 ʂɤ2 kɔ1 vi1"
+  },
+  {
+    "input": "chữ a",
+    "expected": "cɯ3 ɤ̆j1"
+  },
+  {
+    "input": "chữ b",
+    "expected": "cɯ3 be1"
+  },
+  {
+    "input": "kí tự z",
+    "expected": "ki5 tɯ6 zɛt5"
+  },
+  {
+    "input": "ký tự đ",
+    "expected": "ki5 tɯ6 doŋ͡m2"
+  },
+  {
+    "input": "chữ cái m",
+    "expected": "cɯ3 kaj5 ɛm1 mɤ2"
+  },
+  {
+    "input": "Xin chào, thế giới!",
+    "expected": "sin1 caw2 , tʰe5 jɤj5 !"
+  },
+  {
+    "input": "“trích dẫn”",
+    "expected": "\" ʈitʃ5 zɤ̆n3 \""
+  },
+  {
+    "input": "(ngoặc)",
+    "expected": "( ŋwʷăk6 )"
+  },
+  {
+    "input": "[mở]",
+    "expected": "( mɤ4 )"
+  },
+  {
+    "input": "{nhọn}",
+    "expected": "( ɲɔn6 )"
+  },
+  {
+    "input": "dấu–gạch",
+    "expected": "zɤ̆w5 – ɣatʃ6"
+  },
+  {
+    "input": "a-b_c",
+    "expected": "ɤ̆j1 be1 se1"
+  },
+  {
+    "input": "Neko[/nɛko/]",
+    "expected": "nɛ1 kɔ1 ( ʈen1 [nɛko] ʈen1 )"
+  },
+  {
+    "input": "[Kokoro](/kokoɽo/) là tốt",
+    "expected": "kokoɽo la2 tot5"
+  },
+  {
+    "input": "nhà_xe",
+    "expected": "ɲa2 sɛ1"
+  },
+  {
+    "input": "điện-thoại",
+    "expected": "diən6 tʰwaj6"
+  },
+  {
+    "input": "hello world",
+    "expected": "hɛ1 lɤ2 lɔ1 wɔ1 ʐɤ2 lɤ2 ze1"
+  },
+  {
+    "input": "python",
+    "expected": "pi1 tʰɔn1"
+  },
+  {
+    "input": "dr. nguyễn",
+    "expected": "ze1 ʐɤ2 . ŋwʷiən3"
+  },
+  {
+    "input": "Q.1",
+    "expected": "kiw1 mot6"
+  },
+  {
+    "input": "a",
+    "expected": "ɤ̆j1"
+  },
+  {
+    "input": "ha",
+    "expected": "hɛk5 ta1"
+  },
+  {
+    "input": "á",
+    "expected": "a5"
+  },
+  {
+    "input": "há",
+    "expected": "ha5"
+  },
+  {
+    "input": "hà",
+    "expected": "ha2"
+  },
+  {
+    "input": "ả",
+    "expected": "a4"
+  },
+  {
+    "input": "hả",
+    "expected": "ha4"
+  },
+  {
+    "input": "ã",
+    "expected": "a3"
+  },
+  {
+    "input": "hã",
+    "expected": "ha3"
+  },
+  {
+    "input": "ạ",
+    "expected": "a6"
+  },
+  {
+    "input": "hạ",
+    "expected": "ha6"
+  },
+  {
+    "input": "â",
+    "expected": "ɤ̆1"
+  },
+  {
+    "input": "hâ",
+    "expected": "hɤ̆1"
+  },
+  {
+    "input": "ấ",
+    "expected": "ɤ̆5"
+  },
+  {
+    "input": "hấ",
+    "expected": "hɤ̆5"
+  },
+  {
+    "input": "ầ",
+    "expected": "ɤ̆2"
+  },
+  {
+    "input": "hầ",
+    "expected": "hɤ̆2"
+  },
+  {
+    "input": "ẩ",
+    "expected": "ɤ̆4"
+  },
+  {
+    "input": "hẩ",
+    "expected": "hɤ̆4"
+  },
+  {
+    "input": "ẫ",
+    "expected": "ɤ̆3"
+  },
+  {
+    "input": "hẫ",
+    "expected": "hɤ̆3"
+  },
+  {
+    "input": "ậ",
+    "expected": "ɤ̆6"
+  },
+  {
+    "input": "hậ",
+    "expected": "hɤ̆6"
+  },
+  {
+    "input": "ă",
+    "expected": "ă1"
+  },
+  {
+    "input": "hă",
+    "expected": "hă1"
+  },
+  {
+    "input": "ắ",
+    "expected": "ă5"
+  },
+  {
+    "input": "hắ",
+    "expected": "hă5"
+  },
+  {
+    "input": "ằ",
+    "expected": "ă2"
+  },
+  {
+    "input": "hằ",
+    "expected": "hă2"
+  },
+  {
+    "input": "ẳ",
+    "expected": "ă4"
+  },
+  {
+    "input": "hẳ",
+    "expected": "hă4"
+  },
+  {
+    "input": "ẵ",
+    "expected": "ă3"
+  },
+  {
+    "input": "hẵ",
+    "expected": "hă3"
+  },
+  {
+    "input": "ặ",
+    "expected": "ă6"
+  },
+  {
+    "input": "hặ",
+    "expected": "hă6"
+  },
+  {
+    "input": "e",
+    "expected": "ɛ1"
+  },
+  {
+    "input": "he",
+    "expected": "hɛ1"
+  },
+  {
+    "input": "é",
+    "expected": "ɛ5"
+  },
+  {
+    "input": "hé",
+    "expected": "hɛ5"
+  },
+  {
+    "input": "è",
+    "expected": "ɛ2"
+  },
+  {
+    "input": "hè",
+    "expected": "hɛ2"
+  },
+  {
+    "input": "ẻ",
+    "expected": "ɛ4"
+  },
+  {
+    "input": "hẻ",
+    "expected": "hɛ4"
+  },
+  {
+    "input": "ẽ",
+    "expected": "ɛ3"
+  },
+  {
+    "input": "hẽ",
+    "expected": "hɛ3"
+  },
+  {
+    "input": "ẹ",
+    "expected": "ɛ6"
+  },
+  {
+    "input": "hẹ",
+    "expected": "hɛ6"
+  },
+  {
+    "input": "ê",
+    "expected": "e1"
+  },
+  {
+    "input": "hê",
+    "expected": "he1"
+  },
+  {
+    "input": "ế",
+    "expected": "e5"
+  },
+  {
+    "input": "hế",
+    "expected": "he5"
+  },
+  {
+    "input": "ề",
+    "expected": "e2"
+  },
+  {
+    "input": "hề",
+    "expected": "he2"
+  },
+  {
+    "input": "ể",
+    "expected": "e4"
+  },
+  {
+    "input": "hể",
+    "expected": "he4"
+  },
+  {
+    "input": "ễ",
+    "expected": "e3"
+  },
+  {
+    "input": "hễ",
+    "expected": "he3"
+  },
+  {
+    "input": "ệ",
+    "expected": "e6"
+  },
+  {
+    "input": "hệ",
+    "expected": "he6"
+  },
+  {
+    "input": "i",
+    "expected": "aj1"
+  },
+  {
+    "input": "hi",
+    "expected": "hi1"
+  },
+  {
+    "input": "í",
+    "expected": "i5"
+  },
+  {
+    "input": "hí",
+    "expected": "hi5"
+  },
+  {
+    "input": "ì",
+    "expected": "i2"
+  },
+  {
+    "input": "hì",
+    "expected": "hi2"
+  },
+  {
+    "input": "ỉ",
+    "expected": "i4"
+  },
+  {
+    "input": "hỉ",
+    "expected": "hi4"
+  },
+  {
+    "input": "ĩ",
+    "expected": "i3"
+  },
+  {
+    "input": "hĩ",
+    "expected": "hi3"
+  },
+  {
+    "input": "ị",
+    "expected": "i6"
+  },
+  {
+    "input": "hị",
+    "expected": "hi6"
+  },
+  {
+    "input": "o",
+    "expected": "o1"
+  },
+  {
+    "input": "ho",
+    "expected": "hɔ1"
+  },
+  {
+    "input": "ó",
+    "expected": "ɔ5"
+  },
+  {
+    "input": "hó",
+    "expected": "hɔ5"
+  },
+  {
+    "input": "ò",
+    "expected": "ɔ2"
+  },
+  {
+    "input": "hò",
+    "expected": "hɔ2"
+  },
+  {
+    "input": "ỏ",
+    "expected": "ɔ4"
+  },
+  {
+    "input": "hỏ",
+    "expected": "hɔ4"
+  },
+  {
+    "input": "õ",
+    "expected": "ɔ3"
+  },
+  {
+    "input": "hõ",
+    "expected": "hɔ3"
+  },
+  {
+    "input": "ọ",
+    "expected": "ɔ6"
+  },
+  {
+    "input": "họ",
+    "expected": "hɔ6"
+  },
+  {
+    "input": "ô",
+    "expected": "o1"
+  },
+  {
+    "input": "hô",
+    "expected": "ho1"
+  },
+  {
+    "input": "ố",
+    "expected": "o5"
+  },
+  {
+    "input": "hố",
+    "expected": "ho5"
+  },
+  {
+    "input": "ồ",
+    "expected": "o2"
+  },
+  {
+    "input": "hồ",
+    "expected": "ho2"
+  },
+  {
+    "input": "ổ",
+    "expected": "o4"
+  },
+  {
+    "input": "hổ",
+    "expected": "ho4"
+  },
+  {
+    "input": "ỗ",
+    "expected": "o3"
+  },
+  {
+    "input": "hỗ",
+    "expected": "ho3"
+  },
+  {
+    "input": "ộ",
+    "expected": "o6"
+  },
+  {
+    "input": "hộ",
+    "expected": "ho6"
+  },
+  {
+    "input": "ơ",
+    "expected": "ɤ1"
+  },
+  {
+    "input": "hơ",
+    "expected": "hɤ1"
+  },
+  {
+    "input": "ớ",
+    "expected": "ɤ5"
+  },
+  {
+    "input": "hớ",
+    "expected": "hɤ5"
+  },
+  {
+    "input": "ờ",
+    "expected": "ɤ2"
+  },
+  {
+    "input": "hờ",
+    "expected": "hɤ2"
+  },
+  {
+    "input": "ở",
+    "expected": "ɤ4"
+  },
+  {
+    "input": "hở",
+    "expected": "hɤ4"
+  },
+  {
+    "input": "ỡ",
+    "expected": "ɤ3"
+  },
+  {
+    "input": "hỡ",
+    "expected": "hɤ3"
+  },
+  {
+    "input": "ợ",
+    "expected": "ɤ6"
+  },
+  {
+    "input": "hợ",
+    "expected": "hɤ6"
+  },
+  {
+    "input": "u",
+    "expected": "u1"
+  },
+  {
+    "input": "hu",
+    "expected": "hu1"
+  },
+  {
+    "input": "ú",
+    "expected": "u5"
+  },
+  {
+    "input": "hú",
+    "expected": "hu5"
+  },
+  {
+    "input": "ù",
+    "expected": "u2"
+  },
+  {
+    "input": "hù",
+    "expected": "hu2"
+  },
+  {
+    "input": "ủ",
+    "expected": "u4"
+  },
+  {
+    "input": "hủ",
+    "expected": "hu4"
+  },
+  {
+    "input": "ũ",
+    "expected": "u3"
+  },
+  {
+    "input": "hũ",
+    "expected": "hu3"
+  },
+  {
+    "input": "ụ",
+    "expected": "u6"
+  },
+  {
+    "input": "hụ",
+    "expected": "hu6"
+  },
+  {
+    "input": "ư",
+    "expected": "ɯ1"
+  },
+  {
+    "input": "hư",
+    "expected": "hɯ1"
+  },
+  {
+    "input": "ứ",
+    "expected": "ɯ5"
+  },
+  {
+    "input": "hứ",
+    "expected": "hɯ5"
+  },
+  {
+    "input": "hừ",
+    "expected": "hɯ2"
+  },
+  {
+    "input": "ử",
+    "expected": "ɯ4"
+  },
+  {
+    "input": "hử",
+    "expected": "hɯ4"
+  },
+  {
+    "input": "ữ",
+    "expected": "ɯ3"
+  },
+  {
+    "input": "hữ",
+    "expected": "hɯ3"
+  },
+  {
+    "input": "ự",
+    "expected": "ɯ6"
+  },
+  {
+    "input": "hự",
+    "expected": "hɯ6"
+  },
+  {
+    "input": "y",
+    "expected": "i1"
+  },
+  {
+    "input": "hy",
+    "expected": "hi1"
+  },
+  {
+    "input": "ý",
+    "expected": "i5"
+  },
+  {
+    "input": "hý",
+    "expected": "hi5"
+  },
+  {
+    "input": "ỳ",
+    "expected": "i2"
+  },
+  {
+    "input": "hỳ",
+    "expected": "hi2"
+  },
+  {
+    "input": "ỷ",
+    "expected": "i4"
+  },
+  {
+    "input": "hỷ",
+    "expected": "hi4"
+  },
+  {
+    "input": "ỹ",
+    "expected": "i3"
+  },
+  {
+    "input": "hỹ",
+    "expected": "hi3"
+  },
+  {
+    "input": "ỵ",
+    "expected": "i6"
+  },
+  {
+    "input": "hỵ",
+    "expected": "hi6"
+  },
+  {
+    "input": "eo",
+    "expected": "eo1"
+  },
+  {
+    "input": "heo",
+    "expected": "heo1"
+  },
+  {
+    "input": "éo",
+    "expected": "eo5"
+  },
+  {
+    "input": "héo",
+    "expected": "heo5"
+  },
+  {
+    "input": "èo",
+    "expected": "eo2"
+  },
+  {
+    "input": "hèo",
+    "expected": "heo2"
+  },
+  {
+    "input": "ẻo",
+    "expected": "eo4"
+  },
+  {
+    "input": "hẻo",
+    "expected": "heo4"
+  },
+  {
+    "input": "ẽo",
+    "expected": "eo3"
+  },
+  {
+    "input": "hẽo",
+    "expected": "heo3"
+  },
+  {
+    "input": "ẹo",
+    "expected": "eo6"
+  },
+  {
+    "input": "hẹo",
+    "expected": "heo6"
+  },
+  {
+    "input": "êu",
+    "expected": "ɛu1"
+  },
+  {
+    "input": "hêu",
+    "expected": "hɛu1"
+  },
+  {
+    "input": "ếu",
+    "expected": "ɛu5"
+  },
+  {
+    "input": "hếu",
+    "expected": "hɛu5"
+  },
+  {
+    "input": "ều",
+    "expected": "ɛu2"
+  },
+  {
+    "input": "hều",
+    "expected": "hɛu2"
+  },
+  {
+    "input": "ểu",
+    "expected": "ɛu4"
+  },
+  {
+    "input": "hểu",
+    "expected": "hɛu4"
+  },
+  {
+    "input": "ễu",
+    "expected": "ɛu3"
+  },
+  {
+    "input": "hễu",
+    "expected": "hɛu3"
+  },
+  {
+    "input": "ệu",
+    "expected": "ɛu6"
+  },
+  {
+    "input": "hệu",
+    "expected": "hɛu6"
+  },
+  {
+    "input": "ia",
+    "expected": "iə1"
+  },
+  {
+    "input": "hia",
+    "expected": "hiə1"
+  },
+  {
+    "input": "ía",
+    "expected": "iə5"
+  },
+  {
+    "input": "hía",
+    "expected": "hiə5"
+  },
+  {
+    "input": "ìa",
+    "expected": "iə2"
+  },
+  {
+    "input": "hìa",
+    "expected": "hiə2"
+  },
+  {
+    "input": "ỉa",
+    "expected": "iə4"
+  },
+  {
+    "input": "hỉa",
+    "expected": "hiə4"
+  },
+  {
+    "input": "ĩa",
+    "expected": "iə3"
+  },
+  {
+    "input": "hĩa",
+    "expected": "hiə3"
+  },
+  {
+    "input": "ịa",
+    "expected": "iə6"
+  },
+  {
+    "input": "hịa",
+    "expected": "hiə6"
+  },
+  {
+    "input": "iá",
+    "expected": "iə5"
+  },
+  {
+    "input": "hiá",
+    "expected": "hiə5"
+  },
+  {
+    "input": "ià",
+    "expected": "iə2"
+  },
+  {
+    "input": "hià",
+    "expected": "hiə2"
+  },
+  {
+    "input": "iả",
+    "expected": "iə4"
+  },
+  {
+    "input": "hiả",
+    "expected": "hiə4"
+  },
+  {
+    "input": "iã",
+    "expected": "iə3"
+  },
+  {
+    "input": "hiã",
+    "expected": "hiə3"
+  },
+  {
+    "input": "iạ",
+    "expected": "iə6"
+  },
+  {
+    "input": "hiạ",
+    "expected": "hiə6"
+  },
+  {
+    "input": "iê",
+    "expected": "iə1"
+  },
+  {
+    "input": "hiê",
+    "expected": "hiə1"
+  },
+  {
+    "input": "iế",
+    "expected": "iə5"
+  },
+  {
+    "input": "hiế",
+    "expected": "hiə5"
+  },
+  {
+    "input": "iề",
+    "expected": "iə2"
+  },
+  {
+    "input": "hiề",
+    "expected": "hiə2"
+  },
+  {
+    "input": "iể",
+    "expected": "iə4"
+  },
+  {
+    "input": "hiể",
+    "expected": "hiə4"
+  },
+  {
+    "input": "iễ",
+    "expected": "iə3"
+  },
+  {
+    "input": "hiễ",
+    "expected": "hiə3"
+  },
+  {
+    "input": "iệ",
+    "expected": "iə6"
+  },
+  {
+    "input": "hiệ",
+    "expected": "hiə6"
+  },
+  {
+    "input": "oo",
+    "expected": "ɔ1"
+  },
+  {
+    "input": "hoo",
+    "expected": "hɔ1"
+  },
+  {
+    "input": "óo",
+    "expected": "ɔ5"
+  },
+  {
+    "input": "hóo",
+    "expected": "hɔ5"
+  },
+  {
+    "input": "òo",
+    "expected": "ɔ2"
+  },
+  {
+    "input": "hòo",
+    "expected": "hɔ2"
+  },
+  {
+    "input": "ỏo",
+    "expected": "ɔ4"
+  },
+  {
+    "input": "hỏo",
+    "expected": "hɔ4"
+  },
+  {
+    "input": "õo",
+    "expected": "ɔ3"
+  },
+  {
+    "input": "hõo",
+    "expected": "hɔ3"
+  },
+  {
+    "input": "ọo",
+    "expected": "ɔ6"
+  },
+  {
+    "input": "họo",
+    "expected": "hɔ6"
+  },
+  {
+    "input": "oó",
+    "expected": "ɔ5"
+  },
+  {
+    "input": "hoó",
+    "expected": "hɔ5"
+  },
+  {
+    "input": "oò",
+    "expected": "ɔ2"
+  },
+  {
+    "input": "hoò",
+    "expected": "hɔ2"
+  },
+  {
+    "input": "oỏ",
+    "expected": "ɔ4"
+  },
+  {
+    "input": "hoỏ",
+    "expected": "hɔ4"
+  },
+  {
+    "input": "oõ",
+    "expected": "ɔ3"
+  },
+  {
+    "input": "hoõ",
+    "expected": "hɔ3"
+  },
+  {
+    "input": "oọ",
+    "expected": "ɔ6"
+  },
+  {
+    "input": "hoọ",
+    "expected": "hɔ6"
+  },
+  {
+    "input": "ôô",
+    "expected": "o1"
+  },
+  {
+    "input": "hôô",
+    "expected": "ho1"
+  },
+  {
+    "input": "ốô",
+    "expected": "o5"
+  },
+  {
+    "input": "hốô",
+    "expected": "ho5"
+  },
+  {
+    "input": "ồô",
+    "expected": "o2"
+  },
+  {
+    "input": "hồô",
+    "expected": "ho2"
+  },
+  {
+    "input": "ổô",
+    "expected": "o4"
+  },
+  {
+    "input": "hổô",
+    "expected": "ho4"
+  },
+  {
+    "input": "ỗô",
+    "expected": "o3"
+  },
+  {
+    "input": "hỗô",
+    "expected": "ho3"
+  },
+  {
+    "input": "ộô",
+    "expected": "o6"
+  },
+  {
+    "input": "hộô",
+    "expected": "ho6"
+  },
+  {
+    "input": "ôố",
+    "expected": "o5"
+  },
+  {
+    "input": "hôố",
+    "expected": "ho5"
+  },
+  {
+    "input": "ôồ",
+    "expected": "o2"
+  },
+  {
+    "input": "hôồ",
+    "expected": "ho2"
+  },
+  {
+    "input": "ôổ",
+    "expected": "o4"
+  },
+  {
+    "input": "hôổ",
+    "expected": "ho4"
+  },
+  {
+    "input": "ôỗ",
+    "expected": "o3"
+  },
+  {
+    "input": "hôỗ",
+    "expected": "ho3"
+  },
+  {
+    "input": "ôộ",
+    "expected": "o6"
+  },
+  {
+    "input": "hôộ",
+    "expected": "ho6"
+  },
+  {
+    "input": "ua",
+    "expected": "uə1"
+  },
+  {
+    "input": "hua",
+    "expected": "huə1"
+  },
+  {
+    "input": "úa",
+    "expected": "uə5"
+  },
+  {
+    "input": "húa",
+    "expected": "huə5"
+  },
+  {
+    "input": "ùa",
+    "expected": "uə2"
+  },
+  {
+    "input": "hùa",
+    "expected": "huə2"
+  },
+  {
+    "input": "ủa",
+    "expected": "uə4"
+  },
+  {
+    "input": "hủa",
+    "expected": "huə4"
+  },
+  {
+    "input": "ũa",
+    "expected": "uə3"
+  },
+  {
+    "input": "hũa",
+    "expected": "huə3"
+  },
+  {
+    "input": "ụa",
+    "expected": "uə6"
+  },
+  {
+    "input": "hụa",
+    "expected": "huə6"
+  },
+  {
+    "input": "uô",
+    "expected": "uə1"
+  },
+  {
+    "input": "huô",
+    "expected": "huə1"
+  },
+  {
+    "input": "uố",
+    "expected": "uə5"
+  },
+  {
+    "input": "huố",
+    "expected": "huə5"
+  },
+  {
+    "input": "uồ",
+    "expected": "uə2"
+  },
+  {
+    "input": "huồ",
+    "expected": "huə2"
+  },
+  {
+    "input": "uổ",
+    "expected": "uə4"
+  },
+  {
+    "input": "huổ",
+    "expected": "huə4"
+  },
+  {
+    "input": "uỗ",
+    "expected": "uə3"
+  },
+  {
+    "input": "huỗ",
+    "expected": "huə3"
+  },
+  {
+    "input": "uộ",
+    "expected": "uə6"
+  },
+  {
+    "input": "huộ",
+    "expected": "huə6"
+  },
+  {
+    "input": "ưa",
+    "expected": "ɯə1"
+  },
+  {
+    "input": "hưa",
+    "expected": "hɯə1"
+  },
+  {
+    "input": "ứa",
+    "expected": "ɯə5"
+  },
+  {
+    "input": "hứa",
+    "expected": "hɯə5"
+  },
+  {
+    "input": "ừa",
+    "expected": "ɯə2"
+  },
+  {
+    "input": "hừa",
+    "expected": "hɯə2"
+  },
+  {
+    "input": "ửa",
+    "expected": "ɯə4"
+  },
+  {
+    "input": "hửa",
+    "expected": "hɯə4"
+  },
+  {
+    "input": "ữa",
+    "expected": "ɯə3"
+  },
+  {
+    "input": "hữa",
+    "expected": "hɯə3"
+  },
+  {
+    "input": "ựa",
+    "expected": "ɯə6"
+  },
+  {
+    "input": "hựa",
+    "expected": "hɯə6"
+  },
+  {
+    "input": "ươ",
+    "expected": "ɯə1"
+  },
+  {
+    "input": "hươ",
+    "expected": "hɯə1"
+  },
+  {
+    "input": "ướ",
+    "expected": "ɯə5"
+  },
+  {
+    "input": "hướ",
+    "expected": "hɯə5"
+  },
+  {
+    "input": "ườ",
+    "expected": "ɯə2"
+  },
+  {
+    "input": "hườ",
+    "expected": "hɯə2"
+  },
+  {
+    "input": "ưở",
+    "expected": "ɯə4"
+  },
+  {
+    "input": "hưở",
+    "expected": "hɯə4"
+  },
+  {
+    "input": "ưỡ",
+    "expected": "ɯə3"
+  },
+  {
+    "input": "hưỡ",
+    "expected": "hɯə3"
+  },
+  {
+    "input": "ượ",
+    "expected": "ɯə6"
+  },
+  {
+    "input": "hượ",
+    "expected": "hɯə6"
+  },
+  {
+    "input": "yê",
+    "expected": "iɛ1"
+  },
+  {
+    "input": "hyê",
+    "expected": "hiɛ1"
+  },
+  {
+    "input": "yế",
+    "expected": "iɛ5"
+  },
+  {
+    "input": "hyế",
+    "expected": "hiɛ5"
+  },
+  {
+    "input": "yề",
+    "expected": "iɛ2"
+  },
+  {
+    "input": "hyề",
+    "expected": "hiɛ2"
+  },
+  {
+    "input": "yể",
+    "expected": "iɛ4"
+  },
+  {
+    "input": "hyể",
+    "expected": "hiɛ4"
+  },
+  {
+    "input": "yễ",
+    "expected": "iɛ3"
+  },
+  {
+    "input": "hyễ",
+    "expected": "hiɛ3"
+  },
+  {
+    "input": "yệ",
+    "expected": "iɛ6"
+  },
+  {
+    "input": "hyệ",
+    "expected": "hiɛ6"
+  },
+  {
+    "input": "uơ",
+    "expected": "uə1"
+  },
+  {
+    "input": "huơ",
+    "expected": "huə1"
+  },
+  {
+    "input": "uở",
+    "expected": "uə4"
+  },
+  {
+    "input": "huở",
+    "expected": "huə4"
+  },
+  {
+    "input": "uờ",
+    "expected": "uə2"
+  },
+  {
+    "input": "huờ",
+    "expected": "huə2"
+  },
+  {
+    "input": "uỡ",
+    "expected": "uə3"
+  },
+  {
+    "input": "huỡ",
+    "expected": "huə3"
+  },
+  {
+    "input": "uợ",
+    "expected": "uə6"
+  },
+  {
+    "input": "huợ",
+    "expected": "huə6"
+  },
+  {
+    "input": "ai",
+    "expected": "aj1"
+  },
+  {
+    "input": "hai",
+    "expected": "haj1"
+  },
+  {
+    "input": "ái",
+    "expected": "aj5"
+  },
+  {
+    "input": "hái",
+    "expected": "haj5"
+  },
+  {
+    "input": "ài",
+    "expected": "aj2"
+  },
+  {
+    "input": "hài",
+    "expected": "haj2"
+  },
+  {
+    "input": "ải",
+    "expected": "aj4"
+  },
+  {
+    "input": "hải",
+    "expected": "haj4"
+  },
+  {
+    "input": "ãi",
+    "expected": "aj3"
+  },
+  {
+    "input": "hãi",
+    "expected": "haj3"
+  },
+  {
+    "input": "ại",
+    "expected": "aj6"
+  },
+  {
+    "input": "hại",
+    "expected": "haj6"
+  },
+  {
+    "input": "ay",
+    "expected": "ăj1"
+  },
+  {
+    "input": "hay",
+    "expected": "hăj1"
+  },
+  {
+    "input": "áy",
+    "expected": "ăj5"
+  },
+  {
+    "input": "háy",
+    "expected": "hăj5"
+  },
+  {
+    "input": "ày",
+    "expected": "ăj2"
+  },
+  {
+    "input": "hày",
+    "expected": "hăj2"
+  },
+  {
+    "input": "ảy",
+    "expected": "ăj4"
+  },
+  {
+    "input": "hảy",
+    "expected": "hăj4"
+  },
+  {
+    "input": "ãy",
+    "expected": "ăj3"
+  },
+  {
+    "input": "hãy",
+    "expected": "hăj3"
+  },
+  {
+    "input": "ạy",
+    "expected": "ăj6"
+  },
+  {
+    "input": "hạy",
+    "expected": "hăj6"
+  },
+  {
+    "input": "ao",
+    "expected": "aw1"
+  },
+  {
+    "input": "hao",
+    "expected": "haw1"
+  },
+  {
+    "input": "áo",
+    "expected": "aw5"
+  },
+  {
+    "input": "háo",
+    "expected": "haw5"
+  },
+  {
+    "input": "ào",
+    "expected": "aw2"
+  },
+  {
+    "input": "hào",
+    "expected": "haw2"
+  },
+  {
+    "input": "ảo",
+    "expected": "aw4"
+  },
+  {
+    "input": "hảo",
+    "expected": "haw4"
+  },
+  {
+    "input": "ão",
+    "expected": "aw3"
+  },
+  {
+    "input": "hão",
+    "expected": "haw3"
+  },
+  {
+    "input": "ạo",
+    "expected": "aw6"
+  },
+  {
+    "input": "hạo",
+    "expected": "haw6"
+  },
+  {
+    "input": "au",
+    "expected": "ăw1"
+  },
+  {
+    "input": "hau",
+    "expected": "hăw1"
+  },
+  {
+    "input": "áu",
+    "expected": "ăw5"
+  },
+  {
+    "input": "háu",
+    "expected": "hăw5"
+  },
+  {
+    "input": "àu",
+    "expected": "ăw2"
+  },
+  {
+    "input": "hàu",
+    "expected": "hăw2"
+  },
+  {
+    "input": "ảu",
+    "expected": "ăw4"
+  },
+  {
+    "input": "hảu",
+    "expected": "hăw4"
+  },
+  {
+    "input": "ãu",
+    "expected": "ăw3"
+  },
+  {
+    "input": "hãu",
+    "expected": "hăw3"
+  },
+  {
+    "input": "ạu",
+    "expected": "ăw6"
+  },
+  {
+    "input": "hạu",
+    "expected": "hăw6"
+  },
+  {
+    "input": "ây",
+    "expected": "ɤ̆j1"
+  },
+  {
+    "input": "hây",
+    "expected": "hɤ̆j1"
+  },
+  {
+    "input": "ấy",
+    "expected": "ɤ̆j5"
+  },
+  {
+    "input": "hấy",
+    "expected": "hɤ̆j5"
+  },
+  {
+    "input": "ầy",
+    "expected": "ɤ̆j2"
+  },
+  {
+    "input": "hầy",
+    "expected": "hɤ̆j2"
+  },
+  {
+    "input": "ẩy",
+    "expected": "ɤ̆j4"
+  },
+  {
+    "input": "hẩy",
+    "expected": "hɤ̆j4"
+  },
+  {
+    "input": "ẫy",
+    "expected": "ɤ̆j3"
+  },
+  {
+    "input": "hẫy",
+    "expected": "hɤ̆j3"
+  },
+  {
+    "input": "ậy",
+    "expected": "ɤ̆j6"
+  },
+  {
+    "input": "hậy",
+    "expected": "hɤ̆j6"
+  },
+  {
+    "input": "âu",
+    "expected": "ɤ̆w1"
+  },
+  {
+    "input": "hâu",
+    "expected": "hɤ̆w1"
+  },
+  {
+    "input": "ấu",
+    "expected": "ɤ̆w5"
+  },
+  {
+    "input": "hấu",
+    "expected": "hɤ̆w5"
+  },
+  {
+    "input": "ầu",
+    "expected": "ɤ̆w2"
+  },
+  {
+    "input": "hầu",
+    "expected": "hɤ̆w2"
+  },
+  {
+    "input": "ẩu",
+    "expected": "ɤ̆w4"
+  },
+  {
+    "input": "hẩu",
+    "expected": "hɤ̆w4"
+  },
+  {
+    "input": "ẫu",
+    "expected": "ɤ̆w3"
+  },
+  {
+    "input": "hẫu",
+    "expected": "hɤ̆w3"
+  },
+  {
+    "input": "ậu",
+    "expected": "ɤ̆w6"
+  },
+  {
+    "input": "hậu",
+    "expected": "hɤ̆w6"
+  },
+  {
+    "input": "iu",
+    "expected": "iw1"
+  },
+  {
+    "input": "hiu",
+    "expected": "hiw1"
+  },
+  {
+    "input": "íu",
+    "expected": "iw5"
+  },
+  {
+    "input": "híu",
+    "expected": "hiw5"
+  },
+  {
+    "input": "ìu",
+    "expected": "iw2"
+  },
+  {
+    "input": "hìu",
+    "expected": "hiw2"
+  },
+  {
+    "input": "ỉu",
+    "expected": "iw4"
+  },
+  {
+    "input": "hỉu",
+    "expected": "hiw4"
+  },
+  {
+    "input": "ĩu",
+    "expected": "iw3"
+  },
+  {
+    "input": "hĩu",
+    "expected": "hiw3"
+  },
+  {
+    "input": "ịu",
+    "expected": "iw6"
+  },
+  {
+    "input": "hịu",
+    "expected": "hiw6"
+  },
+  {
+    "input": "oi",
+    "expected": "ɔj1"
+  },
+  {
+    "input": "hoi",
+    "expected": "hɔj1"
+  },
+  {
+    "input": "ói",
+    "expected": "ɔj5"
+  },
+  {
+    "input": "hói",
+    "expected": "hɔj5"
+  },
+  {
+    "input": "òi",
+    "expected": "ɔj2"
+  },
+  {
+    "input": "hòi",
+    "expected": "hɔj2"
+  },
+  {
+    "input": "ỏi",
+    "expected": "ɔj4"
+  },
+  {
+    "input": "hỏi",
+    "expected": "hɔj4"
+  },
+  {
+    "input": "õi",
+    "expected": "ɔj3"
+  },
+  {
+    "input": "hõi",
+    "expected": "hɔj3"
+  },
+  {
+    "input": "ọi",
+    "expected": "ɔj6"
+  },
+  {
+    "input": "họi",
+    "expected": "hɔj6"
+  },
+  {
+    "input": "ôi",
+    "expected": "oj1"
+  },
+  {
+    "input": "hôi",
+    "expected": "hoj1"
+  },
+  {
+    "input": "ối",
+    "expected": "oj5"
+  },
+  {
+    "input": "hối",
+    "expected": "hoj5"
+  },
+  {
+    "input": "ồi",
+    "expected": "oj2"
+  },
+  {
+    "input": "hồi",
+    "expected": "hoj2"
+  },
+  {
+    "input": "ổi",
+    "expected": "oj4"
+  },
+  {
+    "input": "hổi",
+    "expected": "hoj4"
+  },
+  {
+    "input": "ỗi",
+    "expected": "oj3"
+  },
+  {
+    "input": "hỗi",
+    "expected": "hoj3"
+  },
+  {
+    "input": "ội",
+    "expected": "oj6"
+  },
+  {
+    "input": "hội",
+    "expected": "hoj6"
+  },
+  {
+    "input": "ui",
+    "expected": "uj1"
+  },
+  {
+    "input": "hui",
+    "expected": "huj1"
+  },
+  {
+    "input": "úi",
+    "expected": "uj5"
+  },
+  {
+    "input": "húi",
+    "expected": "huj5"
+  },
+  {
+    "input": "ùi",
+    "expected": "uj2"
+  },
+  {
+    "input": "hùi",
+    "expected": "huj2"
+  },
+  {
+    "input": "ủi",
+    "expected": "uj4"
+  },
+  {
+    "input": "hủi",
+    "expected": "huj4"
+  },
+  {
+    "input": "ũi",
+    "expected": "uj3"
+  },
+  {
+    "input": "hũi",
+    "expected": "huj3"
+  },
+  {
+    "input": "ụi",
+    "expected": "uj6"
+  },
+  {
+    "input": "hụi",
+    "expected": "huj6"
+  },
+  {
+    "input": "uy",
+    "expected": "wʷi1"
+  },
+  {
+    "input": "huy",
+    "expected": "hwʷi1"
+  },
+  {
+    "input": "úy",
+    "expected": "uj5"
+  },
+  {
+    "input": "húy",
+    "expected": "huj5"
+  },
+  {
+    "input": "ùy",
+    "expected": "uj2"
+  },
+  {
+    "input": "hùy",
+    "expected": "huj2"
+  },
+  {
+    "input": "ủy",
+    "expected": "uj4"
+  },
+  {
+    "input": "hủy",
+    "expected": "huj4"
+  },
+  {
+    "input": "ũy",
+    "expected": "uj3"
+  },
+  {
+    "input": "hũy",
+    "expected": "huj3"
+  },
+  {
+    "input": "ụy",
+    "expected": "uj6"
+  },
+  {
+    "input": "hụy",
+    "expected": "huj6"
+  },
+  {
+    "input": "uý",
+    "expected": "uj5"
+  },
+  {
+    "input": "huý",
+    "expected": "huj5"
+  },
+  {
+    "input": "uỳ",
+    "expected": "uj2"
+  },
+  {
+    "input": "huỳ",
+    "expected": "hwʷi2"
+  },
+  {
+    "input": "uỷ",
+    "expected": "uj4"
+  },
+  {
+    "input": "huỷ",
+    "expected": "huj4"
+  },
+  {
+    "input": "uỹ",
+    "expected": "uj3"
+  },
+  {
+    "input": "huỹ",
+    "expected": "hwʷi3"
+  },
+  {
+    "input": "uỵ",
+    "expected": "uj6"
+  },
+  {
+    "input": "huỵ",
+    "expected": "huj6"
+  },
+  {
+    "input": "ơi",
+    "expected": "ɤj1"
+  },
+  {
+    "input": "hơi",
+    "expected": "hɤj1"
+  },
+  {
+    "input": "ới",
+    "expected": "ɤj5"
+  },
+  {
+    "input": "hới",
+    "expected": "hɤj5"
+  },
+  {
+    "input": "ời",
+    "expected": "ɤj2"
+  },
+  {
+    "input": "hời",
+    "expected": "hɤj2"
+  },
+  {
+    "input": "ởi",
+    "expected": "ɤj4"
+  },
+  {
+    "input": "hởi",
+    "expected": "hɤj4"
+  },
+  {
+    "input": "ỡi",
+    "expected": "ɤj3"
+  },
+  {
+    "input": "hỡi",
+    "expected": "hɤj3"
+  },
+  {
+    "input": "ợi",
+    "expected": "ɤj6"
+  },
+  {
+    "input": "hợi",
+    "expected": "hɤj6"
+  },
+  {
+    "input": "ưi",
+    "expected": "ɯj1"
+  },
+  {
+    "input": "hưi",
+    "expected": "hɯj1"
+  },
+  {
+    "input": "ứi",
+    "expected": "ɯj5"
+  },
+  {
+    "input": "hứi",
+    "expected": "hɯj5"
+  },
+  {
+    "input": "ừi",
+    "expected": "ɯj2"
+  },
+  {
+    "input": "hừi",
+    "expected": "hɯj2"
+  },
+  {
+    "input": "ửi",
+    "expected": "ɯj4"
+  },
+  {
+    "input": "hửi",
+    "expected": "hɯj4"
+  },
+  {
+    "input": "ữi",
+    "expected": "ɯj3"
+  },
+  {
+    "input": "hữi",
+    "expected": "hɯj3"
+  },
+  {
+    "input": "ựi",
+    "expected": "ɯj6"
+  },
+  {
+    "input": "hựi",
+    "expected": "hɯj6"
+  },
+  {
+    "input": "ưu",
+    "expected": "ɯw1"
+  },
+  {
+    "input": "hưu",
+    "expected": "hɯw1"
+  },
+  {
+    "input": "ứu",
+    "expected": "ɯw5"
+  },
+  {
+    "input": "hứu",
+    "expected": "hɯw5"
+  },
+  {
+    "input": "ừu",
+    "expected": "ɯw2"
+  },
+  {
+    "input": "hừu",
+    "expected": "hɯw2"
+  },
+  {
+    "input": "ửu",
+    "expected": "ɯw4"
+  },
+  {
+    "input": "hửu",
+    "expected": "hɯw4"
+  },
+  {
+    "input": "ữu",
+    "expected": "ɯw3"
+  },
+  {
+    "input": "hữu",
+    "expected": "hɯw3"
+  },
+  {
+    "input": "ựu",
+    "expected": "ɯw6"
+  },
+  {
+    "input": "hựu",
+    "expected": "hɯw6"
+  },
+  {
+    "input": "iêu",
+    "expected": "iəw1"
+  },
+  {
+    "input": "hiêu",
+    "expected": "hiəw1"
+  },
+  {
+    "input": "iếu",
+    "expected": "iəw5"
+  },
+  {
+    "input": "hiếu",
+    "expected": "hiəw5"
+  },
+  {
+    "input": "iều",
+    "expected": "iəw2"
+  },
+  {
+    "input": "hiều",
+    "expected": "hiəw2"
+  },
+  {
+    "input": "iểu",
+    "expected": "iəw4"
+  },
+  {
+    "input": "hiểu",
+    "expected": "hiəw4"
+  },
+  {
+    "input": "iễu",
+    "expected": "iəw3"
+  },
+  {
+    "input": "hiễu",
+    "expected": "hiəw3"
+  },
+  {
+    "input": "iệu",
+    "expected": "iəw6"
+  },
+  {
+    "input": "hiệu",
+    "expected": "hiəw6"
+  },
+  {
+    "input": "yêu",
+    "expected": "iəw1"
+  },
+  {
+    "input": "hyêu",
+    "expected": "hiəw1"
+  },
+  {
+    "input": "yếu",
+    "expected": "iəw5"
+  },
+  {
+    "input": "hyếu",
+    "expected": "hiəw5"
+  },
+  {
+    "input": "yều",
+    "expected": "iəw2"
+  },
+  {
+    "input": "hyều",
+    "expected": "hiəw2"
+  },
+  {
+    "input": "yểu",
+    "expected": "iəw4"
+  },
+  {
+    "input": "hyểu",
+    "expected": "hiəw4"
+  },
+  {
+    "input": "yễu",
+    "expected": "iəw3"
+  },
+  {
+    "input": "hyễu",
+    "expected": "hiəw3"
+  },
+  {
+    "input": "yệu",
+    "expected": "iəw6"
+  },
+  {
+    "input": "hyệu",
+    "expected": "hiəw6"
+  },
+  {
+    "input": "uôi",
+    "expected": "uəj1"
+  },
+  {
+    "input": "huôi",
+    "expected": "huəj1"
+  },
+  {
+    "input": "uối",
+    "expected": "uəj5"
+  },
+  {
+    "input": "huối",
+    "expected": "huəj5"
+  },
+  {
+    "input": "uồi",
+    "expected": "uəj2"
+  },
+  {
+    "input": "huồi",
+    "expected": "huəj2"
+  },
+  {
+    "input": "uổi",
+    "expected": "uəj4"
+  },
+  {
+    "input": "huổi",
+    "expected": "huəj4"
+  },
+  {
+    "input": "uỗi",
+    "expected": "uəj3"
+  },
+  {
+    "input": "huỗi",
+    "expected": "huəj3"
+  },
+  {
+    "input": "uội",
+    "expected": "uəj6"
+  },
+  {
+    "input": "huội",
+    "expected": "huəj6"
+  },
+  {
+    "input": "ươi",
+    "expected": "ɯəj1"
+  },
+  {
+    "input": "hươi",
+    "expected": "hɯəj1"
+  },
+  {
+    "input": "ưới",
+    "expected": "ɯəj5"
+  },
+  {
+    "input": "hưới",
+    "expected": "hɯəj5"
+  },
+  {
+    "input": "ười",
+    "expected": "ɯəj2"
+  },
+  {
+    "input": "hười",
+    "expected": "hɯəj2"
+  },
+  {
+    "input": "ưởi",
+    "expected": "ɯəj4"
+  },
+  {
+    "input": "hưởi",
+    "expected": "hɯəj4"
+  },
+  {
+    "input": "ưỡi",
+    "expected": "ɯəj3"
+  },
+  {
+    "input": "hưỡi",
+    "expected": "hɯəj3"
+  },
+  {
+    "input": "ượi",
+    "expected": "ɯəj6"
+  },
+  {
+    "input": "hượi",
+    "expected": "hɯəj6"
+  },
+  {
+    "input": "ươu",
+    "expected": "ɯəw1"
+  },
+  {
+    "input": "hươu",
+    "expected": "hɯəw1"
+  },
+  {
+    "input": "ướu",
+    "expected": "ɯəw5"
+  },
+  {
+    "input": "hướu",
+    "expected": "hɯəw5"
+  },
+  {
+    "input": "ườu",
+    "expected": "ɯəw2"
+  },
+  {
+    "input": "hườu",
+    "expected": "hɯəw2"
+  },
+  {
+    "input": "ưởu",
+    "expected": "ɯəw4"
+  },
+  {
+    "input": "hưởu",
+    "expected": "hɯəw4"
+  },
+  {
+    "input": "ưỡu",
+    "expected": "ɯəw3"
+  },
+  {
+    "input": "hưỡu",
+    "expected": "hɯəw3"
+  },
+  {
+    "input": "ượu",
+    "expected": "ɯəw6"
+  },
+  {
+    "input": "hượu",
+    "expected": "hɯəw6"
+  },
+  {
+    "input": "oa",
+    "expected": "wʷa1"
+  },
+  {
+    "input": "oá",
+    "expected": "wʷa5"
+  },
+  {
+    "input": "hoá",
+    "expected": "hwʷa5"
+  },
+  {
+    "input": "oà",
+    "expected": "wʷa2"
+  },
+  {
+    "input": "hoà",
+    "expected": "hwʷa2"
+  },
+  {
+    "input": "oả",
+    "expected": "wʷa4"
+  },
+  {
+    "input": "hoả",
+    "expected": "hwʷa4"
+  },
+  {
+    "input": "oã",
+    "expected": "wʷa3"
+  },
+  {
+    "input": "hoã",
+    "expected": "hwʷa3"
+  },
+  {
+    "input": "oạ",
+    "expected": "wʷa6"
+  },
+  {
+    "input": "hoạ",
+    "expected": "hwʷa6"
+  },
+  {
+    "input": "óa",
+    "expected": "wʷa5"
+  },
+  {
+    "input": "hóa",
+    "expected": "hwʷa5"
+  },
+  {
+    "input": "òa",
+    "expected": "wʷa2"
+  },
+  {
+    "input": "hòa",
+    "expected": "hwʷa2"
+  },
+  {
+    "input": "ỏa",
+    "expected": "wʷa4"
+  },
+  {
+    "input": "hỏa",
+    "expected": "hwʷa4"
+  },
+  {
+    "input": "õa",
+    "expected": "wʷa3"
+  },
+  {
+    "input": "hõa",
+    "expected": "hwʷa3"
+  },
+  {
+    "input": "ọa",
+    "expected": "wʷa6"
+  },
+  {
+    "input": "họa",
+    "expected": "hwʷa6"
+  },
+  {
+    "input": "oă",
+    "expected": "wʷă1"
+  },
+  {
+    "input": "hoă",
+    "expected": "hwʷă1"
+  },
+  {
+    "input": "oắ",
+    "expected": "wʷă5"
+  },
+  {
+    "input": "hoắ",
+    "expected": "hwʷă5"
+  },
+  {
+    "input": "oằ",
+    "expected": "wʷă2"
+  },
+  {
+    "input": "hoằ",
+    "expected": "hwʷă2"
+  },
+  {
+    "input": "oẳ",
+    "expected": "wʷă4"
+  },
+  {
+    "input": "hoẳ",
+    "expected": "hwʷă4"
+  },
+  {
+    "input": "oẵ",
+    "expected": "wʷă3"
+  },
+  {
+    "input": "hoẵ",
+    "expected": "hwʷă3"
+  },
+  {
+    "input": "oặ",
+    "expected": "wʷă6"
+  },
+  {
+    "input": "hoặ",
+    "expected": "hwʷă6"
+  },
+  {
+    "input": "oe",
+    "expected": "wʷɛ1"
+  },
+  {
+    "input": "hoe",
+    "expected": "hwʷɛ1"
+  },
+  {
+    "input": "oé",
+    "expected": "wʷɛ5"
+  },
+  {
+    "input": "hoé",
+    "expected": "hwʷɛ5"
+  },
+  {
+    "input": "oè",
+    "expected": "wʷɛ2"
+  },
+  {
+    "input": "hoè",
+    "expected": "hwʷɛ2"
+  },
+  {
+    "input": "oẻ",
+    "expected": "wʷɛ4"
+  },
+  {
+    "input": "hoẻ",
+    "expected": "hwʷɛ4"
+  },
+  {
+    "input": "oẽ",
+    "expected": "wʷɛ3"
+  },
+  {
+    "input": "hoẽ",
+    "expected": "hwʷɛ3"
+  },
+  {
+    "input": "oẹ",
+    "expected": "wʷɛ6"
+  },
+  {
+    "input": "hoẹ",
+    "expected": "hwʷɛ6"
+  },
+  {
+    "input": "óe",
+    "expected": "wʷɛ5"
+  },
+  {
+    "input": "hóe",
+    "expected": "hwʷɛ5"
+  },
+  {
+    "input": "òe",
+    "expected": "wʷɛ2"
+  },
+  {
+    "input": "hòe",
+    "expected": "hwʷɛ2"
+  },
+  {
+    "input": "ỏe",
+    "expected": "wʷɛ4"
+  },
+  {
+    "input": "hỏe",
+    "expected": "hwʷɛ4"
+  },
+  {
+    "input": "õe",
+    "expected": "wʷɛ3"
+  },
+  {
+    "input": "hõe",
+    "expected": "hwʷɛ3"
+  },
+  {
+    "input": "ọe",
+    "expected": "wʷɛ6"
+  },
+  {
+    "input": "họe",
+    "expected": "hwʷɛ6"
+  },
+  {
+    "input": "uá",
+    "expected": "uə5"
+  },
+  {
+    "input": "huá",
+    "expected": "hwʷa5"
+  },
+  {
+    "input": "uà",
+    "expected": "uə2"
+  },
+  {
+    "input": "huà",
+    "expected": "hwʷa2"
+  },
+  {
+    "input": "uả",
+    "expected": "uə4"
+  },
+  {
+    "input": "huả",
+    "expected": "huə4"
+  },
+  {
+    "input": "uã",
+    "expected": "wʷa3"
+  },
+  {
+    "input": "huã",
+    "expected": "hwʷa3"
+  },
+  {
+    "input": "uạ",
+    "expected": "wʷa6"
+  },
+  {
+    "input": "huạ",
+    "expected": "hwʷa6"
+  },
+  {
+    "input": "uă",
+    "expected": "wʷă1"
+  },
+  {
+    "input": "huă",
+    "expected": "hwʷă1"
+  },
+  {
+    "input": "uắ",
+    "expected": "wʷă5"
+  },
+  {
+    "input": "huắ",
+    "expected": "hwʷă5"
+  },
+  {
+    "input": "uằ",
+    "expected": "wʷă2"
+  },
+  {
+    "input": "huằ",
+    "expected": "hwʷă2"
+  },
+  {
+    "input": "uẳ",
+    "expected": "wʷă4"
+  },
+  {
+    "input": "huẳ",
+    "expected": "hwʷă4"
+  },
+  {
+    "input": "uẵ",
+    "expected": "wʷă3"
+  },
+  {
+    "input": "huẵ",
+    "expected": "hwʷă3"
+  },
+  {
+    "input": "uặ",
+    "expected": "wʷă6"
+  },
+  {
+    "input": "huặ",
+    "expected": "hwʷă6"
+  },
+  {
+    "input": "uâ",
+    "expected": "wʷɤ̆1"
+  },
+  {
+    "input": "huâ",
+    "expected": "hwʷɤ̆1"
+  },
+  {
+    "input": "uấ",
+    "expected": "wʷɤ̆5"
+  },
+  {
+    "input": "huấ",
+    "expected": "hwʷɤ̆5"
+  },
+  {
+    "input": "uầ",
+    "expected": "wʷɤ̆2"
+  },
+  {
+    "input": "huầ",
+    "expected": "hwʷɤ̆2"
+  },
+  {
+    "input": "uẩ",
+    "expected": "wʷɤ̆4"
+  },
+  {
+    "input": "huẩ",
+    "expected": "hwʷɤ̆4"
+  },
+  {
+    "input": "uẫ",
+    "expected": "wʷɤ̆3"
+  },
+  {
+    "input": "huẫ",
+    "expected": "hwʷɤ̆3"
+  },
+  {
+    "input": "uậ",
+    "expected": "wʷɤ̆6"
+  },
+  {
+    "input": "huậ",
+    "expected": "hwʷɤ̆6"
+  },
+  {
+    "input": "ue",
+    "expected": "wʷɛ1"
+  },
+  {
+    "input": "hue",
+    "expected": "hwʷɛ1"
+  },
+  {
+    "input": "ué",
+    "expected": "wʷɛ5"
+  },
+  {
+    "input": "hué",
+    "expected": "hwʷɛ5"
+  },
+  {
+    "input": "uè",
+    "expected": "wʷɛ2"
+  },
+  {
+    "input": "huè",
+    "expected": "hwʷɛ2"
+  },
+  {
+    "input": "uẻ",
+    "expected": "wʷɛ4"
+  },
+  {
+    "input": "huẻ",
+    "expected": "hwʷɛ4"
+  },
+  {
+    "input": "uẽ",
+    "expected": "wʷɛ3"
+  },
+  {
+    "input": "huẽ",
+    "expected": "hwʷɛ3"
+  },
+  {
+    "input": "uẹ",
+    "expected": "wʷɛ6"
+  },
+  {
+    "input": "huẹ",
+    "expected": "hwʷɛ6"
+  },
+  {
+    "input": "uê",
+    "expected": "wʷe1"
+  },
+  {
+    "input": "huê",
+    "expected": "hwʷe1"
+  },
+  {
+    "input": "uế",
+    "expected": "wʷe5"
+  },
+  {
+    "input": "huế",
+    "expected": "hwʷe5"
+  },
+  {
+    "input": "uề",
+    "expected": "wʷe2"
+  },
+  {
+    "input": "huề",
+    "expected": "hwʷe2"
+  },
+  {
+    "input": "uể",
+    "expected": "wʷe4"
+  },
+  {
+    "input": "huể",
+    "expected": "hwʷe4"
+  },
+  {
+    "input": "uễ",
+    "expected": "wʷe3"
+  },
+  {
+    "input": "huễ",
+    "expected": "hwʷe3"
+  },
+  {
+    "input": "uệ",
+    "expected": "wʷe6"
+  },
+  {
+    "input": "huệ",
+    "expected": "hwʷe6"
+  },
+  {
+    "input": "uớ",
+    "expected": "wʷɤ5"
+  },
+  {
+    "input": "huớ",
+    "expected": "hwʷɤ5"
+  },
+  {
+    "input": "uya",
+    "expected": "wʷiə1"
+  },
+  {
+    "input": "huya",
+    "expected": "hwʷiə1"
+  },
+  {
+    "input": "uyá",
+    "expected": "wʷiə5"
+  },
+  {
+    "input": "huyá",
+    "expected": "hwʷiə5"
+  },
+  {
+    "input": "uyà",
+    "expected": "wʷiə2"
+  },
+  {
+    "input": "huyà",
+    "expected": "hwʷiə2"
+  },
+  {
+    "input": "uyả",
+    "expected": "wʷiə4"
+  },
+  {
+    "input": "huyả",
+    "expected": "hwʷiə4"
+  },
+  {
+    "input": "uyã",
+    "expected": "wʷiə3"
+  },
+  {
+    "input": "huyã",
+    "expected": "hwʷiə3"
+  },
+  {
+    "input": "uyạ",
+    "expected": "wʷiə6"
+  },
+  {
+    "input": "huyạ",
+    "expected": "hwʷiə6"
+  },
+  {
+    "input": "uyê",
+    "expected": "wʷiə1"
+  },
+  {
+    "input": "huyê",
+    "expected": "hwʷiə1"
+  },
+  {
+    "input": "uyế",
+    "expected": "wʷiə5"
+  },
+  {
+    "input": "huyế",
+    "expected": "hwʷiə5"
+  },
+  {
+    "input": "uyề",
+    "expected": "wʷiə2"
+  },
+  {
+    "input": "huyề",
+    "expected": "hwʷiə2"
+  },
+  {
+    "input": "uyể",
+    "expected": "wʷiə4"
+  },
+  {
+    "input": "huyể",
+    "expected": "hwʷiə4"
+  },
+  {
+    "input": "uyễ",
+    "expected": "wʷiə3"
+  },
+  {
+    "input": "huyễ",
+    "expected": "hwʷiə3"
+  },
+  {
+    "input": "uyệ",
+    "expected": "wʷiə6"
+  },
+  {
+    "input": "huyệ",
+    "expected": "hwʷiə6"
+  },
+  {
+    "input": "uyu",
+    "expected": "wʷiu1"
+  },
+  {
+    "input": "huyu",
+    "expected": "hwʷiu1"
+  },
+  {
+    "input": "uyú",
+    "expected": "wʷiu5"
+  },
+  {
+    "input": "huyú",
+    "expected": "hwʷiu5"
+  },
+  {
+    "input": "uyù",
+    "expected": "wʷiu2"
+  },
+  {
+    "input": "huyù",
+    "expected": "hwʷiu2"
+  },
+  {
+    "input": "uyủ",
+    "expected": "wʷiu4"
+  },
+  {
+    "input": "huyủ",
+    "expected": "hwʷiu4"
+  },
+  {
+    "input": "uyũ",
+    "expected": "wʷiu3"
+  },
+  {
+    "input": "huyũ",
+    "expected": "hwʷiu3"
+  },
+  {
+    "input": "uyụ",
+    "expected": "wʷiu6"
+  },
+  {
+    "input": "huyụ",
+    "expected": "hwʷiu6"
+  },
+  {
+    "input": "uýu",
+    "expected": "wʷiu5"
+  },
+  {
+    "input": "huýu",
+    "expected": "hwʷiu5"
+  },
+  {
+    "input": "uỳu",
+    "expected": "wʷiu2"
+  },
+  {
+    "input": "huỳu",
+    "expected": "hwʷiu2"
+  },
+  {
+    "input": "uỷu",
+    "expected": "wʷiu4"
+  },
+  {
+    "input": "huỷu",
+    "expected": "hwʷiu4"
+  },
+  {
+    "input": "uỹu",
+    "expected": "wʷiu3"
+  },
+  {
+    "input": "huỹu",
+    "expected": "hwʷiu3"
+  },
+  {
+    "input": "uỵu",
+    "expected": "wʷiu6"
+  },
+  {
+    "input": "huỵu",
+    "expected": "hwʷiu6"
+  },
+  {
+    "input": "oen",
+    "expected": "wʷɛn1"
+  },
+  {
+    "input": "hoen",
+    "expected": "hwʷɛn1"
+  },
+  {
+    "input": "oén",
+    "expected": "wʷɛn5"
+  },
+  {
+    "input": "hoén",
+    "expected": "hwʷɛn5"
+  },
+  {
+    "input": "oèn",
+    "expected": "wʷɛn2"
+  },
+  {
+    "input": "hoèn",
+    "expected": "hwʷɛn2"
+  },
+  {
+    "input": "oẻn",
+    "expected": "wʷɛn4"
+  },
+  {
+    "input": "hoẻn",
+    "expected": "hwʷɛn4"
+  },
+  {
+    "input": "oẽn",
+    "expected": "wʷɛn3"
+  },
+  {
+    "input": "hoẽn",
+    "expected": "hwʷɛn3"
+  },
+  {
+    "input": "oẹn",
+    "expected": "wʷɛn6"
+  },
+  {
+    "input": "hoẹn",
+    "expected": "hwʷɛn6"
+  },
+  {
+    "input": "oet",
+    "expected": "wʷɛt1"
+  },
+  {
+    "input": "hoet",
+    "expected": "hwʷɛt1"
+  },
+  {
+    "input": "oét",
+    "expected": "wʷɛt5"
+  },
+  {
+    "input": "hoét",
+    "expected": "hwʷɛt5"
+  },
+  {
+    "input": "oèt",
+    "expected": "wʷɛt2"
+  },
+  {
+    "input": "hoèt",
+    "expected": "hwʷɛt2"
+  },
+  {
+    "input": "oẻt",
+    "expected": "wʷɛt4"
+  },
+  {
+    "input": "hoẻt",
+    "expected": "hwʷɛt4"
+  },
+  {
+    "input": "oẽt",
+    "expected": "wʷɛt3"
+  },
+  {
+    "input": "hoẽt",
+    "expected": "hwʷɛt3"
+  },
+  {
+    "input": "oẹt",
+    "expected": "wʷɛt6"
+  },
+  {
+    "input": "hoẹt",
+    "expected": "hwʷɛt6"
+  },
+  {
+    "input": "oai",
+    "expected": "waj1"
+  },
+  {
+    "input": "hoai",
+    "expected": "hwaj1"
+  },
+  {
+    "input": "oái",
+    "expected": "waj5"
+  },
+  {
+    "input": "hoái",
+    "expected": "hwaj5"
+  },
+  {
+    "input": "oài",
+    "expected": "waj2"
+  },
+  {
+    "input": "hoài",
+    "expected": "hwaj2"
+  },
+  {
+    "input": "oải",
+    "expected": "waj4"
+  },
+  {
+    "input": "hoải",
+    "expected": "hwaj4"
+  },
+  {
+    "input": "oãi",
+    "expected": "waj3"
+  },
+  {
+    "input": "hoãi",
+    "expected": "hwaj3"
+  },
+  {
+    "input": "oại",
+    "expected": "waj6"
+  },
+  {
+    "input": "hoại",
+    "expected": "hwaj6"
+  },
+  {
+    "input": "oay",
+    "expected": "wăj1"
+  },
+  {
+    "input": "hoay",
+    "expected": "hwăj1"
+  },
+  {
+    "input": "oáy",
+    "expected": "wăj5"
+  },
+  {
+    "input": "hoáy",
+    "expected": "hwăj5"
+  },
+  {
+    "input": "oày",
+    "expected": "wăj2"
+  },
+  {
+    "input": "hoày",
+    "expected": "hwăj2"
+  },
+  {
+    "input": "oảy",
+    "expected": "wăj4"
+  },
+  {
+    "input": "hoảy",
+    "expected": "hwăj4"
+  },
+  {
+    "input": "oãy",
+    "expected": "wăj3"
+  },
+  {
+    "input": "hoãy",
+    "expected": "hwăj3"
+  },
+  {
+    "input": "oạy",
+    "expected": "wăj6"
+  },
+  {
+    "input": "hoạy",
+    "expected": "hwăj6"
+  },
+  {
+    "input": "oao",
+    "expected": "waw1"
+  },
+  {
+    "input": "hoao",
+    "expected": "hwaw1"
+  },
+  {
+    "input": "oáo",
+    "expected": "waw5"
+  },
+  {
+    "input": "hoáo",
+    "expected": "hwaw5"
+  },
+  {
+    "input": "oào",
+    "expected": "waw2"
+  },
+  {
+    "input": "hoào",
+    "expected": "hwaw2"
+  },
+  {
+    "input": "oảo",
+    "expected": "waw4"
+  },
+  {
+    "input": "hoảo",
+    "expected": "hwaw4"
+  },
+  {
+    "input": "oão",
+    "expected": "waw3"
+  },
+  {
+    "input": "hoão",
+    "expected": "hwaw3"
+  },
+  {
+    "input": "oạo",
+    "expected": "waw6"
+  },
+  {
+    "input": "hoạo",
+    "expected": "hwaw6"
+  },
+  {
+    "input": "oeo",
+    "expected": "wew1"
+  },
+  {
+    "input": "hoeo",
+    "expected": "hwew1"
+  },
+  {
+    "input": "oéo",
+    "expected": "wew5"
+  },
+  {
+    "input": "hoéo",
+    "expected": "hwew5"
+  },
+  {
+    "input": "oèo",
+    "expected": "wew2"
+  },
+  {
+    "input": "hoèo",
+    "expected": "hwew2"
+  },
+  {
+    "input": "oẻo",
+    "expected": "wew4"
+  },
+  {
+    "input": "hoẻo",
+    "expected": "hwew4"
+  },
+  {
+    "input": "oẽo",
+    "expected": "wew3"
+  },
+  {
+    "input": "hoẽo",
+    "expected": "hwew3"
+  },
+  {
+    "input": "oẹo",
+    "expected": "wew6"
+  },
+  {
+    "input": "hoẹo",
+    "expected": "hwew6"
+  },
+  {
+    "input": "óeo",
+    "expected": "wew5"
+  },
+  {
+    "input": "hóeo",
+    "expected": "hwew5"
+  },
+  {
+    "input": "òeo",
+    "expected": "wew2"
+  },
+  {
+    "input": "hòeo",
+    "expected": "hwew2"
+  },
+  {
+    "input": "ỏeo",
+    "expected": "wew4"
+  },
+  {
+    "input": "hỏeo",
+    "expected": "hwew4"
+  },
+  {
+    "input": "õeo",
+    "expected": "wew3"
+  },
+  {
+    "input": "hõeo",
+    "expected": "hwew3"
+  },
+  {
+    "input": "ọeo",
+    "expected": "wew6"
+  },
+  {
+    "input": "họeo",
+    "expected": "hwew6"
+  },
+  {
+    "input": "ueo",
+    "expected": "wew1"
+  },
+  {
+    "input": "hueo",
+    "expected": "hwew1"
+  },
+  {
+    "input": "uéo",
+    "expected": "wew5"
+  },
+  {
+    "input": "huéo",
+    "expected": "hwew5"
+  },
+  {
+    "input": "uèo",
+    "expected": "wew2"
+  },
+  {
+    "input": "huèo",
+    "expected": "hwew2"
+  },
+  {
+    "input": "uẻo",
+    "expected": "wew4"
+  },
+  {
+    "input": "huẻo",
+    "expected": "hwew4"
+  },
+  {
+    "input": "uẽo",
+    "expected": "wew3"
+  },
+  {
+    "input": "huẽo",
+    "expected": "hwew3"
+  },
+  {
+    "input": "uẹo",
+    "expected": "wew6"
+  },
+  {
+    "input": "huẹo",
+    "expected": "hwew6"
+  },
+  {
+    "input": "uai",
+    "expected": "waj1"
+  },
+  {
+    "input": "huai",
+    "expected": "hwaj1"
+  },
+  {
+    "input": "uái",
+    "expected": "waj5"
+  },
+  {
+    "input": "huái",
+    "expected": "hwaj5"
+  },
+  {
+    "input": "uài",
+    "expected": "waj2"
+  },
+  {
+    "input": "huài",
+    "expected": "hwaj2"
+  },
+  {
+    "input": "uải",
+    "expected": "waj4"
+  },
+  {
+    "input": "huải",
+    "expected": "hwaj4"
+  },
+  {
+    "input": "uãi",
+    "expected": "waj3"
+  },
+  {
+    "input": "huãi",
+    "expected": "hwaj3"
+  },
+  {
+    "input": "uại",
+    "expected": "waj6"
+  },
+  {
+    "input": "huại",
+    "expected": "hwaj6"
+  },
+  {
+    "input": "uay",
+    "expected": "wăj1"
+  },
+  {
+    "input": "huay",
+    "expected": "hwăj1"
+  },
+  {
+    "input": "uáy",
+    "expected": "wăj5"
+  },
+  {
+    "input": "huáy",
+    "expected": "hwăj5"
+  },
+  {
+    "input": "uày",
+    "expected": "wăj2"
+  },
+  {
+    "input": "huày",
+    "expected": "hwăj2"
+  },
+  {
+    "input": "uảy",
+    "expected": "wăj4"
+  },
+  {
+    "input": "huảy",
+    "expected": "hwăj4"
+  },
+  {
+    "input": "uãy",
+    "expected": "wăj3"
+  },
+  {
+    "input": "huãy",
+    "expected": "hwăj3"
+  },
+  {
+    "input": "uạy",
+    "expected": "wăj6"
+  },
+  {
+    "input": "huạy",
+    "expected": "hwăj6"
+  },
+  {
+    "input": "uây",
+    "expected": "wɤ̆j1"
+  },
+  {
+    "input": "huây",
+    "expected": "hăj1"
+  },
+  {
+    "input": "uấy",
+    "expected": "wɤ̆j5"
+  },
+  {
+    "input": "huấy",
+    "expected": "hwɤ̆j5"
+  },
+  {
+    "input": "uầy",
+    "expected": "wɤ̆j2"
+  },
+  {
+    "input": "huầy",
+    "expected": "hwɤ̆j2"
+  },
+  {
+    "input": "uẩy",
+    "expected": "wɤ̆j4"
+  },
+  {
+    "input": "huẩy",
+    "expected": "hwɤ̆j4"
+  },
+  {
+    "input": "uẫy",
+    "expected": "wɤ̆j3"
+  },
+  {
+    "input": "huẫy",
+    "expected": "hwɤ̆j3"
+  },
+  {
+    "input": "uậy",
+    "expected": "wɤ̆j6"
+  },
+  {
+    "input": "huậy",
+    "expected": "hwɤ̆j6"
+  },
+  {
+    "input": "bap",
+    "expected": "bap1"
+  },
+  {
+    "input": "bup",
+    "expected": "bup1"
+  },
+  {
+    "input": "băp",
+    "expected": "băp1"
+  },
+  {
+    "input": "bat",
+    "expected": "bat1"
+  },
+  {
+    "input": "but",
+    "expected": "but1"
+  },
+  {
+    "input": "băt",
+    "expected": "băt1"
+  },
+  {
+    "input": "bac",
+    "expected": "bak1"
+  },
+  {
+    "input": "buc",
+    "expected": "buk͡p1"
+  },
+  {
+    "input": "băc",
+    "expected": "băk5"
+  },
+  {
+    "input": "bam",
+    "expected": "bam1"
+  },
+  {
+    "input": "bum",
+    "expected": "bum1"
+  },
+  {
+    "input": "băm",
+    "expected": "băm1"
+  },
+  {
+    "input": "ban",
+    "expected": "ban1"
+  },
+  {
+    "input": "bun",
+    "expected": "bun1"
+  },
+  {
+    "input": "băn",
+    "expected": "băn1"
+  },
+  {
+    "input": "bang",
+    "expected": "baŋ1"
+  },
+  {
+    "input": "bung",
+    "expected": "buŋ͡m1"
+  },
+  {
+    "input": "băng",
+    "expected": "băŋ1"
+  },
+  {
+    "input": "banh",
+    "expected": "bɛɲ1"
+  },
+  {
+    "input": "bunh",
+    "expected": "buɲ1"
+  },
+  {
+    "input": "bănh",
+    "expected": "băɲ1"
+  },
+  {
+    "input": "bach",
+    "expected": "batʃ1"
+  },
+  {
+    "input": "buch",
+    "expected": "butʃ1"
+  },
+  {
+    "input": "băch",
+    "expected": "bătʃ1"
+  },
+  {
+    "input": "bak",
+    "expected": "bak1"
+  },
+  {
+    "input": "buk",
+    "expected": "buk͡p1"
+  },
+  {
+    "input": "băk",
+    "expected": "băk1"
+  },
+  {
+    "input": "tap",
+    "expected": "tap1"
+  },
+  {
+    "input": "tup",
+    "expected": "tup1"
+  },
+  {
+    "input": "tăp",
+    "expected": "tăp1"
+  },
+  {
+    "input": "tat",
+    "expected": "tat1"
+  },
+  {
+    "input": "tut",
+    "expected": "tut1"
+  },
+  {
+    "input": "tăt",
+    "expected": "tăt1"
+  },
+  {
+    "input": "tac",
+    "expected": "tak1"
+  },
+  {
+    "input": "tuc",
+    "expected": "tuk͡p1"
+  },
+  {
+    "input": "tăc",
+    "expected": "tăk5"
+  },
+  {
+    "input": "tam",
+    "expected": "tam1"
+  },
+  {
+    "input": "tum",
+    "expected": "tum1"
+  },
+  {
+    "input": "tăm",
+    "expected": "tăm1"
+  },
+  {
+    "input": "tan",
+    "expected": "tan1"
+  },
+  {
+    "input": "tun",
+    "expected": "tun1"
+  },
+  {
+    "input": "tăn",
+    "expected": "tăn1"
+  },
+  {
+    "input": "tang",
+    "expected": "taŋ1"
+  },
+  {
+    "input": "tung",
+    "expected": "tuŋ͡m1"
+  },
+  {
+    "input": "tăng",
+    "expected": "tăŋ1"
+  },
+  {
+    "input": "tanh",
+    "expected": "tɛɲ1"
+  },
+  {
+    "input": "tunh",
+    "expected": "tuɲ1"
+  },
+  {
+    "input": "tănh",
+    "expected": "tăɲ1"
+  },
+  {
+    "input": "tach",
+    "expected": "tatʃ1"
+  },
+  {
+    "input": "tuch",
+    "expected": "tutʃ1"
+  },
+  {
+    "input": "tăch",
+    "expected": "tătʃ1"
+  },
+  {
+    "input": "tak",
+    "expected": "tatʃ5"
+  },
+  {
+    "input": "tuk",
+    "expected": "tuk͡p1"
+  },
+  {
+    "input": "tăk",
+    "expected": "tăk1"
+  },
+  {
+    "input": "thap",
+    "expected": "tʰap1"
+  },
+  {
+    "input": "thup",
+    "expected": "tʰup1"
+  },
+  {
+    "input": "thăp",
+    "expected": "tʰăp1"
+  },
+  {
+    "input": "that",
+    "expected": "tʰat1"
+  },
+  {
+    "input": "thut",
+    "expected": "tʰut1"
+  },
+  {
+    "input": "thăt",
+    "expected": "tʰăt1"
+  },
+  {
+    "input": "thac",
+    "expected": "tʰak1"
+  },
+  {
+    "input": "thuc",
+    "expected": "tʰuk͡p1"
+  },
+  {
+    "input": "thăc",
+    "expected": "tʰăk1"
+  },
+  {
+    "input": "tham",
+    "expected": "tʰam1"
+  },
+  {
+    "input": "thum",
+    "expected": "tʰum1"
+  },
+  {
+    "input": "thăm",
+    "expected": "tʰăm1"
+  },
+  {
+    "input": "than",
+    "expected": "tʰan1"
+  },
+  {
+    "input": "thun",
+    "expected": "tʰun1"
+  },
+  {
+    "input": "thăn",
+    "expected": "tʰăn1"
+  },
+  {
+    "input": "thang",
+    "expected": "tʰaŋ1"
+  },
+  {
+    "input": "thung",
+    "expected": "tʰuŋ͡m1"
+  },
+  {
+    "input": "thăng",
+    "expected": "tʰăŋ1"
+  },
+  {
+    "input": "thanh",
+    "expected": "tʰɛɲ1"
+  },
+  {
+    "input": "thunh",
+    "expected": "tʰuɲ1"
+  },
+  {
+    "input": "thănh",
+    "expected": "tʰăɲ1"
+  },
+  {
+    "input": "thach",
+    "expected": "tʰatʃ1"
+  },
+  {
+    "input": "thuch",
+    "expected": "tʰutʃ1"
+  },
+  {
+    "input": "thăch",
+    "expected": "tʰătʃ1"
+  },
+  {
+    "input": "thak",
+    "expected": "tʰɛn1"
+  },
+  {
+    "input": "thuk",
+    "expected": "tʰuk͡p1"
+  },
+  {
+    "input": "thăk",
+    "expected": "tʰăk5"
+  },
+  {
+    "input": "đap",
+    "expected": "dap1"
+  },
+  {
+    "input": "đup",
+    "expected": "dup1"
+  },
+  {
+    "input": "đăp",
+    "expected": "dăp1"
+  },
+  {
+    "input": "đat",
+    "expected": "dat1"
+  },
+  {
+    "input": "đut",
+    "expected": "dut1"
+  },
+  {
+    "input": "đăt",
+    "expected": "dăk5"
+  },
+  {
+    "input": "đac",
+    "expected": "dak1"
+  },
+  {
+    "input": "đuc",
+    "expected": "duk͡p1"
+  },
+  {
+    "input": "đăc",
+    "expected": "dăk5"
+  },
+  {
+    "input": "đam",
+    "expected": "dam1"
+  },
+  {
+    "input": "đum",
+    "expected": "dum1"
+  },
+  {
+    "input": "đăm",
+    "expected": "dăm1"
+  },
+  {
+    "input": "đan",
+    "expected": "dan1"
+  },
+  {
+    "input": "đun",
+    "expected": "dun1"
+  },
+  {
+    "input": "đăn",
+    "expected": "dăn1"
+  },
+  {
+    "input": "đang",
+    "expected": "daŋ1"
+  },
+  {
+    "input": "đung",
+    "expected": "duŋ͡m1"
+  },
+  {
+    "input": "đăng",
+    "expected": "dăŋ1"
+  },
+  {
+    "input": "đanh",
+    "expected": "dɛɲ1"
+  },
+  {
+    "input": "đunh",
+    "expected": "duɲ1"
+  },
+  {
+    "input": "đănh",
+    "expected": "dăɲ1"
+  },
+  {
+    "input": "đach",
+    "expected": "datʃ1"
+  },
+  {
+    "input": "đuch",
+    "expected": "dutʃ1"
+  },
+  {
+    "input": "đăch",
+    "expected": "dătʃ1"
+  },
+  {
+    "input": "đak",
+    "expected": "dak1"
+  },
+  {
+    "input": "đuk",
+    "expected": "duk͡p1"
+  },
+  {
+    "input": "đăk",
+    "expected": "dăk5"
+  },
+  {
+    "input": "chap",
+    "expected": "cap1"
+  },
+  {
+    "input": "chup",
+    "expected": "cup1"
+  },
+  {
+    "input": "chăp",
+    "expected": "căp1"
+  },
+  {
+    "input": "chat",
+    "expected": "cat1"
+  },
+  {
+    "input": "chut",
+    "expected": "cut1"
+  },
+  {
+    "input": "chăt",
+    "expected": "căt1"
+  },
+  {
+    "input": "chac",
+    "expected": "cak1"
+  },
+  {
+    "input": "chuc",
+    "expected": "cuk͡p1"
+  },
+  {
+    "input": "chăc",
+    "expected": "căk1"
+  },
+  {
+    "input": "cham",
+    "expected": "cam1"
+  },
+  {
+    "input": "chum",
+    "expected": "cum1"
+  },
+  {
+    "input": "chăm",
+    "expected": "căm1"
+  },
+  {
+    "input": "chan",
+    "expected": "can1"
+  },
+  {
+    "input": "chun",
+    "expected": "cun1"
+  },
+  {
+    "input": "chăn",
+    "expected": "căn1"
+  },
+  {
+    "input": "chang",
+    "expected": "caŋ1"
+  },
+  {
+    "input": "chung",
+    "expected": "cuŋ͡m1"
+  },
+  {
+    "input": "chăng",
+    "expected": "căŋ1"
+  },
+  {
+    "input": "chanh",
+    "expected": "cɛɲ1"
+  },
+  {
+    "input": "chunh",
+    "expected": "cuɲ1"
+  },
+  {
+    "input": "chănh",
+    "expected": "căɲ1"
+  },
+  {
+    "input": "chach",
+    "expected": "catʃ1"
+  },
+  {
+    "input": "chuch",
+    "expected": "cutʃ1"
+  },
+  {
+    "input": "chăch",
+    "expected": "cătʃ1"
+  },
+  {
+    "input": "chak",
+    "expected": "cak1"
+  },
+  {
+    "input": "chuk",
+    "expected": "cuk͡p1"
+  },
+  {
+    "input": "chăk",
+    "expected": "căk1"
+  },
+  {
+    "input": "khap",
+    "expected": "xap1"
+  },
+  {
+    "input": "khup",
+    "expected": "xup1"
+  },
+  {
+    "input": "khăp",
+    "expected": "xăp1"
+  },
+  {
+    "input": "khat",
+    "expected": "xat1"
+  },
+  {
+    "input": "khut",
+    "expected": "xut1"
+  },
+  {
+    "input": "khăt",
+    "expected": "xăt1"
+  },
+  {
+    "input": "khac",
+    "expected": "xak1"
+  },
+  {
+    "input": "khuc",
+    "expected": "xuk͡p1"
+  },
+  {
+    "input": "khăc",
+    "expected": "xăk1"
+  },
+  {
+    "input": "kham",
+    "expected": "xam1"
+  },
+  {
+    "input": "khum",
+    "expected": "xum1"
+  },
+  {
+    "input": "khăm",
+    "expected": "xăm1"
+  },
+  {
+    "input": "khan",
+    "expected": "xan1"
+  },
+  {
+    "input": "khun",
+    "expected": "kɤ2 hun1"
+  },
+  {
+    "input": "khăn",
+    "expected": "xăn1"
+  },
+  {
+    "input": "khang",
+    "expected": "xaŋ1"
+  },
+  {
+    "input": "khung",
+    "expected": "xuŋ͡m1"
+  },
+  {
+    "input": "khăng",
+    "expected": "xăŋ1"
+  },
+  {
+    "input": "khanh",
+    "expected": "xɛɲ1"
+  },
+  {
+    "input": "khunh",
+    "expected": "xuɲ1"
+  },
+  {
+    "input": "khănh",
+    "expected": "xăɲ1"
+  },
+  {
+    "input": "khach",
+    "expected": "xatʃ1"
+  },
+  {
+    "input": "khuch",
+    "expected": "xutʃ1"
+  },
+  {
+    "input": "khăch",
+    "expected": "xătʃ1"
+  },
+  {
+    "input": "khak",
+    "expected": "xak1"
+  },
+  {
+    "input": "khuk",
+    "expected": "xuk͡p1"
+  },
+  {
+    "input": "khăk",
+    "expected": "xăk1"
+  },
+  {
+    "input": "gap",
+    "expected": "ɣap1"
+  },
+  {
+    "input": "gup",
+    "expected": "ɣup1"
+  },
+  {
+    "input": "găp",
+    "expected": "ɣăp1"
+  },
+  {
+    "input": "gat",
+    "expected": "ɣat1"
+  },
+  {
+    "input": "gut",
+    "expected": "ɣut1"
+  },
+  {
+    "input": "găt",
+    "expected": "ɣăt1"
+  },
+  {
+    "input": "gac",
+    "expected": "ɣak1"
+  },
+  {
+    "input": "guc",
+    "expected": "ɣuk͡p1"
+  },
+  {
+    "input": "găc",
+    "expected": "ɣăk1"
+  },
+  {
+    "input": "gam",
+    "expected": "ɣam1"
+  },
+  {
+    "input": "gum",
+    "expected": "ɣum1"
+  },
+  {
+    "input": "găm",
+    "expected": "ɣăm1"
+  },
+  {
+    "input": "gan",
+    "expected": "ɣan1"
+  },
+  {
+    "input": "gun",
+    "expected": "ɣun1"
+  },
+  {
+    "input": "găn",
+    "expected": "ɣăn1"
+  },
+  {
+    "input": "gang",
+    "expected": "ɣaŋ1"
+  },
+  {
+    "input": "gung",
+    "expected": "ɣuŋ͡m1"
+  },
+  {
+    "input": "găng",
+    "expected": "ɣăŋ1"
+  },
+  {
+    "input": "ganh",
+    "expected": "ɣɛɲ1"
+  },
+  {
+    "input": "gunh",
+    "expected": "ɣuɲ1"
+  },
+  {
+    "input": "gănh",
+    "expected": "ɣăɲ1"
+  },
+  {
+    "input": "gach",
+    "expected": "ɣatʃ1"
+  },
+  {
+    "input": "guch",
+    "expected": "ɣutʃ1"
+  },
+  {
+    "input": "găch",
+    "expected": "ɣătʃ1"
+  },
+  {
+    "input": "gak",
+    "expected": "ɣak1"
+  },
+  {
+    "input": "guk",
+    "expected": "ɣuk͡p1"
+  },
+  {
+    "input": "găk",
+    "expected": "ɣăk1"
+  },
+  {
+    "input": "lap",
+    "expected": "lap1"
+  },
+  {
+    "input": "lup",
+    "expected": "lup1"
+  },
+  {
+    "input": "lăp",
+    "expected": "lăp5"
+  },
+  {
+    "input": "lat",
+    "expected": "lat1"
+  },
+  {
+    "input": "lut",
+    "expected": "lut1"
+  },
+  {
+    "input": "lăt",
+    "expected": "lăt1"
+  },
+  {
+    "input": "lac",
+    "expected": "lak1"
+  },
+  {
+    "input": "luc",
+    "expected": "luk͡p1"
+  },
+  {
+    "input": "lăc",
+    "expected": "lăk1"
+  },
+  {
+    "input": "lam",
+    "expected": "lam1"
+  },
+  {
+    "input": "lum",
+    "expected": "lum1"
+  },
+  {
+    "input": "lăm",
+    "expected": "lăm1"
+  },
+  {
+    "input": "lan",
+    "expected": "lan1"
+  },
+  {
+    "input": "lun",
+    "expected": "lun1"
+  },
+  {
+    "input": "lăn",
+    "expected": "lăn1"
+  },
+  {
+    "input": "lang",
+    "expected": "laŋ1"
+  },
+  {
+    "input": "lung",
+    "expected": "luŋ͡m1"
+  },
+  {
+    "input": "lăng",
+    "expected": "lăŋ1"
+  },
+  {
+    "input": "lanh",
+    "expected": "lɛɲ1"
+  },
+  {
+    "input": "lunh",
+    "expected": "luɲ1"
+  },
+  {
+    "input": "lănh",
+    "expected": "lăɲ1"
+  },
+  {
+    "input": "lach",
+    "expected": "latʃ1"
+  },
+  {
+    "input": "luch",
+    "expected": "lutʃ1"
+  },
+  {
+    "input": "lăch",
+    "expected": "lătʃ1"
+  },
+  {
+    "input": "lak",
+    "expected": "lăk5"
+  },
+  {
+    "input": "luk",
+    "expected": "luk͡p1"
+  },
+  {
+    "input": "lăk",
+    "expected": "lăk5"
+  },
+  {
+    "input": "map",
+    "expected": "map1"
+  },
+  {
+    "input": "mup",
+    "expected": "mup1"
+  },
+  {
+    "input": "măp",
+    "expected": "măp1"
+  },
+  {
+    "input": "mat",
+    "expected": "mat1"
+  },
+  {
+    "input": "mut",
+    "expected": "mut1"
+  },
+  {
+    "input": "măt",
+    "expected": "măt1"
+  },
+  {
+    "input": "mac",
+    "expected": "mak1"
+  },
+  {
+    "input": "muc",
+    "expected": "muk͡p1"
+  },
+  {
+    "input": "măc",
+    "expected": "măk1"
+  },
+  {
+    "input": "mam",
+    "expected": "mam1"
+  },
+  {
+    "input": "mum",
+    "expected": "mum1"
+  },
+  {
+    "input": "măm",
+    "expected": "măm1"
+  },
+  {
+    "input": "man",
+    "expected": "man1"
+  },
+  {
+    "input": "mun",
+    "expected": "mun1"
+  },
+  {
+    "input": "măn",
+    "expected": "măn1"
+  },
+  {
+    "input": "mang",
+    "expected": "maŋ1"
+  },
+  {
+    "input": "mung",
+    "expected": "muŋ͡m1"
+  },
+  {
+    "input": "măng",
+    "expected": "măŋ1"
+  },
+  {
+    "input": "manh",
+    "expected": "mɛɲ1"
+  },
+  {
+    "input": "munh",
+    "expected": "muɲ1"
+  },
+  {
+    "input": "mănh",
+    "expected": "măɲ1"
+  },
+  {
+    "input": "mach",
+    "expected": "matʃ1"
+  },
+  {
+    "input": "much",
+    "expected": "mutʃ1"
+  },
+  {
+    "input": "măch",
+    "expected": "mătʃ1"
+  },
+  {
+    "input": "mak",
+    "expected": "mak1"
+  },
+  {
+    "input": "muk",
+    "expected": "muk͡p1"
+  },
+  {
+    "input": "măk",
+    "expected": "măk1"
+  },
+  {
+    "input": "nap",
+    "expected": "nap1"
+  },
+  {
+    "input": "nup",
+    "expected": "nup5"
+  },
+  {
+    "input": "năp",
+    "expected": "năp1"
+  },
+  {
+    "input": "nat",
+    "expected": "nat1"
+  },
+  {
+    "input": "nut",
+    "expected": "nut1"
+  },
+  {
+    "input": "năt",
+    "expected": "năt1"
+  },
+  {
+    "input": "nac",
+    "expected": "nak1"
+  },
+  {
+    "input": "nuc",
+    "expected": "nuk͡p1"
+  },
+  {
+    "input": "năc",
+    "expected": "năk1"
+  },
+  {
+    "input": "nam",
+    "expected": "nam1"
+  },
+  {
+    "input": "num",
+    "expected": "num1"
+  },
+  {
+    "input": "năm",
+    "expected": "năm1"
+  },
+  {
+    "input": "nan",
+    "expected": "nan1"
+  },
+  {
+    "input": "nun",
+    "expected": "nun1"
+  },
+  {
+    "input": "năn",
+    "expected": "năn1"
+  },
+  {
+    "input": "nang",
+    "expected": "naŋ1"
+  },
+  {
+    "input": "nung",
+    "expected": "nuŋ͡m1"
+  },
+  {
+    "input": "năng",
+    "expected": "năŋ1"
+  },
+  {
+    "input": "nanh",
+    "expected": "nɛɲ1"
+  },
+  {
+    "input": "nunh",
+    "expected": "nuɲ1"
+  },
+  {
+    "input": "nănh",
+    "expected": "năɲ1"
+  },
+  {
+    "input": "nach",
+    "expected": "natʃ1"
+  },
+  {
+    "input": "nuch",
+    "expected": "nutʃ1"
+  },
+  {
+    "input": "năch",
+    "expected": "nătʃ1"
+  },
+  {
+    "input": "nak",
+    "expected": "nak1"
+  },
+  {
+    "input": "nuk",
+    "expected": "nuk͡p1"
+  },
+  {
+    "input": "năk",
+    "expected": "năk1"
+  },
+  {
+    "input": "nghap",
+    "expected": "ŋap1"
+  },
+  {
+    "input": "nghup",
+    "expected": "ŋup1"
+  },
+  {
+    "input": "nghăp",
+    "expected": "ŋăp1"
+  },
+  {
+    "input": "nghat",
+    "expected": "ŋat1"
+  },
+  {
+    "input": "nghut",
+    "expected": "ŋut1"
+  },
+  {
+    "input": "nghăt",
+    "expected": "ŋăt1"
+  },
+  {
+    "input": "nghac",
+    "expected": "ŋak1"
+  },
+  {
+    "input": "nghuc",
+    "expected": "ŋuk͡p1"
+  },
+  {
+    "input": "nghăc",
+    "expected": "ŋăk1"
+  },
+  {
+    "input": "ngham",
+    "expected": "ŋam1"
+  },
+  {
+    "input": "nghum",
+    "expected": "ŋum1"
+  },
+  {
+    "input": "nghăm",
+    "expected": "ŋăm1"
+  },
+  {
+    "input": "nghan",
+    "expected": "ŋan1"
+  },
+  {
+    "input": "nghun",
+    "expected": "ŋun1"
+  },
+  {
+    "input": "nghăn",
+    "expected": "ŋăn1"
+  },
+  {
+    "input": "nghang",
+    "expected": "ŋaŋ1"
+  },
+  {
+    "input": "nghung",
+    "expected": "ŋuŋ͡m1"
+  },
+  {
+    "input": "nghăng",
+    "expected": "ŋăŋ1"
+  },
+  {
+    "input": "nghanh",
+    "expected": "ŋɛɲ1"
+  },
+  {
+    "input": "nghunh",
+    "expected": "ŋuɲ1"
+  },
+  {
+    "input": "nghănh",
+    "expected": "ŋăɲ1"
+  },
+  {
+    "input": "nghach",
+    "expected": "ŋatʃ1"
+  },
+  {
+    "input": "nghuch",
+    "expected": "ŋutʃ1"
+  },
+  {
+    "input": "nghăch",
+    "expected": "ŋătʃ1"
+  },
+  {
+    "input": "nghak",
+    "expected": "ŋak1"
+  },
+  {
+    "input": "nghuk",
+    "expected": "ŋuk͡p1"
+  },
+  {
+    "input": "nghăk",
+    "expected": "ŋăk1"
+  },
+  {
+    "input": "nhap",
+    "expected": "ɲap1"
+  },
+  {
+    "input": "nhup",
+    "expected": "ɲup1"
+  },
+  {
+    "input": "nhăp",
+    "expected": "ɲăp1"
+  },
+  {
+    "input": "nhat",
+    "expected": "ɲat1"
+  },
+  {
+    "input": "nhut",
+    "expected": "ɲut1"
+  },
+  {
+    "input": "nhăt",
+    "expected": "ɲăt1"
+  },
+  {
+    "input": "nhac",
+    "expected": "ɲak1"
+  },
+  {
+    "input": "nhuc",
+    "expected": "ɲuk͡p1"
+  },
+  {
+    "input": "nhăc",
+    "expected": "ɲăk1"
+  },
+  {
+    "input": "nham",
+    "expected": "ɲam1"
+  },
+  {
+    "input": "nhum",
+    "expected": "ɲum1"
+  },
+  {
+    "input": "nhăm",
+    "expected": "ɲăm1"
+  },
+  {
+    "input": "nhan",
+    "expected": "ɲan1"
+  },
+  {
+    "input": "nhun",
+    "expected": "ɲun1"
+  },
+  {
+    "input": "nhăn",
+    "expected": "ɲăn1"
+  },
+  {
+    "input": "nhang",
+    "expected": "ɲaŋ1"
+  },
+  {
+    "input": "nhung",
+    "expected": "ɲuŋ͡m1"
+  },
+  {
+    "input": "nhăng",
+    "expected": "ɲăŋ1"
+  },
+  {
+    "input": "nhanh",
+    "expected": "ɲɛɲ1"
+  },
+  {
+    "input": "nhunh",
+    "expected": "ɲuɲ1"
+  },
+  {
+    "input": "nhănh",
+    "expected": "ɲăɲ1"
+  },
+  {
+    "input": "nhach",
+    "expected": "ɲatʃ1"
+  },
+  {
+    "input": "nhuch",
+    "expected": "ɲutʃ1"
+  },
+  {
+    "input": "nhăch",
+    "expected": "ɲătʃ1"
+  },
+  {
+    "input": "nhak",
+    "expected": "ɲak1"
+  },
+  {
+    "input": "nhuk",
+    "expected": "ɲuk͡p1"
+  },
+  {
+    "input": "nhăk",
+    "expected": "ɲăk1"
+  },
+  {
+    "input": "ngap",
+    "expected": "ŋap1"
+  },
+  {
+    "input": "ngup",
+    "expected": "ŋup1"
+  },
+  {
+    "input": "ngăp",
+    "expected": "ŋăp1"
+  },
+  {
+    "input": "ngat",
+    "expected": "ŋat1"
+  },
+  {
+    "input": "ngut",
+    "expected": "ŋut1"
+  },
+  {
+    "input": "ngăt",
+    "expected": "ŋăt1"
+  },
+  {
+    "input": "ngac",
+    "expected": "ŋak1"
+  },
+  {
+    "input": "nguc",
+    "expected": "ŋuk͡p1"
+  },
+  {
+    "input": "ngăc",
+    "expected": "ŋăk1"
+  },
+  {
+    "input": "ngam",
+    "expected": "ŋam1"
+  },
+  {
+    "input": "ngum",
+    "expected": "ŋum1"
+  },
+  {
+    "input": "ngăm",
+    "expected": "ŋăm1"
+  },
+  {
+    "input": "ngan",
+    "expected": "ŋan1"
+  },
+  {
+    "input": "ngun",
+    "expected": "ŋun1"
+  },
+  {
+    "input": "ngăn",
+    "expected": "ŋăn1"
+  },
+  {
+    "input": "ngang",
+    "expected": "ŋaŋ1"
+  },
+  {
+    "input": "ngung",
+    "expected": "ŋuŋ͡m1"
+  },
+  {
+    "input": "ngăng",
+    "expected": "ŋăŋ1"
+  },
+  {
+    "input": "nganh",
+    "expected": "ŋɛɲ1"
+  },
+  {
+    "input": "ngunh",
+    "expected": "ŋuɲ1"
+  },
+  {
+    "input": "ngănh",
+    "expected": "ŋăɲ1"
+  },
+  {
+    "input": "ngach",
+    "expected": "ŋatʃ1"
+  },
+  {
+    "input": "nguch",
+    "expected": "ŋutʃ1"
+  },
+  {
+    "input": "ngăch",
+    "expected": "ŋătʃ1"
+  },
+  {
+    "input": "ngak",
+    "expected": "ŋak1"
+  },
+  {
+    "input": "nguk",
+    "expected": "ŋuk͡p1"
+  },
+  {
+    "input": "ngăk",
+    "expected": "ŋăk1"
+  },
+  {
+    "input": "phap",
+    "expected": "fap1"
+  },
+  {
+    "input": "phup",
+    "expected": "fup1"
+  },
+  {
+    "input": "phăp",
+    "expected": "făp1"
+  },
+  {
+    "input": "phat",
+    "expected": "fat1"
+  },
+  {
+    "input": "phut",
+    "expected": "fut1"
+  },
+  {
+    "input": "phăt",
+    "expected": "făt1"
+  },
+  {
+    "input": "phac",
+    "expected": "fak1"
+  },
+  {
+    "input": "phuc",
+    "expected": "fuk͡p1"
+  },
+  {
+    "input": "phăc",
+    "expected": "făk1"
+  },
+  {
+    "input": "pham",
+    "expected": "fam1"
+  },
+  {
+    "input": "phum",
+    "expected": "fun1"
+  },
+  {
+    "input": "phăm",
+    "expected": "făm1"
+  },
+  {
+    "input": "phan",
+    "expected": "fan1"
+  },
+  {
+    "input": "phun",
+    "expected": "fun1"
+  },
+  {
+    "input": "phăn",
+    "expected": "făn1"
+  },
+  {
+    "input": "phang",
+    "expected": "faŋ1"
+  },
+  {
+    "input": "phung",
+    "expected": "fuŋ͡m1"
+  },
+  {
+    "input": "phăng",
+    "expected": "făŋ1"
+  },
+  {
+    "input": "phanh",
+    "expected": "fɛɲ1"
+  },
+  {
+    "input": "phunh",
+    "expected": "fuɲ1"
+  },
+  {
+    "input": "phănh",
+    "expected": "făɲ1"
+  },
+  {
+    "input": "phach",
+    "expected": "fatʃ1"
+  },
+  {
+    "input": "phuch",
+    "expected": "futʃ1"
+  },
+  {
+    "input": "phăch",
+    "expected": "fătʃ1"
+  },
+  {
+    "input": "phak",
+    "expected": "fak1"
+  },
+  {
+    "input": "phuk",
+    "expected": "fuk͡p1"
+  },
+  {
+    "input": "phăk",
+    "expected": "făk1"
+  },
+  {
+    "input": "vap",
+    "expected": "vap1"
+  },
+  {
+    "input": "vup",
+    "expected": "vup1"
+  },
+  {
+    "input": "văp",
+    "expected": "văp1"
+  },
+  {
+    "input": "vat",
+    "expected": "vat1"
+  },
+  {
+    "input": "vut",
+    "expected": "vut1"
+  },
+  {
+    "input": "văt",
+    "expected": "văt1"
+  },
+  {
+    "input": "vac",
+    "expected": "vak1"
+  },
+  {
+    "input": "vuc",
+    "expected": "vuk͡p1"
+  },
+  {
+    "input": "văc",
+    "expected": "văk1"
+  },
+  {
+    "input": "vam",
+    "expected": "vam1"
+  },
+  {
+    "input": "vum",
+    "expected": "vum1"
+  },
+  {
+    "input": "văm",
+    "expected": "văm1"
+  },
+  {
+    "input": "van",
+    "expected": "van1"
+  },
+  {
+    "input": "vun",
+    "expected": "vun1"
+  },
+  {
+    "input": "văn",
+    "expected": "văn1"
+  },
+  {
+    "input": "vang",
+    "expected": "vaŋ1"
+  },
+  {
+    "input": "vung",
+    "expected": "vuŋ͡m1"
+  },
+  {
+    "input": "văng",
+    "expected": "văŋ1"
+  },
+  {
+    "input": "vanh",
+    "expected": "vɛɲ1"
+  },
+  {
+    "input": "vunh",
+    "expected": "vuɲ1"
+  },
+  {
+    "input": "vănh",
+    "expected": "văɲ1"
+  },
+  {
+    "input": "vach",
+    "expected": "vatʃ1"
+  },
+  {
+    "input": "vuch",
+    "expected": "vutʃ1"
+  },
+  {
+    "input": "văch",
+    "expected": "vătʃ1"
+  },
+  {
+    "input": "vak",
+    "expected": "vak1"
+  },
+  {
+    "input": "vuk",
+    "expected": "vuk͡p1"
+  },
+  {
+    "input": "văk",
+    "expected": "văk1"
+  },
+  {
+    "input": "xap",
+    "expected": "sap1"
+  },
+  {
+    "input": "xup",
+    "expected": "sup1"
+  },
+  {
+    "input": "xăp",
+    "expected": "săp1"
+  },
+  {
+    "input": "xat",
+    "expected": "sat1"
+  },
+  {
+    "input": "xut",
+    "expected": "sut1"
+  },
+  {
+    "input": "xăt",
+    "expected": "săt1"
+  },
+  {
+    "input": "xac",
+    "expected": "sak1"
+  },
+  {
+    "input": "xuc",
+    "expected": "suk͡p1"
+  },
+  {
+    "input": "xăc",
+    "expected": "săk1"
+  },
+  {
+    "input": "xam",
+    "expected": "sam1"
+  },
+  {
+    "input": "xum",
+    "expected": "sum1"
+  },
+  {
+    "input": "xăm",
+    "expected": "săm1"
+  },
+  {
+    "input": "xan",
+    "expected": "san1"
+  },
+  {
+    "input": "xun",
+    "expected": "sun1"
+  },
+  {
+    "input": "xăn",
+    "expected": "săn1"
+  },
+  {
+    "input": "xang",
+    "expected": "saŋ1"
+  },
+  {
+    "input": "xung",
+    "expected": "suŋ͡m1"
+  },
+  {
+    "input": "xăng",
+    "expected": "săŋ1"
+  },
+  {
+    "input": "xanh",
+    "expected": "sɛɲ1"
+  },
+  {
+    "input": "xunh",
+    "expected": "suɲ1"
+  },
+  {
+    "input": "xănh",
+    "expected": "săɲ1"
+  },
+  {
+    "input": "xach",
+    "expected": "satʃ1"
+  },
+  {
+    "input": "xuch",
+    "expected": "sutʃ1"
+  },
+  {
+    "input": "xăch",
+    "expected": "sătʃ1"
+  },
+  {
+    "input": "xak",
+    "expected": "sak1"
+  },
+  {
+    "input": "xuk",
+    "expected": "suk͡p1"
+  },
+  {
+    "input": "xăk",
+    "expected": "săk1"
+  },
+  {
+    "input": "dap",
+    "expected": "zap5"
+  },
+  {
+    "input": "dup",
+    "expected": "zup1"
+  },
+  {
+    "input": "dăp",
+    "expected": "zăp1"
+  },
+  {
+    "input": "dat",
+    "expected": "zat1"
+  },
+  {
+    "input": "dut",
+    "expected": "zut1"
+  },
+  {
+    "input": "dăt",
+    "expected": "zăt1"
+  },
+  {
+    "input": "dac",
+    "expected": "zak1"
+  },
+  {
+    "input": "duc",
+    "expected": "zuk͡p1"
+  },
+  {
+    "input": "dăc",
+    "expected": "zăk1"
+  },
+  {
+    "input": "dam",
+    "expected": "de2 ka1 mɛt5"
+  },
+  {
+    "input": "dum",
+    "expected": "zum1"
+  },
+  {
+    "input": "dăm",
+    "expected": "zăm1"
+  },
+  {
+    "input": "dan",
+    "expected": "zan1"
+  },
+  {
+    "input": "dun",
+    "expected": "zun1"
+  },
+  {
+    "input": "dăn",
+    "expected": "zăn1"
+  },
+  {
+    "input": "dang",
+    "expected": "zaŋ1"
+  },
+  {
+    "input": "dung",
+    "expected": "zuŋ͡m1"
+  },
+  {
+    "input": "dăng",
+    "expected": "zăŋ1"
+  },
+  {
+    "input": "danh",
+    "expected": "zɛɲ1"
+  },
+  {
+    "input": "dunh",
+    "expected": "zuɲ1"
+  },
+  {
+    "input": "dănh",
+    "expected": "zăɲ1"
+  },
+  {
+    "input": "dach",
+    "expected": "zatʃ1"
+  },
+  {
+    "input": "duch",
+    "expected": "zutʃ1"
+  },
+  {
+    "input": "dăch",
+    "expected": "zătʃ1"
+  },
+  {
+    "input": "dak",
+    "expected": "dăk5"
+  },
+  {
+    "input": "duk",
+    "expected": "zuk͡p1"
+  },
+  {
+    "input": "dăk",
+    "expected": "zăk1"
+  },
+  {
+    "input": "hap",
+    "expected": "hap1"
+  },
+  {
+    "input": "hup",
+    "expected": "hup1"
+  },
+  {
+    "input": "hăp",
+    "expected": "hăp1"
+  },
+  {
+    "input": "hat",
+    "expected": "hat1"
+  },
+  {
+    "input": "hut",
+    "expected": "hut5"
+  },
+  {
+    "input": "hăt",
+    "expected": "hăt1"
+  },
+  {
+    "input": "hac",
+    "expected": "hak1"
+  },
+  {
+    "input": "huc",
+    "expected": "huk͡p1"
+  },
+  {
+    "input": "hăc",
+    "expected": "hăk1"
+  },
+  {
+    "input": "ham",
+    "expected": "ham1"
+  },
+  {
+    "input": "hum",
+    "expected": "hum1"
+  },
+  {
+    "input": "hăm",
+    "expected": "hăm1"
+  },
+  {
+    "input": "han",
+    "expected": "han1"
+  },
+  {
+    "input": "hun",
+    "expected": "hun1"
+  },
+  {
+    "input": "hăn",
+    "expected": "hăn1"
+  },
+  {
+    "input": "hang",
+    "expected": "haŋ1"
+  },
+  {
+    "input": "hung",
+    "expected": "huŋ͡m1"
+  },
+  {
+    "input": "hăng",
+    "expected": "hăŋ1"
+  },
+  {
+    "input": "hanh",
+    "expected": "hɛɲ1"
+  },
+  {
+    "input": "hunh",
+    "expected": "huɲ1"
+  },
+  {
+    "input": "hănh",
+    "expected": "hăɲ1"
+  },
+  {
+    "input": "hach",
+    "expected": "hatʃ1"
+  },
+  {
+    "input": "huch",
+    "expected": "hutʃ1"
+  },
+  {
+    "input": "hăch",
+    "expected": "hătʃ1"
+  },
+  {
+    "input": "hak",
+    "expected": "hak1"
+  },
+  {
+    "input": "huk",
+    "expected": "huk͡p1"
+  },
+  {
+    "input": "hăk",
+    "expected": "hăk1"
+  },
+  {
+    "input": "pap",
+    "expected": "pap1"
+  },
+  {
+    "input": "pup",
+    "expected": "pup1"
+  },
+  {
+    "input": "păp",
+    "expected": "păp1"
+  },
+  {
+    "input": "pat",
+    "expected": "pat1"
+  },
+  {
+    "input": "put",
+    "expected": "put1"
+  },
+  {
+    "input": "păt",
+    "expected": "păt1"
+  },
+  {
+    "input": "pac",
+    "expected": "pak1"
+  },
+  {
+    "input": "puc",
+    "expected": "puk͡p1"
+  },
+  {
+    "input": "păc",
+    "expected": "păk1"
+  },
+  {
+    "input": "pam",
+    "expected": "pam1"
+  },
+  {
+    "input": "pum",
+    "expected": "pum1"
+  },
+  {
+    "input": "păm",
+    "expected": "păm1"
+  },
+  {
+    "input": "pan",
+    "expected": "pan1"
+  },
+  {
+    "input": "pun",
+    "expected": "pun1"
+  },
+  {
+    "input": "păn",
+    "expected": "păn1"
+  },
+  {
+    "input": "pang",
+    "expected": "baŋ1"
+  },
+  {
+    "input": "pung",
+    "expected": "puŋ͡m1"
+  },
+  {
+    "input": "păng",
+    "expected": "păŋ1"
+  },
+  {
+    "input": "panh",
+    "expected": "pɛɲ1"
+  },
+  {
+    "input": "punh",
+    "expected": "puɲ1"
+  },
+  {
+    "input": "pănh",
+    "expected": "păɲ1"
+  },
+  {
+    "input": "pach",
+    "expected": "patʃ1"
+  },
+  {
+    "input": "puch",
+    "expected": "putʃ1"
+  },
+  {
+    "input": "păch",
+    "expected": "pătʃ1"
+  },
+  {
+    "input": "pak",
+    "expected": "pak1"
+  },
+  {
+    "input": "puk",
+    "expected": "puk͡p1"
+  },
+  {
+    "input": "păk",
+    "expected": "păk1"
+  },
+  {
+    "input": "quap",
+    "expected": "kwap1"
+  },
+  {
+    "input": "quup",
+    "expected": "kwup1"
+  },
+  {
+    "input": "quăp",
+    "expected": "kwăp1"
+  },
+  {
+    "input": "quat",
+    "expected": "kwat1"
+  },
+  {
+    "input": "quut",
+    "expected": "kwut1"
+  },
+  {
+    "input": "quăt",
+    "expected": "kwăt1"
+  },
+  {
+    "input": "quac",
+    "expected": "kwak1"
+  },
+  {
+    "input": "quuc",
+    "expected": "kwuk͡p1"
+  },
+  {
+    "input": "quăc",
+    "expected": "kwăk1"
+  },
+  {
+    "input": "quam",
+    "expected": "kwam1"
+  },
+  {
+    "input": "quum",
+    "expected": "kwum1"
+  },
+  {
+    "input": "quăm",
+    "expected": "kwăm1"
+  },
+  {
+    "input": "quan",
+    "expected": "kwan1"
+  },
+  {
+    "input": "quun",
+    "expected": "kwun1"
+  },
+  {
+    "input": "quăn",
+    "expected": "kwăn1"
+  },
+  {
+    "input": "quung",
+    "expected": "kwuŋ͡m1"
+  },
+  {
+    "input": "quăng",
+    "expected": "kwăŋ1"
+  },
+  {
+    "input": "quanh",
+    "expected": "kwɛɲ1"
+  },
+  {
+    "input": "quunh",
+    "expected": "kwuɲ1"
+  },
+  {
+    "input": "quănh",
+    "expected": "kwăɲ1"
+  },
+  {
+    "input": "quach",
+    "expected": "kwatʃ1"
+  },
+  {
+    "input": "quuch",
+    "expected": "kwutʃ1"
+  },
+  {
+    "input": "quăch",
+    "expected": "kwătʃ1"
+  },
+  {
+    "input": "quak",
+    "expected": "kwak1"
+  },
+  {
+    "input": "quuk",
+    "expected": "kwuk͡p1"
+  },
+  {
+    "input": "quăk",
+    "expected": "kwăk1"
+  },
+  {
+    "input": "giap",
+    "expected": "jap1"
+  },
+  {
+    "input": "giup",
+    "expected": "jup1"
+  },
+  {
+    "input": "giăp",
+    "expected": "jăp1"
+  },
+  {
+    "input": "giat",
+    "expected": "jat1"
+  },
+  {
+    "input": "giut",
+    "expected": "jut1"
+  },
+  {
+    "input": "giăt",
+    "expected": "jăt1"
+  },
+  {
+    "input": "giac",
+    "expected": "jak1"
+  },
+  {
+    "input": "giuc",
+    "expected": "juk͡p1"
+  },
+  {
+    "input": "giăc",
+    "expected": "jăk1"
+  },
+  {
+    "input": "giam",
+    "expected": "jam1"
+  },
+  {
+    "input": "gium",
+    "expected": "jum1"
+  },
+  {
+    "input": "giăm",
+    "expected": "jăm1"
+  },
+  {
+    "input": "gian",
+    "expected": "jan1"
+  },
+  {
+    "input": "giun",
+    "expected": "jun1"
+  },
+  {
+    "input": "giăn",
+    "expected": "jăn1"
+  },
+  {
+    "input": "giang",
+    "expected": "jaŋ1"
+  },
+  {
+    "input": "giung",
+    "expected": "juŋ͡m1"
+  },
+  {
+    "input": "giăng",
+    "expected": "jăŋ1"
+  },
+  {
+    "input": "gianh",
+    "expected": "jɛɲ1"
+  },
+  {
+    "input": "giunh",
+    "expected": "juɲ1"
+  },
+  {
+    "input": "giănh",
+    "expected": "jăɲ1"
+  },
+  {
+    "input": "giach",
+    "expected": "jatʃ1"
+  },
+  {
+    "input": "giuch",
+    "expected": "jutʃ1"
+  },
+  {
+    "input": "giăch",
+    "expected": "jătʃ1"
+  },
+  {
+    "input": "giak",
+    "expected": "jak1"
+  },
+  {
+    "input": "giuk",
+    "expected": "juk͡p1"
+  },
+  {
+    "input": "giăk",
+    "expected": "jăk1"
+  },
+  {
+    "input": "trap",
+    "expected": "ʈap1"
+  },
+  {
+    "input": "trup",
+    "expected": "ʈup1"
+  },
+  {
+    "input": "trăp",
+    "expected": "ʈăp1"
+  },
+  {
+    "input": "trat",
+    "expected": "ʈat1"
+  },
+  {
+    "input": "trut",
+    "expected": "ʈut1"
+  },
+  {
+    "input": "trăt",
+    "expected": "ʈăt1"
+  },
+  {
+    "input": "trac",
+    "expected": "ʈak1"
+  },
+  {
+    "input": "truc",
+    "expected": "ʈuk͡p1"
+  },
+  {
+    "input": "trăc",
+    "expected": "ʈăk1"
+  },
+  {
+    "input": "tram",
+    "expected": "ʈam1"
+  },
+  {
+    "input": "trum",
+    "expected": "ʈum1"
+  },
+  {
+    "input": "trăm",
+    "expected": "ʈăm1"
+  },
+  {
+    "input": "tran",
+    "expected": "ʈan1"
+  },
+  {
+    "input": "trun",
+    "expected": "ʈun1"
+  },
+  {
+    "input": "trăn",
+    "expected": "ʈăn1"
+  },
+  {
+    "input": "trang",
+    "expected": "ʈaŋ1"
+  },
+  {
+    "input": "trung",
+    "expected": "ʈuŋ͡m1"
+  },
+  {
+    "input": "trăng",
+    "expected": "ʈăŋ1"
+  },
+  {
+    "input": "tranh",
+    "expected": "ʈɛɲ1"
+  },
+  {
+    "input": "trunh",
+    "expected": "ʈuɲ1"
+  },
+  {
+    "input": "trănh",
+    "expected": "ʈăɲ1"
+  },
+  {
+    "input": "trach",
+    "expected": "ʈatʃ1"
+  },
+  {
+    "input": "truch",
+    "expected": "ʈutʃ1"
+  },
+  {
+    "input": "trăch",
+    "expected": "ʈătʃ1"
+  },
+  {
+    "input": "trak",
+    "expected": "ʈak1"
+  },
+  {
+    "input": "truk",
+    "expected": "ʈuk͡p1"
+  },
+  {
+    "input": "trăk",
+    "expected": "ʈăk1"
+  },
+  {
+    "input": "kap",
+    "expected": "kap1"
+  },
+  {
+    "input": "kup",
+    "expected": "kup1"
+  },
+  {
+    "input": "kăp",
+    "expected": "kăp1"
+  },
+  {
+    "input": "kat",
+    "expected": "kat1"
+  },
+  {
+    "input": "kut",
+    "expected": "kut5"
+  },
+  {
+    "input": "kăt",
+    "expected": "kăt1"
+  },
+  {
+    "input": "kac",
+    "expected": "kak1"
+  },
+  {
+    "input": "kuc",
+    "expected": "kuk͡p1"
+  },
+  {
+    "input": "kăc",
+    "expected": "kăk1"
+  },
+  {
+    "input": "kam",
+    "expected": "kam1"
+  },
+  {
+    "input": "kum",
+    "expected": "kum1"
+  },
+  {
+    "input": "kăm",
+    "expected": "kăm1"
+  },
+  {
+    "input": "kan",
+    "expected": "kan1"
+  },
+  {
+    "input": "kun",
+    "expected": "kun1"
+  },
+  {
+    "input": "kăn",
+    "expected": "xăn1"
+  },
+  {
+    "input": "kang",
+    "expected": "kaŋ1"
+  },
+  {
+    "input": "kung",
+    "expected": "kuŋ͡m1"
+  },
+  {
+    "input": "kăng",
+    "expected": "kăŋ1"
+  },
+  {
+    "input": "kanh",
+    "expected": "kɛɲ1"
+  },
+  {
+    "input": "kunh",
+    "expected": "kuɲ1"
+  },
+  {
+    "input": "kănh",
+    "expected": "kăɲ1"
+  },
+  {
+    "input": "kach",
+    "expected": "katʃ1"
+  },
+  {
+    "input": "kuch",
+    "expected": "kutʃ1"
+  },
+  {
+    "input": "kăch",
+    "expected": "kătʃ1"
+  },
+  {
+    "input": "kak",
+    "expected": "kak1"
+  },
+  {
+    "input": "kuk",
+    "expected": "kuk͡p1"
+  },
+  {
+    "input": "kăk",
+    "expected": "kăk1"
+  },
+  {
+    "input": "cap",
+    "expected": "kap1"
+  },
+  {
+    "input": "cup",
+    "expected": "kup1"
+  },
+  {
+    "input": "căp",
+    "expected": "kăp1"
+  },
+  {
+    "input": "cat",
+    "expected": "kat1"
+  },
+  {
+    "input": "cut",
+    "expected": "kut1"
+  },
+  {
+    "input": "căt",
+    "expected": "kăt1"
+  },
+  {
+    "input": "cac",
+    "expected": "kak1"
+  },
+  {
+    "input": "cuc",
+    "expected": "kuk͡p1"
+  },
+  {
+    "input": "căc",
+    "expected": "kăk1"
+  },
+  {
+    "input": "cam",
+    "expected": "kam1"
+  },
+  {
+    "input": "cum",
+    "expected": "kum1"
+  },
+  {
+    "input": "căm",
+    "expected": "kăm1"
+  },
+  {
+    "input": "can",
+    "expected": "kan1"
+  },
+  {
+    "input": "cun",
+    "expected": "kun1"
+  },
+  {
+    "input": "căn",
+    "expected": "kăn1"
+  },
+  {
+    "input": "cang",
+    "expected": "kaŋ1"
+  },
+  {
+    "input": "cung",
+    "expected": "kuŋ͡m1"
+  },
+  {
+    "input": "căng",
+    "expected": "kăŋ1"
+  },
+  {
+    "input": "canh",
+    "expected": "kɛɲ1"
+  },
+  {
+    "input": "cunh",
+    "expected": "kuɲ1"
+  },
+  {
+    "input": "cănh",
+    "expected": "kăɲ1"
+  },
+  {
+    "input": "cach",
+    "expected": "katʃ1"
+  },
+  {
+    "input": "cuch",
+    "expected": "kutʃ1"
+  },
+  {
+    "input": "căch",
+    "expected": "kătʃ1"
+  },
+  {
+    "input": "cak",
+    "expected": "katʃ5"
+  },
+  {
+    "input": "cuk",
+    "expected": "kuk͡p1"
+  },
+  {
+    "input": "căk",
+    "expected": "kăk1"
+  },
+  {
+    "input": "ghap",
+    "expected": "ɣap1"
+  },
+  {
+    "input": "ghup",
+    "expected": "ɣup1"
+  },
+  {
+    "input": "ghăp",
+    "expected": "ɣăp1"
+  },
+  {
+    "input": "ghat",
+    "expected": "ɣat1"
+  },
+  {
+    "input": "ghut",
+    "expected": "ɣut1"
+  },
+  {
+    "input": "ghăt",
+    "expected": "ɣăt1"
+  },
+  {
+    "input": "ghac",
+    "expected": "ɣak1"
+  },
+  {
+    "input": "ghuc",
+    "expected": "ɣuk͡p1"
+  },
+  {
+    "input": "ghăc",
+    "expected": "ɣăk1"
+  },
+  {
+    "input": "gham",
+    "expected": "ɣam1"
+  },
+  {
+    "input": "ghum",
+    "expected": "ɣum1"
+  },
+  {
+    "input": "ghăm",
+    "expected": "ɣăm1"
+  },
+  {
+    "input": "ghan",
+    "expected": "ɣan1"
+  },
+  {
+    "input": "ghun",
+    "expected": "ɣun1"
+  },
+  {
+    "input": "ghăn",
+    "expected": "ɣăn1"
+  },
+  {
+    "input": "ghang",
+    "expected": "ɣaŋ1"
+  },
+  {
+    "input": "ghung",
+    "expected": "ɣuŋ͡m1"
+  },
+  {
+    "input": "ghăng",
+    "expected": "ɣăŋ1"
+  },
+  {
+    "input": "ghanh",
+    "expected": "ɣɛɲ1"
+  },
+  {
+    "input": "ghunh",
+    "expected": "ɣuɲ1"
+  },
+  {
+    "input": "ghănh",
+    "expected": "ɣăɲ1"
+  },
+  {
+    "input": "ghach",
+    "expected": "ɣatʃ1"
+  },
+  {
+    "input": "ghuch",
+    "expected": "ɣutʃ1"
+  },
+  {
+    "input": "ghăch",
+    "expected": "ɣătʃ1"
+  },
+  {
+    "input": "ghak",
+    "expected": "ɣak1"
+  },
+  {
+    "input": "ghuk",
+    "expected": "ɣuk͡p1"
+  },
+  {
+    "input": "ghăk",
+    "expected": "ɣăk1"
+  },
+  {
+    "input": "rap",
+    "expected": "ʐap1"
+  },
+  {
+    "input": "rup",
+    "expected": "ʐup1"
+  },
+  {
+    "input": "răp",
+    "expected": "ʐăp1"
+  },
+  {
+    "input": "rat",
+    "expected": "ʐat1"
+  },
+  {
+    "input": "rut",
+    "expected": "ʐut1"
+  },
+  {
+    "input": "răt",
+    "expected": "ʐăt1"
+  },
+  {
+    "input": "rac",
+    "expected": "ʐak1"
+  },
+  {
+    "input": "ruc",
+    "expected": "ʐuk͡p1"
+  },
+  {
+    "input": "răc",
+    "expected": "ʐăk1"
+  },
+  {
+    "input": "ram",
+    "expected": "ʐam1"
+  },
+  {
+    "input": "rum",
+    "expected": "ʐum1"
+  },
+  {
+    "input": "răm",
+    "expected": "ʐăm1"
+  },
+  {
+    "input": "ran",
+    "expected": "ʐan1"
+  },
+  {
+    "input": "run",
+    "expected": "ʐun1"
+  },
+  {
+    "input": "răn",
+    "expected": "ʐăn1"
+  },
+  {
+    "input": "rang",
+    "expected": "ʐaŋ1"
+  },
+  {
+    "input": "rung",
+    "expected": "ʐuŋ͡m1"
+  },
+  {
+    "input": "răng",
+    "expected": "ʐăŋ1"
+  },
+  {
+    "input": "ranh",
+    "expected": "ʐɛɲ1"
+  },
+  {
+    "input": "runh",
+    "expected": "ʐuɲ1"
+  },
+  {
+    "input": "rănh",
+    "expected": "ʐăɲ1"
+  },
+  {
+    "input": "rach",
+    "expected": "ʐatʃ1"
+  },
+  {
+    "input": "ruch",
+    "expected": "ʐutʃ1"
+  },
+  {
+    "input": "răch",
+    "expected": "ʐătʃ1"
+  },
+  {
+    "input": "rak",
+    "expected": "ʐak1"
+  },
+  {
+    "input": "ruk",
+    "expected": "ʐuk͡p1"
+  },
+  {
+    "input": "răk",
+    "expected": "ʐăk1"
+  },
+  {
+    "input": "sap",
+    "expected": "ʂap1"
+  },
+  {
+    "input": "sup",
+    "expected": "ʂup1"
+  },
+  {
+    "input": "săp",
+    "expected": "ʂăp1"
+  },
+  {
+    "input": "sat",
+    "expected": "ʂat1"
+  },
+  {
+    "input": "sut",
+    "expected": "ʂut1"
+  },
+  {
+    "input": "săt",
+    "expected": "ʂăt1"
+  },
+  {
+    "input": "sac",
+    "expected": "ʂak1"
+  },
+  {
+    "input": "suc",
+    "expected": "ʂuk͡p1"
+  },
+  {
+    "input": "săc",
+    "expected": "ʂăk1"
+  },
+  {
+    "input": "sam",
+    "expected": "ʂam1"
+  },
+  {
+    "input": "sum",
+    "expected": "ʂum1"
+  },
+  {
+    "input": "săm",
+    "expected": "ʂăm1"
+  },
+  {
+    "input": "san",
+    "expected": "ʂan1"
+  },
+  {
+    "input": "sun",
+    "expected": "ʂun1"
+  },
+  {
+    "input": "săn",
+    "expected": "ʂăn1"
+  },
+  {
+    "input": "sang",
+    "expected": "ʂaŋ1"
+  },
+  {
+    "input": "sung",
+    "expected": "ʂuŋ͡m1"
+  },
+  {
+    "input": "săng",
+    "expected": "ʂăŋ1"
+  },
+  {
+    "input": "sanh",
+    "expected": "ʂɛɲ1"
+  },
+  {
+    "input": "sunh",
+    "expected": "ʂuɲ1"
+  },
+  {
+    "input": "sănh",
+    "expected": "ʂăɲ1"
+  },
+  {
+    "input": "sach",
+    "expected": "ʂatʃ1"
+  },
+  {
+    "input": "such",
+    "expected": "ʂutʃ1"
+  },
+  {
+    "input": "săch",
+    "expected": "ʂătʃ1"
+  },
+  {
+    "input": "sak",
+    "expected": "ʂak1"
+  },
+  {
+    "input": "suk",
+    "expected": "ʂuk͡p1"
+  },
+  {
+    "input": "săk",
+    "expected": "ʂăk1"
+  },
+  {
+    "input": "fap",
+    "expected": "fap1"
+  },
+  {
+    "input": "fup",
+    "expected": "fup1"
+  },
+  {
+    "input": "făp",
+    "expected": "făp1"
+  },
+  {
+    "input": "fat",
+    "expected": "fat1"
+  },
+  {
+    "input": "fut",
+    "expected": "fut1"
+  },
+  {
+    "input": "făt",
+    "expected": "făt1"
+  },
+  {
+    "input": "fac",
+    "expected": "fak1"
+  },
+  {
+    "input": "fuc",
+    "expected": "fuk͡p1"
+  },
+  {
+    "input": "făc",
+    "expected": "făk1"
+  },
+  {
+    "input": "fam",
+    "expected": "fam1"
+  },
+  {
+    "input": "fum",
+    "expected": "fum1"
+  },
+  {
+    "input": "făm",
+    "expected": "făm1"
+  },
+  {
+    "input": "fan",
+    "expected": "fan1"
+  },
+  {
+    "input": "fun",
+    "expected": "fun1"
+  },
+  {
+    "input": "făn",
+    "expected": "făn1"
+  },
+  {
+    "input": "fang",
+    "expected": "faŋ1"
+  },
+  {
+    "input": "fung",
+    "expected": "fuŋ͡m1"
+  },
+  {
+    "input": "făng",
+    "expected": "făŋ1"
+  },
+  {
+    "input": "fanh",
+    "expected": "fɛɲ1"
+  },
+  {
+    "input": "funh",
+    "expected": "fuɲ1"
+  },
+  {
+    "input": "fănh",
+    "expected": "făɲ1"
+  },
+  {
+    "input": "fach",
+    "expected": "fatʃ1"
+  },
+  {
+    "input": "fuch",
+    "expected": "futʃ1"
+  },
+  {
+    "input": "făch",
+    "expected": "fătʃ1"
+  },
+  {
+    "input": "fak",
+    "expected": "fak1"
+  },
+  {
+    "input": "fuk",
+    "expected": "fuk͡p1"
+  },
+  {
+    "input": "făk",
+    "expected": "făk1"
+  },
+  {
+    "input": "jap",
+    "expected": "jap1"
+  },
+  {
+    "input": "jup",
+    "expected": "jup1"
+  },
+  {
+    "input": "jăp",
+    "expected": "jăp1"
+  },
+  {
+    "input": "jat",
+    "expected": "jat1"
+  },
+  {
+    "input": "jut",
+    "expected": "jut1"
+  },
+  {
+    "input": "jăt",
+    "expected": "jăt1"
+  },
+  {
+    "input": "jac",
+    "expected": "jak1"
+  },
+  {
+    "input": "juc",
+    "expected": "juk͡p1"
+  },
+  {
+    "input": "jăc",
+    "expected": "jăk1"
+  },
+  {
+    "input": "jam",
+    "expected": "jam1"
+  },
+  {
+    "input": "jum",
+    "expected": "jum1"
+  },
+  {
+    "input": "jăm",
+    "expected": "jăm1"
+  },
+  {
+    "input": "jan",
+    "expected": "jan1"
+  },
+  {
+    "input": "jun",
+    "expected": "jun1"
+  },
+  {
+    "input": "jăn",
+    "expected": "jăn1"
+  },
+  {
+    "input": "jang",
+    "expected": "jaŋ1"
+  },
+  {
+    "input": "jung",
+    "expected": "juŋ͡m1"
+  },
+  {
+    "input": "jăng",
+    "expected": "jăŋ1"
+  },
+  {
+    "input": "janh",
+    "expected": "jɛɲ1"
+  },
+  {
+    "input": "junh",
+    "expected": "juɲ1"
+  },
+  {
+    "input": "jănh",
+    "expected": "jăɲ1"
+  },
+  {
+    "input": "jach",
+    "expected": "jatʃ1"
+  },
+  {
+    "input": "juch",
+    "expected": "jutʃ1"
+  },
+  {
+    "input": "jăch",
+    "expected": "jătʃ1"
+  },
+  {
+    "input": "jak",
+    "expected": "jak1"
+  },
+  {
+    "input": "juk",
+    "expected": "juk͡p1"
+  },
+  {
+    "input": "jăk",
+    "expected": "jăk1"
+  },
+  {
+    "input": "wap",
+    "expected": "wap1"
+  },
+  {
+    "input": "wup",
+    "expected": "wup1"
+  },
+  {
+    "input": "wăp",
+    "expected": "wăp1"
+  },
+  {
+    "input": "wat",
+    "expected": "wat1"
+  },
+  {
+    "input": "wut",
+    "expected": "wut1"
+  },
+  {
+    "input": "wăt",
+    "expected": "wăt1"
+  },
+  {
+    "input": "wac",
+    "expected": "wak1"
+  },
+  {
+    "input": "wuc",
+    "expected": "wuk͡p1"
+  },
+  {
+    "input": "wăc",
+    "expected": "wăk1"
+  },
+  {
+    "input": "wam",
+    "expected": "wam1"
+  },
+  {
+    "input": "wum",
+    "expected": "wum1"
+  },
+  {
+    "input": "wăm",
+    "expected": "wăm1"
+  },
+  {
+    "input": "wan",
+    "expected": "wan1"
+  },
+  {
+    "input": "wun",
+    "expected": "wun1"
+  },
+  {
+    "input": "wăn",
+    "expected": "wăn1"
+  },
+  {
+    "input": "wang",
+    "expected": "waŋ1"
+  },
+  {
+    "input": "wung",
+    "expected": "wuŋ͡m1"
+  },
+  {
+    "input": "wăng",
+    "expected": "wăŋ1"
+  },
+  {
+    "input": "wanh",
+    "expected": "wɛɲ1"
+  },
+  {
+    "input": "wunh",
+    "expected": "wuɲ1"
+  },
+  {
+    "input": "wănh",
+    "expected": "wăɲ1"
+  },
+  {
+    "input": "wach",
+    "expected": "watʃ1"
+  },
+  {
+    "input": "wuch",
+    "expected": "wutʃ1"
+  },
+  {
+    "input": "wăch",
+    "expected": "wătʃ1"
+  },
+  {
+    "input": "wak",
+    "expected": "wak1"
+  },
+  {
+    "input": "wuk",
+    "expected": "wuk͡p1"
+  },
+  {
+    "input": "wăk",
+    "expected": "wăk1"
+  },
+  {
+    "input": "zap",
+    "expected": "zap1"
+  },
+  {
+    "input": "zup",
+    "expected": "zup1"
+  },
+  {
+    "input": "zăp",
+    "expected": "zăp1"
+  },
+  {
+    "input": "zat",
+    "expected": "zat1"
+  },
+  {
+    "input": "zut",
+    "expected": "zut1"
+  },
+  {
+    "input": "zăt",
+    "expected": "zăt1"
+  },
+  {
+    "input": "zac",
+    "expected": "zak1"
+  },
+  {
+    "input": "zuc",
+    "expected": "zuk͡p1"
+  },
+  {
+    "input": "zăc",
+    "expected": "zăk1"
+  },
+  {
+    "input": "zam",
+    "expected": "zam1"
+  },
+  {
+    "input": "zum",
+    "expected": "zum1"
+  },
+  {
+    "input": "zăm",
+    "expected": "zăm1"
+  },
+  {
+    "input": "zan",
+    "expected": "zan1"
+  },
+  {
+    "input": "zun",
+    "expected": "zun1"
+  },
+  {
+    "input": "zăn",
+    "expected": "zăn1"
+  },
+  {
+    "input": "zang",
+    "expected": "zaŋ1"
+  },
+  {
+    "input": "zung",
+    "expected": "zuŋ͡m1"
+  },
+  {
+    "input": "zăng",
+    "expected": "zăŋ1"
+  },
+  {
+    "input": "zanh",
+    "expected": "jɛɲ1"
+  },
+  {
+    "input": "zunh",
+    "expected": "zuɲ1"
+  },
+  {
+    "input": "zănh",
+    "expected": "zăɲ1"
+  },
+  {
+    "input": "zach",
+    "expected": "zatʃ1"
+  },
+  {
+    "input": "zuch",
+    "expected": "zutʃ1"
+  },
+  {
+    "input": "zăch",
+    "expected": "zătʃ1"
+  },
+  {
+    "input": "zak",
+    "expected": "zak1"
+  },
+  {
+    "input": "zuk",
+    "expected": "zuk͡p1"
+  },
+  {
+    "input": "zăk",
+    "expected": "zăk1"
+  },
+  {
+    "input": "má",
+    "expected": "ma5"
+  },
+  {
+    "input": "mà",
+    "expected": "ma2"
+  },
+  {
+    "input": "mả",
+    "expected": "ma4"
+  },
+  {
+    "input": "mã",
+    "expected": "ma3"
+  },
+  {
+    "input": "mạ",
+    "expected": "ma6"
+  },
+  {
+    "input": "mấ",
+    "expected": "mɤ̆5"
+  },
+  {
+    "input": "mầ",
+    "expected": "mɤ̆2"
+  },
+  {
+    "input": "mẩ",
+    "expected": "mɤ̆4"
+  },
+  {
+    "input": "mẫ",
+    "expected": "mɤ̆3"
+  },
+  {
+    "input": "mậ",
+    "expected": "mɤ̆6"
+  },
+  {
+    "input": "mắ",
+    "expected": "mă5"
+  },
+  {
+    "input": "mằ",
+    "expected": "mă2"
+  },
+  {
+    "input": "mẳ",
+    "expected": "mă4"
+  },
+  {
+    "input": "mẵ",
+    "expected": "mă3"
+  },
+  {
+    "input": "mặ",
+    "expected": "mă6"
+  },
+  {
+    "input": "mé",
+    "expected": "mɛ5"
+  },
+  {
+    "input": "mè",
+    "expected": "mɛ2"
+  },
+  {
+    "input": "mẻ",
+    "expected": "mɛ4"
+  },
+  {
+    "input": "mẽ",
+    "expected": "mɛ3"
+  },
+  {
+    "input": "mẹ",
+    "expected": "mɛ6"
+  },
+  {
+    "input": "mế",
+    "expected": "me5"
+  },
+  {
+    "input": "mề",
+    "expected": "me2"
+  },
+  {
+    "input": "mể",
+    "expected": "me4"
+  },
+  {
+    "input": "mễ",
+    "expected": "me3"
+  },
+  {
+    "input": "mệ",
+    "expected": "me6"
+  },
+  {
+    "input": "mí",
+    "expected": "mi5"
+  },
+  {
+    "input": "mì",
+    "expected": "mi2"
+  },
+  {
+    "input": "mỉ",
+    "expected": "mi4"
+  },
+  {
+    "input": "mĩ",
+    "expected": "mi3"
+  },
+  {
+    "input": "mị",
+    "expected": "mi6"
+  },
+  {
+    "input": "mó",
+    "expected": "mɔ5"
+  },
+  {
+    "input": "mò",
+    "expected": "mɔ2"
+  },
+  {
+    "input": "mỏ",
+    "expected": "mɔ4"
+  },
+  {
+    "input": "mõ",
+    "expected": "mɔ3"
+  },
+  {
+    "input": "mọ",
+    "expected": "mɔ6"
+  },
+  {
+    "input": "mố",
+    "expected": "mo5"
+  },
+  {
+    "input": "mồ",
+    "expected": "mo2"
+  },
+  {
+    "input": "mổ",
+    "expected": "mo4"
+  },
+  {
+    "input": "mỗ",
+    "expected": "mo3"
+  },
+  {
+    "input": "mộ",
+    "expected": "mo6"
+  },
+  {
+    "input": "mớ",
+    "expected": "mɤ5"
+  },
+  {
+    "input": "mờ",
+    "expected": "mɤ2"
+  },
+  {
+    "input": "mở",
+    "expected": "mɤ4"
+  },
+  {
+    "input": "mỡ",
+    "expected": "mɤ3"
+  },
+  {
+    "input": "mợ",
+    "expected": "mɤ6"
+  },
+  {
+    "input": "mú",
+    "expected": "mu5"
+  },
+  {
+    "input": "mù",
+    "expected": "mu2"
+  },
+  {
+    "input": "mủ",
+    "expected": "mu4"
+  },
+  {
+    "input": "mũ",
+    "expected": "mu3"
+  },
+  {
+    "input": "mụ",
+    "expected": "mu6"
+  },
+  {
+    "input": "mứ",
+    "expected": "mɯ5"
+  },
+  {
+    "input": "mừ",
+    "expected": "mɯ2"
+  },
+  {
+    "input": "mử",
+    "expected": "mɯ4"
+  },
+  {
+    "input": "mữ",
+    "expected": "mɯ3"
+  },
+  {
+    "input": "mự",
+    "expected": "mɯ6"
+  },
+  {
+    "input": "mý",
+    "expected": "mi5"
+  },
+  {
+    "input": "mỳ",
+    "expected": "mi2"
+  },
+  {
+    "input": "mỷ",
+    "expected": "mi4"
+  },
+  {
+    "input": "mỹ",
+    "expected": "mi3"
+  },
+  {
+    "input": "mỵ",
+    "expected": "mi6"
+  },
+  {
+    "input": "gi",
+    "expected": "zi1"
+  },
+  {
+    "input": "gin",
+    "expected": "zin1"
+  },
+  {
+    "input": "gí",
+    "expected": "ɣi5"
+  },
+  {
+    "input": "gín",
+    "expected": "zin5"
+  },
+  {
+    "input": "gì",
+    "expected": "ɣi2"
+  },
+  {
+    "input": "gìn",
+    "expected": "zin2"
+  },
+  {
+    "input": "gĩ",
+    "expected": "ɣi3"
+  },
+  {
+    "input": "gĩn",
+    "expected": "zin3"
+  },
+  {
+    "input": "gị",
+    "expected": "ɣi6"
+  },
+  {
+    "input": "gịn",
+    "expected": "zin6"
+  },
+  {
+    "input": "quy",
+    "expected": "kwi1"
+  },
+  {
+    "input": "quyn",
+    "expected": "kwin1"
+  },
+  {
+    "input": "qúy",
+    "expected": "kwi5"
+  },
+  {
+    "input": "qúyn",
+    "expected": "kwi1 uj5"
+  },
+  {
+    "input": "qùy",
+    "expected": "kwi2"
+  },
+  {
+    "input": "qùyn",
+    "expected": "kwi1 uj2"
+  },
+  {
+    "input": "qủy",
+    "expected": "kwi4"
+  },
+  {
+    "input": "qủyn",
+    "expected": "kwi1 uj4"
+  },
+  {
+    "input": "qũy",
+    "expected": "kwi3"
+  },
+  {
+    "input": "qũyn",
+    "expected": "kwi1 uj3"
+  },
+  {
+    "input": "qụy",
+    "expected": "kwi6"
+  },
+  {
+    "input": "qụyn",
+    "expected": "kwi1 uj6"
+  },
+  {
+    "input": "5p",
+    "expected": "năm1 fut5"
+  },
+  {
+    "input": "5s",
+    "expected": "năm1 jɤ̆j1"
+  },
+  {
+    "input": "5TB",
+    "expected": "năm1 te1 ʐa1 baj1"
+  },
+  {
+    "input": "5GB",
+    "expected": "năm1 zi1 ɣa1 baj1"
+  },
+  {
+    "input": "5MB",
+    "expected": "năm1 me1 ɣa1 baj1"
+  },
+  {
+    "input": "5KB",
+    "expected": "năm1 ki1 lo1 baj1"
+  },
+  {
+    "input": "5Kb",
+    "expected": "năm1 ki1 lo1 baj1"
+  },
+  {
+    "input": "5b",
+    "expected": "năm1 baj1"
+  },
+  {
+    "input": "5GHz",
+    "expected": "năm1 zi1 ɣa1 hɛk5"
+  },
+  {
+    "input": "5MHz",
+    "expected": "năm1 me1 ɣa1 hɛk5"
+  },
+  {
+    "input": "5mHz",
+    "expected": "năm1 mi1 li1 hɛk5"
+  },
+  {
+    "input": "5kHz",
+    "expected": "năm1 ki1 lo1 hɛk5"
+  },
+  {
+    "input": "5nHz",
+    "expected": "năm1 na1 no1 hɛk5"
+  },
+  {
+    "input": "5hz",
+    "expected": "năm1 hɛk5"
+  },
+  {
+    "input": "5Hz",
+    "expected": "năm1 hɛk5"
+  },
+  {
+    "input": "5km2",
+    "expected": "năm1 ki1 lo1 mɛt5 vuəŋ1"
+  },
+  {
+    "input": "5m3",
+    "expected": "năm1 mɛt5 xoj5"
+  },
+  {
+    "input": "5km3",
+    "expected": "năm1 ki1 lo1 mɛt5 xoj5"
+  },
+  {
+    "input": "5nm",
+    "expected": "năm1 na1 no1 mɛt5"
+  },
+  {
+    "input": "5mm",
+    "expected": "năm1 mi1 li1 mɛt5"
+  },
+  {
+    "input": "5cm",
+    "expected": "năm1 sɛn1 ti1 mɛt5"
+  },
+  {
+    "input": "5dm",
+    "expected": "năm1 de2 si1 mɛt5"
+  },
+  {
+    "input": "5dam",
+    "expected": "năm1 de2 ka1 mɛt5"
+  },
+  {
+    "input": "5hm",
+    "expected": "năm1 hɛk5 to1 mɛt5"
+  },
+  {
+    "input": "5kg",
+    "expected": "năm1 ki1 lo1 ɣam1"
+  },
+  {
+    "input": "5hg",
+    "expected": "năm1 hɛk5 to1 ɣam1"
+  },
+  {
+    "input": "5dag",
+    "expected": "năm1 de2 ka1 ɣam1"
+  },
+  {
+    "input": "5mg",
+    "expected": "năm1 mi1 li1 ɣam1"
+  },
+  {
+    "input": "5ml",
+    "expected": "năm1 mi1 li1 lit5"
+  },
+  {
+    "input": "5l",
+    "expected": "năm1 lit5"
+  },
+  {
+    "input": "5L",
+    "expected": "năm1 lit5"
+  },
+  {
+    "input": "5g",
+    "expected": "năm1 ɣam1"
+  },
+  {
+    "input": "5m",
+    "expected": "năm1 mɛt5"
+  },
+  {
+    "input": "5in",
+    "expected": "năm1 in1 ke1 hɤ2"
+  },
+  {
+    "input": "5h",
+    "expected": "năm1 jɤ2"
+  },
+  {
+    "input": "5ha",
+    "expected": "năm1 hɛk5 ta1"
+  },
+  {
+    "input": "chữ c",
+    "expected": "cɯ3 se1"
+  },
+  {
+    "input": "chữ d",
+    "expected": "cɯ3 ze1"
+  },
+  {
+    "input": "chữ đ",
+    "expected": "cɯ3 doŋ͡m2"
+  },
+  {
+    "input": "chữ f",
+    "expected": "cɯ3 ɛp5"
+  },
+  {
+    "input": "chữ g",
+    "expected": "cɯ3 ɣɤ2"
+  },
+  {
+    "input": "chữ h",
+    "expected": "cɯ3 hat5"
+  },
+  {
+    "input": "chữ i",
+    "expected": "cɯ3 aj1"
+  },
+  {
+    "input": "chữ j",
+    "expected": "cɯ3 cɤ̆j1"
+  },
+  {
+    "input": "chữ k",
+    "expected": "cɯ3 xoŋ͡m1"
+  },
+  {
+    "input": "chữ l",
+    "expected": "cɯ3 lɤ2"
+  },
+  {
+    "input": "chữ m",
+    "expected": "cɯ3 ɛm1 mɤ2"
+  },
+  {
+    "input": "chữ n",
+    "expected": "cɯ3 ɛn1 nɤ2"
+  },
+  {
+    "input": "chữ o",
+    "expected": "cɯ3 o1"
+  },
+  {
+    "input": "chữ p",
+    "expected": "cɯ3 pe1"
+  },
+  {
+    "input": "chữ q",
+    "expected": "cɯ3 kiw1"
+  },
+  {
+    "input": "chữ r",
+    "expected": "cɯ3 ʐɤ2"
+  },
+  {
+    "input": "chữ s",
+    "expected": "cɯ3 ɛt5"
+  },
+  {
+    "input": "chữ t",
+    "expected": "cɯ3 ti1"
+  },
+  {
+    "input": "chữ v",
+    "expected": "cɯ3 vi1"
+  },
+  {
+    "input": "chữ w",
+    "expected": "cɯ3 ve1 kɛp5"
+  },
+  {
+    "input": "chữ x",
+    "expected": "cɯ3 it5"
+  },
+  {
+    "input": "chữ z",
+    "expected": "cɯ3 zɛt5"
+  }
+]

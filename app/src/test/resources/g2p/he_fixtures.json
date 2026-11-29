@@ -1,0 +1,2086 @@
+{
+ "source": "misaki.he.HEG2P -> phonikud.phonemize (defaults: modern schema, expander on)",
+ "phoneme_set": [
+  "",
+  "a",
+  "b",
+  "d",
+  "dʒ",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "m",
+  "n",
+  "o",
+  "p",
+  "r",
+  "s",
+  "t",
+  "ta",
+  "ts",
+  "tʃ",
+  "u",
+  "v",
+  "w",
+  "x",
+  "z",
+  "ɡ",
+  "ʁ",
+  "ʃ",
+  "ʒ",
+  "ʔ",
+  "ˈ",
+  "χ"
+ ],
+ "cases": [
+  {
+   "text": "שָׁלוֹם",
+   "phonemes": "ʃalˈom"
+  },
+  {
+   "text": "עֶ֫רֶב",
+   "phonemes": "ʔˈeʁev"
+  },
+  {
+   "text": "יָאִיר",
+   "phonemes": "jaʔˈiʁ"
+  },
+  {
+   "text": "הַשֵּׁם",
+   "phonemes": "haʃˈem"
+  },
+  {
+   "text": "אָשֵׁ֫ם",
+   "phonemes": "ʔaʃˈem"
+  },
+  {
+   "text": "הַמָּלֵא",
+   "phonemes": "hamalˈe"
+  },
+  {
+   "text": "שְׁמוּרִים",
+   "phonemes": "ʃmuʁˈim"
+  },
+  {
+   "text": "כׇּל",
+   "phonemes": "kˈol"
+  },
+  {
+   "text": "מוֹרֶה",
+   "phonemes": "moʁˈe"
+  },
+  {
+   "text": "מוֹרָה",
+   "phonemes": "moʁˈa"
+  },
+  {
+   "text": "יִשְׂרָאֵל",
+   "phonemes": "jisʁaʔˈel"
+  },
+  {
+   "text": "מַחְשֽבוֹן",
+   "phonemes": "maχʃevˈon"
+  },
+  {
+   "text": "ר֫וּחַ",
+   "phonemes": "ʁˈuaχ"
+  },
+  {
+   "text": "רַכֶּ֫בֶל",
+   "phonemes": "ʁakˈevel"
+  },
+  {
+   "text": "הָלַךְ",
+   "phonemes": "halˈaχ"
+  },
+  {
+   "text": "רֵ֫יחַ",
+   "phonemes": "ʁˈeaχ"
+  },
+  {
+   "text": "בַּ֫יִת",
+   "phonemes": "bˈajit"
+  },
+  {
+   "text": "יַ֫יִן",
+   "phonemes": "jˈajin"
+  },
+  {
+   "text": "שַׂ֫מְתָּ",
+   "phonemes": "sˈamta"
+  },
+  {
+   "text": "דִּגְדּוּג",
+   "phonemes": "diɡdˈuɡ"
+  },
+  {
+   "text": "גִּלּ֫וּחַ",
+   "phonemes": "ɡilˈuaχ"
+  },
+  {
+   "text": "כָּאן",
+   "phonemes": "kˈan"
+  },
+  {
+   "text": "מ֫וּזִיקָה",
+   "phonemes": "mˈuzika"
+  },
+  {
+   "text": "דַּוָּר",
+   "phonemes": "davˈaʁ"
+  },
+  {
+   "text": "דָּבָר",
+   "phonemes": "davˈaʁ"
+  },
+  {
+   "text": "צַוַּאר",
+   "phonemes": "tsavˈaʁ"
+  },
+  {
+   "text": "חֶמְאָה",
+   "phonemes": "χemʔˈa"
+  },
+  {
+   "text": "הֶ֫רֶג",
+   "phonemes": "hˈeʁeɡ"
+  },
+  {
+   "text": "צַוָּאָה",
+   "phonemes": "tsavaʔˈa"
+  },
+  {
+   "text": "שַׁי",
+   "phonemes": "ʃˈaj"
+  },
+  {
+   "text": "לִוְיָתָן",
+   "phonemes": "livjatˈan"
+  },
+  {
+   "text": "חַיָּל",
+   "phonemes": "χajˈal"
+  },
+  {
+   "text": "לִירוֹת",
+   "phonemes": "liʁˈot"
+  },
+  {
+   "text": "לִרְאוֹת",
+   "phonemes": "liʁʔˈot"
+  },
+  {
+   "text": "הַטְעָמָה",
+   "phonemes": "hatʔamˈa"
+  },
+  {
+   "text": "לִדְאֹג",
+   "phonemes": "lidʔˈoɡ"
+  },
+  {
+   "text": "כָּאֲבָה",
+   "phonemes": "kaʔavˈa"
+  },
+  {
+   "text": "מַלְאָךְ",
+   "phonemes": "malʔˈaχ"
+  },
+  {
+   "text": "מִטְעָן",
+   "phonemes": "mitʔˈan"
+  },
+  {
+   "text": "הִסְעִ֫ירוּ",
+   "phonemes": "hisʔˈiʁu"
+  },
+  {
+   "text": "מַרְעִיבִים",
+   "phonemes": "maʁʔivˈim"
+  },
+  {
+   "text": "מַרְהִיבִים",
+   "phonemes": "maʁhivˈim"
+  },
+  {
+   "text": "זֹאת",
+   "phonemes": "zˈot"
+  },
+  {
+   "text": "רָאשִׁי",
+   "phonemes": "ʁaʃˈi"
+  },
+  {
+   "text": "בָּעֲרוּ",
+   "phonemes": "baʔaʁˈu"
+  },
+  {
+   "text": "עִרְעֲרוּ",
+   "phonemes": "ʔiʁʔaʁˈu"
+  },
+  {
+   "text": "חֲתֻונָּה",
+   "phonemes": "χatunˈa"
+  },
+  {
+   "text": "חֳדָשִׁ֫ים",
+   "phonemes": "χodaʃˈim"
+  },
+  {
+   "text": "סְפוּרִ֫ים",
+   "phonemes": "sfuʁˈim"
+  },
+  {
+   "text": "אַחֲרֵ֫י",
+   "phonemes": "ʔaχaʁˈej"
+  },
+  {
+   "text": "אוֹת֫וֹ",
+   "phonemes": "ʔotˈo"
+  },
+  {
+   "text": "דִּוּ֫וּחַ",
+   "phonemes": "divˈuaχ"
+  },
+  {
+   "text": "כָּ֫ךְ",
+   "phonemes": "kˈaχ"
+  },
+  {
+   "text": "נִטְעַ֫ן",
+   "phonemes": "nitʔˈan"
+  },
+  {
+   "text": "בְּֽאִשּׁ֫וּם",
+   "phonemes": "beʔiʃˈum"
+  },
+  {
+   "text": "נֶ֫גֶד",
+   "phonemes": "nˈeɡed"
+  },
+  {
+   "text": "סָנִיגֶ֫ר",
+   "phonemes": "saniɡˈeʁ"
+  },
+  {
+   "text": "נִגְמַ֫ר",
+   "phonemes": "niɡmˈaʁ"
+  },
+  {
+   "text": "לְֽנֵ֫יְט",
+   "phonemes": "lenˈejt"
+  },
+  {
+   "text": "הַכֶּ֫סֶף",
+   "phonemes": "hakˈesef"
+  },
+  {
+   "text": "וְֽהַסְּטַ֫רְטְאַפּ",
+   "phonemes": "vehastˈaʁtʔap"
+  },
+  {
+   "text": "נִמְכַּ֫ר",
+   "phonemes": "nimkˈaʁ"
+  },
+  {
+   "text": "בְּֽהֶפְסֵ֫ד",
+   "phonemes": "behefsˈed"
+  },
+  {
+   "text": "כִּמְעַ֫ט",
+   "phonemes": "kimʔˈat"
+  },
+  {
+   "text": "מֻחְלָ֫ט",
+   "phonemes": "muχlˈat"
+  },
+  {
+   "text": "שֶׁ֫ל",
+   "phonemes": "ʃˈel"
+  },
+  {
+   "text": "כַּסְפֵּ֫י",
+   "phonemes": "kaspˈej"
+  },
+  {
+   "text": "הַמַּשְׁקִיעִ֫ים",
+   "phonemes": "hamaʃkiʔˈim"
+  },
+  {
+   "text": "הִשְׁתַּמֵּ֫שׁ",
+   "phonemes": "hiʃtamˈeʃ"
+  },
+  {
+   "text": "בַּמֵּא֫וֹת",
+   "phonemes": "bameʔˈot"
+  },
+  {
+   "text": "קַבְּלָנִ֫ים",
+   "phonemes": "kablanˈim"
+  },
+  {
+   "text": "אוֹ",
+   "phonemes": "ʔˈo"
+  },
+  {
+   "text": "סַיְעָנֵ֫י",
+   "phonemes": "sajʔanˈej"
+  },
+  {
+   "text": "רְֽכִישָׁ֫ה",
+   "phonemes": "ʁeχiʃˈa"
+  },
+  {
+   "text": "בְּֽבִנְיַ֫ן",
+   "phonemes": "bevinjˈan"
+  },
+  {
+   "text": "מִשְׂרָדִ֫ים",
+   "phonemes": "misʁadˈim"
+  },
+  {
+   "text": "בְּֽפִילִיפִּ֫ינִים",
+   "phonemes": "befilipˈinim"
+  },
+  {
+   "text": "כְּֽדֵ֫י",
+   "phonemes": "kedˈej"
+  },
+  {
+   "text": "לְֽהַשְׁלִ֫ים",
+   "phonemes": "lehaʃlˈim"
+  },
+  {
+   "text": "יְדָנִ֫ית",
+   "phonemes": "jdanˈit"
+  },
+  {
+   "text": "עִסְקָא֫וֹת",
+   "phonemes": "ʔiskaʔˈot"
+  },
+  {
+   "text": "שֶׁבֻּצְּע֫וּ",
+   "phonemes": "ʃebutsʔˈu"
+  },
+  {
+   "text": "דֶּ֫רֶךְ",
+   "phonemes": "dˈeʁeχ"
+  },
+  {
+   "text": "הָאַפְּלִיקַ֫צְיָה",
+   "phonemes": "haʔaplikˈatsja"
+  },
+  {
+   "text": "נַ֫יְט",
+   "phonemes": "nˈajt"
+  },
+  {
+   "text": "נִכְתַּ֫ב",
+   "phonemes": "niχtˈav"
+  },
+  {
+   "text": "בַּהוֹדָעָ֫ה",
+   "phonemes": "bahodaʔˈa"
+  },
+  {
+   "text": "עַ֫ל",
+   "phonemes": "ʔˈal"
+  },
+  {
+   "text": "כְּתַ֫ב",
+   "phonemes": "ktˈav"
+  },
+  {
+   "text": "הָאִשּׁ֫וּם",
+   "phonemes": "haʔiʃˈum"
+  },
+  {
+   "text": "מִטַּ֫עַם",
+   "phonemes": "mitˈaʔam"
+  },
+  {
+   "text": "מִשְׂרַ֫ד",
+   "phonemes": "misʁˈad"
+  },
+  {
+   "text": "הַמִּשְׁפָּטִ֫ים",
+   "phonemes": "hamiʃpatˈim"
+  },
+  {
+   "text": "הָאָמֵרִיקָ֫אִי",
+   "phonemes": "haʔameʁikˈaʔi"
+  },
+  {
+   "text": "בְּֽאֵז֫וֹר",
+   "phonemes": "beʔezˈoʁ"
+  },
+  {
+   "text": "סְתָ֫ו",
+   "phonemes": "stˈav"
+  },
+  {
+   "text": "לִפְנֵ֫י",
+   "phonemes": "lifnˈej"
+  },
+  {
+   "text": "תְּקוּפַ֫ת",
+   "phonemes": "tkufˈat"
+  },
+  {
+   "text": "הַחַגִּ֫ים",
+   "phonemes": "haχaɡˈim"
+  },
+  {
+   "text": "הָעֲמוּסָ֫ה",
+   "phonemes": "haʔamusˈa"
+  },
+  {
+   "text": "וְֽלַמְר֫וֹת",
+   "phonemes": "velamʁˈot"
+  },
+  {
+   "text": "מִסְפַּ֫ר",
+   "phonemes": "mispˈaʁ"
+  },
+  {
+   "text": "אֲמִיר֫וֹת",
+   "phonemes": "ʔamiʁˈot"
+  },
+  {
+   "text": "שֶׁנֵּ֫יְט",
+   "phonemes": "ʃenˈejt"
+  },
+  {
+   "text": "לֹ֫א",
+   "phonemes": "lˈo"
+  },
+  {
+   "text": "מִשְׁתַּמֵּ֫שׁ",
+   "phonemes": "miʃtamˈeʃ"
+  },
+  {
+   "text": "בְּֽב֫וֹטִים",
+   "phonemes": "bevˈotim"
+  },
+  {
+   "text": "א֫וֹ",
+   "phonemes": "ʔˈo"
+  },
+  {
+   "text": "בּ֫וֹטִים",
+   "phonemes": "bˈotim"
+  },
+  {
+   "text": "טִפְּשִׁ֫ים",
+   "phonemes": "tipʃˈim"
+  },
+  {
+   "text": "כְּפִ֫י",
+   "phonemes": "kfˈi"
+  },
+  {
+   "text": "שֶׁה֫וּא",
+   "phonemes": "ʃehˈu"
+  },
+  {
+   "text": "קָרָ֫א",
+   "phonemes": "kaʁˈa"
+  },
+  {
+   "text": "לָהֶ֫ם",
+   "phonemes": "lahˈem"
+  },
+  {
+   "text": "שֶׁמְּֽשַׁוֶּ֫קֶת",
+   "phonemes": "ʃemeʃavˈeket"
+  },
+  {
+   "text": "מְֽכֻוֶּ֫נֶת",
+   "phonemes": "meχuvˈenet"
+  },
+  {
+   "text": "שׁוּלַמִּ֫ית",
+   "phonemes": "ʃulamˈit"
+  },
+  {
+   "text": "תְּמוּנ֫וֹת",
+   "phonemes": "tmunˈot"
+  },
+  {
+   "text": "יַדָנִ֫ית",
+   "phonemes": "jadanˈit"
+  },
+  {
+   "text": "סִרְטוֹנִ֫ים",
+   "phonemes": "siʁtonˈim"
+  },
+  {
+   "text": "מְֽזֻיָּ֫ף",
+   "phonemes": "mezujˈaf"
+  },
+  {
+   "text": "צוֹפִ֫ים",
+   "phonemes": "tsofˈim"
+  },
+  {
+   "text": "גְּדִילָ֫ה",
+   "phonemes": "ɡdilˈa"
+  },
+  {
+   "text": "פִּתּ֫וּחַ",
+   "phonemes": "pitˈuaχ"
+  },
+  {
+   "text": "מִגּ'וֹנְרָטִ֫ים",
+   "phonemes": "midʒonʁatˈim"
+  },
+  {
+   "text": "יְֽכֹ֫לֶת",
+   "phonemes": "jeχˈolet"
+  },
+  {
+   "text": "זָ'קֵ֫ט",
+   "phonemes": "ʒakˈet"
+  },
+  {
+   "text": "אוֹטוֹסְטְרָ֫דָה",
+   "phonemes": "ʔotostʁˈada"
+  },
+  {
+   "text": "גִּרְסָא֫וֹת",
+   "phonemes": "ɡiʁsaʔˈot"
+  },
+  {
+   "text": "עֲבוֹדָ֫ה",
+   "phonemes": "ʔavodˈa"
+  },
+  {
+   "text": "מַסְפִּ֫יק",
+   "phonemes": "maspˈik"
+  },
+  {
+   "text": "עֲדַ֫יִן",
+   "phonemes": "ʔadˈajin"
+  },
+  {
+   "text": "מְֽכוֹנ֫וֹת",
+   "phonemes": "meχonˈot"
+  },
+  {
+   "text": "אֵ֫לּוּ",
+   "phonemes": "ʔˈelu"
+  },
+  {
+   "text": "לְֽהִכָּשֵׁ֫ל",
+   "phonemes": "lehikaʃˈel"
+  },
+  {
+   "text": "רֶ֫גַע",
+   "phonemes": "ʁˈeɡa"
+  },
+  {
+   "text": "תַּפְקִ֫יד",
+   "phonemes": "tafkˈid"
+  },
+  {
+   "text": "יִצֹּ֫ר",
+   "phonemes": "jitsˈoʁ"
+  },
+  {
+   "text": "מְֽשִׂימָ֫ה",
+   "phonemes": "mesimˈa"
+  },
+  {
+   "text": "עֹ֫מֶק",
+   "phonemes": "ʔˈomek"
+  },
+  {
+   "text": "לִלְמֹ֫ד",
+   "phonemes": "lilmˈod"
+  },
+  {
+   "text": "מְֽצֻפֶּ֫ה",
+   "phonemes": "metsupˈe"
+  },
+  {
+   "text": "גּ֫'וּנְיוֹר",
+   "phonemes": "dʒˈunjoʁ"
+  },
+  {
+   "text": "אִיָּ֫ר",
+   "phonemes": "ʔijˈaʁ"
+  },
+  {
+   "text": "שַׂמְתָּ",
+   "phonemes": "samtˈa"
+  },
+  {
+   "text": "צַהַ״ל",
+   "phonemes": "tsˈahal"
+  },
+  {
+   "text": "צַהַ\"ל",
+   "phonemes": "tsˈahal"
+  },
+  {
+   "text": "כַּהֲלָכָה",
+   "phonemes": "kahalaχˈa"
+  },
+  {
+   "text": "תָּמוּהַּ",
+   "phonemes": "tamuˈa"
+  },
+  {
+   "text": "גָּבוֹהַּ",
+   "phonemes": "ɡavoˈa"
+  },
+  {
+   "text": "גְּבוֹהָה",
+   "phonemes": "ɡvohˈa"
+  },
+  {
+   "text": "שִׂיחַ",
+   "phonemes": "siˈaχ"
+  },
+  {
+   "text": "לֹ֫עַ",
+   "phonemes": "lˈoa"
+  },
+  {
+   "text": "לִשְׁקֹעַ",
+   "phonemes": "liʃkoˈa"
+  },
+  {
+   "text": "קָלִיעַ",
+   "phonemes": "kaliˈa"
+  },
+  {
+   "text": "פָּרוּעַ",
+   "phonemes": "paʁuˈa"
+  },
+  {
+   "text": "קָלְעָה",
+   "phonemes": "kalʔˈa"
+  },
+  {
+   "text": "קָרְאָה",
+   "phonemes": "kaʁʔˈa"
+  },
+  {
+   "text": "מְֽגֻוָּן",
+   "phonemes": "meɡuvˈan"
+  },
+  {
+   "text": "עִוּוּת",
+   "phonemes": "ʔivut"
+  },
+  {
+   "text": "אִיּוּת",
+   "phonemes": "ʔijˈut"
+  },
+  {
+   "text": "וְהִתְחִיל",
+   "phonemes": "vehitχˈil"
+  },
+  {
+   "text": "הֲגַנָּה",
+   "phonemes": "haɡanˈa"
+  },
+  {
+   "text": "טַוָּס",
+   "phonemes": "tavˈas"
+  },
+  {
+   "text": "עִוֵּר",
+   "phonemes": "ʔivˈeʁ"
+  },
+  {
+   "text": "עָווֹן",
+   "phonemes": "ʔavˈon"
+  },
+  {
+   "text": "לִגְוֹעַ",
+   "phonemes": "liɡvoˈa"
+  },
+  {
+   "text": "ווֹלְט",
+   "phonemes": "vˈolt"
+  },
+  {
+   "text": "יוֹתֵ֫ר",
+   "phonemes": "jotˈeʁ"
+  },
+  {
+   "text": "טָרַ֫ח",
+   "phonemes": "taʁˈaχ"
+  },
+  {
+   "text": "וֽ|רַאַה",
+   "phonemes": "ʁaʔˈa"
+  },
+  {
+   "text": "בּֽ|יֽרוּשָׁלַ֫יִם",
+   "phonemes": "beeʁuʃalˈajim"
+  },
+  {
+   "text": "20",
+   "phonemes": "ʔesʁˈim"
+  },
+  {
+   "text": "לִוְיָתָ֫ן",
+   "phonemes": "livjatˈan"
+  },
+  {
+   "text": "סְתָו",
+   "phonemes": "stˈav"
+  },
+  {
+   "text": "עַכְשָׁו",
+   "phonemes": "ʔaχʃˈav"
+  },
+  {
+   "text": "עַכְשָׁ֫יו",
+   "phonemes": "ʔaχʃˈav"
+  },
+  {
+   "text": "ר֫וֹלֶרְבְּלֶיְדְס",
+   "phonemes": "ʁˈoleʁblejds"
+  },
+  {
+   "text": "רָ֫מָ\"ח",
+   "phonemes": "ʁˈamaχ"
+  },
+  {
+   "text": "יִשָּׂשכָ֫ר",
+   "phonemes": "jisaχˈaʁ"
+  },
+  {
+   "text": "וַסַבִּי",
+   "phonemes": "wasˈabi"
+  },
+  {
+   "text": "אָזֶרְבַּיְגָ'ן",
+   "phonemes": "ʔazeʁbajdʒˈan"
+  },
+  {
+   "text": "אֵ֫רוֹגֶ'ל",
+   "phonemes": "ʔˈeʁodʒel"
+  },
+  {
+   "text": "ג'וֹבּ",
+   "phonemes": "dʒˈob"
+  },
+  {
+   "text": "אָגֶ֫'נְדָה",
+   "phonemes": "ʔadʒˈenda"
+  },
+  {
+   "text": "פִּיגָ֫'מָה",
+   "phonemes": "pidʒˈama"
+  },
+  {
+   "text": "טְרַנְסְגֶ֫'נְדֶּר",
+   "phonemes": "tʁansdʒˈendeʁ"
+  },
+  {
+   "text": "צִ'יפְּס",
+   "phonemes": "tʃˈips"
+  },
+  {
+   "text": "לִ֫יצִ'י",
+   "phonemes": "lˈitʃi"
+  },
+  {
+   "text": "לִ֫ינְץ'",
+   "phonemes": "lˈintʃ"
+  },
+  {
+   "text": "צַ֫'רְטֶר",
+   "phonemes": "tʃˈaʁteʁ"
+  },
+  {
+   "text": "בָּגָז'",
+   "phonemes": "baɡˈaʒ"
+  },
+  {
+   "text": "זַ'בּוֹטִ֫ינְסְקִי",
+   "phonemes": "ʒabotˈinski"
+  },
+  {
+   "text": "וִיטְרָז'",
+   "phonemes": "vitʁˈaʒ"
+  },
+  {
+   "text": "כְּסִיל",
+   "phonemes": "ksˈil"
+  },
+  {
+   "text": "שָׁפוּי",
+   "phonemes": "ʃafˈuj"
+  },
+  {
+   "text": "סְדוֹם",
+   "phonemes": "sdˈom"
+  },
+  {
+   "text": "גַּרְעִינִית",
+   "phonemes": "ɡaʁʔinˈit"
+  },
+  {
+   "text": "גִ'יפּ",
+   "phonemes": "dʒˈip"
+  },
+  {
+   "text": "חֹ֫שֶׁן",
+   "phonemes": "χˈoʃen"
+  },
+  {
+   "text": "רׇחְבִּי",
+   "phonemes": "ʁoχbˈi"
+  },
+  {
+   "text": "מַצְלִ֫יחַ",
+   "phonemes": "matslˈiaχ"
+  },
+  {
+   "text": "טְרֶמְפְּ",
+   "phonemes": "tʁˈemp"
+  },
+  {
+   "text": "כַּבָּבּ",
+   "phonemes": "kabˈab"
+  },
+  {
+   "text": "סֶלֶבּ",
+   "phonemes": "selˈeb"
+  },
+  {
+   "text": "פָּאבּ",
+   "phonemes": "pˈab"
+  },
+  {
+   "text": "אׇמָּנוּת",
+   "phonemes": "ʔomanˈut"
+  },
+  {
+   "text": "מַ֫נְגּוֹ",
+   "phonemes": "mˈanɡo"
+  },
+  {
+   "text": "הִתְאַבְּדוּת",
+   "phonemes": "hitʔabdˈut"
+  },
+  {
+   "text": "הִתְעַלֽלוּת",
+   "phonemes": "hitʔalelˈut"
+  },
+  {
+   "text": "הֶלֶ֫נִי",
+   "phonemes": "helˈeni"
+  },
+  {
+   "text": "צְבָאִ֫י",
+   "phonemes": "tsvaʔˈi"
+  },
+  {
+   "text": "מֽהַנְדֵּס",
+   "phonemes": "mehandˈes"
+  },
+  {
+   "text": "צָהֳרַ֫יִם",
+   "phonemes": "tsohoʁˈajim"
+  },
+  {
+   "text": "מִבְצָר",
+   "phonemes": "mivtsˈaʁ"
+  },
+  {
+   "text": "כִ֫ימְיָה",
+   "phonemes": "χˈimja"
+  },
+  {
+   "text": "הָעוֹלָ֫ם",
+   "phonemes": "haʔolˈam"
+  },
+  {
+   "text": "שֽאֵל֫וֹן",
+   "phonemes": "ʃeʔelˈon"
+  },
+  {
+   "text": "בֽאֵ֫ר",
+   "phonemes": "veʔˈeʁ"
+  },
+  {
+   "text": "טְר֫וֹלִי",
+   "phonemes": "tʁˈoli"
+  },
+  {
+   "text": "אֵיבָרָ֫יו",
+   "phonemes": "ʔejvaʁˈav"
+  },
+  {
+   "text": "לֽשׁוֹנַאי",
+   "phonemes": "leʃonˈaj"
+  },
+  {
+   "text": "סְתָמִי",
+   "phonemes": "stamˈi"
+  },
+  {
+   "text": "סְנָאִי",
+   "phonemes": "snaʔˈi"
+  },
+  {
+   "text": "אֵיתָנוּת",
+   "phonemes": "ʔejtanˈut"
+  },
+  {
+   "text": "אֵיר֫וֹפָּה",
+   "phonemes": "ʔejʁˈopa"
+  },
+  {
+   "text": "רֹאִי",
+   "phonemes": "ʁoʔˈi"
+  },
+  {
+   "text": "קַ֫יִץ",
+   "phonemes": "kˈajits"
+  },
+  {
+   "text": "נֹ֫פֶת",
+   "phonemes": "nˈofet"
+  },
+  {
+   "text": "פָארְשׁ",
+   "phonemes": "fˈaʁʃ"
+  },
+  {
+   "text": "פ֫וֹבְּיָה",
+   "phonemes": "fˈobja"
+  },
+  {
+   "text": "קַרָוָן",
+   "phonemes": "kaʁavˈan"
+  },
+  {
+   "text": "כְּתֹ֫בֶת",
+   "phonemes": "ktˈovet"
+  },
+  {
+   "text": "רֹאשׁ",
+   "phonemes": "ʁˈoʃ"
+  },
+  {
+   "text": "רִאשׁוֹן",
+   "phonemes": "ʁiʃˈon"
+  },
+  {
+   "text": "קֵרֵחַ",
+   "phonemes": "keʁeˈaχ"
+  },
+  {
+   "text": "לְֽצַיֵּר",
+   "phonemes": "letsajˈeʁ"
+  },
+  {
+   "text": "כָּלְֽלָה",
+   "phonemes": "kalelˈa"
+  },
+  {
+   "text": "הַלְֽלוּיָהּ",
+   "phonemes": "halelujˈa"
+  },
+  {
+   "text": "סָלְֽלוּ",
+   "phonemes": "salelˈu"
+  },
+  {
+   "text": "הִתְבּוֹלְֽלוּת",
+   "phonemes": "hitbolelˈut"
+  },
+  {
+   "text": "עַל-כֵּן",
+   "phonemes": "ʔˈal kˈen"
+  },
+  {
+   "text": "עַל־כֵּן",
+   "phonemes": "ʔˈal kˈen"
+  },
+  {
+   "text": "שֶׁזֶּ֫ה",
+   "phonemes": "ʃezˈe"
+  },
+  {
+   "text": "אֵיבָרָיו",
+   "phonemes": "ʔejvaʁˈav"
+  },
+  {
+   "text": "סְתָיו",
+   "phonemes": "stˈav"
+  },
+  {
+   "text": "לֽאַט",
+   "phonemes": "leʔˈat"
+  },
+  {
+   "text": "רֽאִי",
+   "phonemes": "ʁeʔˈi"
+  },
+  {
+   "text": "חַיָּי֯ל",
+   "phonemes": "χajˈal"
+  },
+  {
+   "text": "מַעְיָי֯ן",
+   "phonemes": "maʔjˈan"
+  },
+  {
+   "text": "עֲיָי֯רָה",
+   "phonemes": "ʔajaʁˈa"
+  },
+  {
+   "text": "מְֽעֻו֯יָּי֯ן",
+   "phonemes": "meʔujˈan"
+  },
+  {
+   "text": "סִי֯֫יַּמְתִּי",
+   "phonemes": "sijˈamti"
+  },
+  {
+   "text": "עֵינַי֯י",
+   "phonemes": "ʔenˈaj"
+  },
+  {
+   "text": "מְֽקֻולָּף",
+   "phonemes": "mekulˈaf"
+  },
+  {
+   "text": "שֻׁו֯לְחָן",
+   "phonemes": "ʃulχˈan"
+  },
+  {
+   "text": "טְרַא֯מְפּ",
+   "phonemes": "tʁˈamp"
+  },
+  {
+   "text": "מֶ֫זֶג",
+   "phonemes": "mˈezeɡ"
+  },
+  {
+   "text": "אֲוִויר",
+   "phonemes": "ʔavˈiʁ"
+  },
+  {
+   "text": "אֲוְורִירִי",
+   "phonemes": "ʔavʁiʁˈi"
+  },
+  {
+   "text": "צָהֹוב",
+   "phonemes": "tsahˈov"
+  },
+  {
+   "text": "טַוָוס",
+   "phonemes": "tavˈas"
+  },
+  {
+   "text": "הָוָ֫אִי",
+   "phonemes": "havˈaʔi"
+  },
+  {
+   "text": "נִי֯וּוּט",
+   "phonemes": "nivˈut"
+  },
+  {
+   "text": "סִי֯וּוּג",
+   "phonemes": "sivˈuɡ"
+  },
+  {
+   "text": "תִּי֯וּוּךְ",
+   "phonemes": "tivˈuχ"
+  },
+  {
+   "text": "מְֽקֻוֶּ֫ו֯נֶת",
+   "phonemes": "mekuvˈenet"
+  },
+  {
+   "text": "מְֽסֻוֶּ֫ו֯גֶת",
+   "phonemes": "mesuvˈeɡet"
+  },
+  {
+   "text": "לְֽכַוֵּון",
+   "phonemes": "leχavˈen"
+  },
+  {
+   "text": "יאללה",
+   "phonemes": "jˈala"
+  },
+  {
+   "text": "וַואטְסְאַפּ",
+   "phonemes": "wˈatsʔap"
+  },
+  {
+   "text": "ו֫וֹלְטֶר",
+   "phonemes": "wˈolter"
+  },
+  {
+   "text": "וַאלְלָה",
+   "phonemes": "wˈala"
+  },
+  {
+   "text": "זֶ֫ה",
+   "phonemes": "zˈe"
+  },
+  {
+   "text": "חַלּ֫וֹן",
+   "phonemes": "χalˈon"
+  },
+  {
+   "text": "קָרָ֫ה",
+   "phonemes": "kaʁˈa"
+  },
+  {
+   "text": "לֵ֫ב",
+   "phonemes": "lˈev"
+  },
+  {
+   "text": "שְׁאֵל֫וֹת",
+   "phonemes": "ʃʔelˈot"
+  },
+  {
+   "text": "כְּבֵד֫וֹת",
+   "phonemes": "kvedˈot"
+  },
+  {
+   "text": "עָבָ֫ר",
+   "phonemes": "ʔavˈaʁ"
+  },
+  {
+   "text": "חוֹזֵ֫ר",
+   "phonemes": "χozˈeʁ"
+  },
+  {
+   "text": "זִכָּר֫וֹן",
+   "phonemes": "zikaʁˈon"
+  },
+  {
+   "text": "נִשְׁכַּ֫ח",
+   "phonemes": "niʃkˈaχ"
+  },
+  {
+   "text": "אַהֲבָ֫ה",
+   "phonemes": "ʔahavˈa"
+  },
+  {
+   "text": "אֲבוּדָ֫ה",
+   "phonemes": "ʔavudˈa"
+  },
+  {
+   "text": "מִכְתָּ֫ב",
+   "phonemes": "miχtˈav"
+  },
+  {
+   "text": "צֵ֫ל",
+   "phonemes": "tsˈel"
+  },
+  {
+   "text": "מְטֻשְׁטָ֫שׁ",
+   "phonemes": "mtuʃtˈaʃ"
+  },
+  {
+   "text": "נְשִׁימָ֫ה",
+   "phonemes": "nʃimˈa"
+  },
+  {
+   "text": "חֲנוּקָ֫ה",
+   "phonemes": "χanukˈa"
+  },
+  {
+   "text": "רְטוּב֫וֹת",
+   "phonemes": "ʁtuvˈot"
+  },
+  {
+   "text": "תִּקְ֫וָה",
+   "phonemes": "tikˈva"
+  },
+  {
+   "text": "דַּקָּ֫ה",
+   "phonemes": "dakˈa"
+  },
+  {
+   "text": "חֲל֫וֹם",
+   "phonemes": "χalˈom"
+  },
+  {
+   "text": "יָשָׁ֫ן",
+   "phonemes": "jaʃˈan"
+  },
+  {
+   "text": "אִטִּ֫י",
+   "phonemes": "ʔitˈi"
+  },
+  {
+   "text": "זְמַ֫ן",
+   "phonemes": "zmˈan"
+  },
+  {
+   "text": "עוֹבֵ֫ר",
+   "phonemes": "ʔovˈeʁ"
+  },
+  {
+   "text": "מִלָּ֫ה",
+   "phonemes": "milˈa"
+  },
+  {
+   "text": "אַחֲרוֹנָ֫ה",
+   "phonemes": "ʔaχaʁonˈa"
+  },
+  {
+   "text": "שְׁתִיקָ֫ה",
+   "phonemes": "ʃtikˈa"
+  },
+  {
+   "text": "שְׁלֹמֹ֫ה",
+   "phonemes": "ʃlomˈo"
+  },
+  {
+   "text": "חָדָ֫שׁ",
+   "phonemes": "χadˈaʃ"
+  },
+  {
+   "text": "א֫וֹר",
+   "phonemes": "ʔˈoʁ"
+  },
+  {
+   "text": "נִכְנַ֫ס",
+   "phonemes": "niχnˈas"
+  },
+  {
+   "text": "עוֹלָ֫ם",
+   "phonemes": "ʔolˈam"
+  },
+  {
+   "text": "נִבְנָ֫ה",
+   "phonemes": "nivnˈa"
+  },
+  {
+   "text": "שָׁל֫וֹם",
+   "phonemes": "ʃalˈom"
+  },
+  {
+   "text": "אִ֫ישׁ",
+   "phonemes": "ʔˈiʃ"
+  },
+  {
+   "text": "לַ֫יְלָה",
+   "phonemes": "lˈajla"
+  },
+  {
+   "text": "שֶׁ֫קֶט",
+   "phonemes": "ʃˈeket"
+  },
+  {
+   "text": "יָרֵ֫חַ",
+   "phonemes": "jaʁˈeaχ"
+  },
+  {
+   "text": "פָּת֫וּחַ",
+   "phonemes": "patˈuaχ"
+  },
+  {
+   "text": "דֹּ֫פֶק",
+   "phonemes": "dˈofek"
+  },
+  {
+   "text": "קָר֫וּעַ",
+   "phonemes": "kaʁˈua"
+  },
+  {
+   "text": "בֹּ֫קֶר",
+   "phonemes": "bˈokeʁ"
+  },
+  {
+   "text": "עֵינַ֫יִם",
+   "phonemes": "ʔenˈajim"
+  },
+  {
+   "text": "שֶׁ֫בֶר",
+   "phonemes": "ʃˈeveʁ"
+  },
+  {
+   "text": "נּוֹרְבֵ֫גִים",
+   "phonemes": "noʁvˈeɡim"
+  },
+  {
+   "text": "אוֹקְיָ֫נוֹס",
+   "phonemes": "ʔokjˈanos"
+  },
+  {
+   "text": "יוֹשְׁבֶ֫יהָ",
+   "phonemes": "joʃvˈeha"
+  },
+  {
+   "text": "בְּמֶ֫שֶׁךְ",
+   "phonemes": "bmˈeʃeχ"
+  },
+  {
+   "text": "בְּסֵ֫דֶר",
+   "phonemes": "bsˈedeʁ"
+  },
+  {
+   "text": "לְמַ֫עַן",
+   "phonemes": "lmˈaʔan"
+  },
+  {
+   "text": "אוֹפּוֹזִ֫יצְיָה",
+   "phonemes": "ʔopozˈitsja"
+  },
+  {
+   "text": "קּוֹאָלִ֫יצְיָה",
+   "phonemes": "koʔalˈitsja"
+  },
+  {
+   "text": "וִ֫יקְטוֹר",
+   "phonemes": "vˈiktoʁ"
+  },
+  {
+   "text": "מְסֻויֶּ֫מֶת",
+   "phonemes": "msujˈemet"
+  },
+  {
+   "text": "בָּט֫וּחַ",
+   "phonemes": "batˈuaχ"
+  },
+  {
+   "text": "הָיִ֫ינוּ",
+   "phonemes": "hajˈinu"
+  },
+  {
+   "text": "עָלֵ֫ינוּ",
+   "phonemes": "ʔalˈenu"
+  },
+  {
+   "text": "מִמֶּ֫נּוּ",
+   "phonemes": "mimˈenu"
+  },
+  {
+   "text": "וִיכּ֫וּחַ",
+   "phonemes": "vikˈuaχ"
+  },
+  {
+   "text": "כּ֫וֹחַ",
+   "phonemes": "kˈoaχ"
+  },
+  {
+   "text": "מֵאִתָּ֫נוּ",
+   "phonemes": "meʔitˈanu"
+  },
+  {
+   "text": "עָלֶ֫יהָ",
+   "phonemes": "ʔalˈeha"
+  },
+  {
+   "text": "קוֹבֵ֫עַ",
+   "phonemes": "kovˈea"
+  },
+  {
+   "text": "שָׂמֵ֫חַ",
+   "phonemes": "samˈeaχ"
+  },
+  {
+   "text": "תִּקְשֹׁ֫ורֶת",
+   "phonemes": "tikʃˈoʁet"
+  },
+  {
+   "text": "שׁוֹמֵ֫עַ",
+   "phonemes": "ʃomˈea"
+  },
+  {
+   "text": "לִמְנֹ֫ועַ",
+   "phonemes": "limnˈoa"
+  },
+  {
+   "text": "בַּ֫יִת",
+   "phonemes": "bˈajit"
+  },
+  {
+   "text": "מְבַקֶּ֫שֶׁת",
+   "phonemes": "mvakˈeʃet"
+  },
+  {
+   "text": "לְהַצְבִּ֫יעַ",
+   "phonemes": "lhatsbˈia"
+  },
+  {
+   "text": "שָׁמַ֫עְתִּי",
+   "phonemes": "ʃamˈaʔti"
+  },
+  {
+   "text": "דֶ֫רֶךְ",
+   "phonemes": "dˈeʁeχ"
+  },
+  {
+   "text": "מַעֲרֶ֫כֶת",
+   "phonemes": "maʔaʁˈeχet"
+  },
+  {
+   "text": "לִשְׁמֹ֫ועַ",
+   "phonemes": "liʃmˈoa"
+  },
+  {
+   "text": "יַ֫חַד",
+   "phonemes": "jˈaχad"
+  },
+  {
+   "text": "לָדַ֫עַת",
+   "phonemes": "ladˈaʔat"
+  },
+  {
+   "text": "צֹ֫ורֶךְ",
+   "phonemes": "tsˈoʁeχ"
+  },
+  {
+   "text": "חוֹשֶׁ֫בֶת",
+   "phonemes": "χoʃˈevet"
+  },
+  {
+   "text": "קּוֹדֶ֫מֶת",
+   "phonemes": "kodˈemet"
+  },
+  {
+   "text": "לָשֶׁ֫בֶת",
+   "phonemes": "laʃˈevet"
+  },
+  {
+   "text": "אֵינֶ֫נָּה",
+   "phonemes": "ʔejnˈena"
+  },
+  {
+   "text": "לָלֶ֫כֶת",
+   "phonemes": "lalˈeχet"
+  },
+  {
+   "text": "מֵעֵ֫בֶר",
+   "phonemes": "meʔˈeveʁ"
+  },
+  {
+   "text": "הָיִ֫יתָ",
+   "phonemes": "hajˈita"
+  },
+  {
+   "text": "מִפְלֶ֫גֶת",
+   "phonemes": "miflˈeɡet"
+  },
+  {
+   "text": "כֶּ֫סֶף",
+   "phonemes": "kˈesef"
+  },
+  {
+   "text": "הִגִּ֫יעַ",
+   "phonemes": "hiɡˈia"
+  },
+  {
+   "text": "דַּ֫עַת",
+   "phonemes": "dˈaʔat"
+  },
+  {
+   "text": "לִפְגֹּ֫ועַ",
+   "phonemes": "lifɡˈoa"
+  },
+  {
+   "text": "מִסְגֶּ֫רֶת",
+   "phonemes": "misɡˈeʁet"
+  },
+  {
+   "text": "לִקְבֹּ֫ועַ",
+   "phonemes": "likbˈoa"
+  },
+  {
+   "text": "מַגִּ֫יעַ",
+   "phonemes": "maɡˈia"
+  },
+  {
+   "text": "אֵלֶ֫יךָ",
+   "phonemes": "ʔelˈeχa"
+  },
+  {
+   "text": "קֶ֫שֶׁר",
+   "phonemes": "kˈeʃeʁ"
+  },
+  {
+   "text": "בִּיקֹּ֫ורֶת",
+   "phonemes": "bikˈoʁet"
+  },
+  {
+   "text": "רָאִ֫יתִי",
+   "phonemes": "ʁaʔˈiti"
+  },
+  {
+   "text": "אָמַ֫רְתָּ",
+   "phonemes": "ʔamˈaʁta"
+  },
+  {
+   "text": "לָקַ֫חַת",
+   "phonemes": "lakˈaχat"
+  },
+  {
+   "text": "סֵ֫דֶר",
+   "phonemes": "sˈedeʁ"
+  },
+  {
+   "text": "פֶּ֫תַח",
+   "phonemes": "pˈetaχ"
+  },
+  {
+   "text": "מָּנ֫וֹחַ",
+   "phonemes": "manˈoaχ"
+  },
+  {
+   "text": "הַלָּ֫לוּ",
+   "phonemes": "halˈalu"
+  },
+  {
+   "text": "יֶ֫תֶר",
+   "phonemes": "jˈeteʁ"
+  },
+  {
+   "text": "מַשְׂכֹּ֫ורֶת",
+   "phonemes": "maskˈoʁet"
+  },
+  {
+   "text": "אֶ֫פֶס",
+   "phonemes": "ʔˈefes"
+  },
+  {
+   "text": "לָמַ֫דְתִּי",
+   "phonemes": "lamˈadti"
+  },
+  {
+   "text": "שְׁלֹ֫ושֶׁת",
+   "phonemes": "ʃlˈoʃet"
+  },
+  {
+   "text": "מִלְחֶ֫מֶת",
+   "phonemes": "milχˈemet"
+  },
+  {
+   "text": "צַּ֫עַר",
+   "phonemes": "tsˈaʔaʁ"
+  },
+  {
+   "text": "אֹ֫ופִי",
+   "phonemes": "ʔˈofi"
+  },
+  {
+   "text": "הֶחְלַ֫טְתִּי",
+   "phonemes": "heχlˈatti"
+  },
+  {
+   "text": "מְּשֻׁותֶּ֫פֶת",
+   "phonemes": "mʃutˈefet"
+  },
+  {
+   "text": "מְעַנְיֶ֫ינֶת",
+   "phonemes": "mʔanjˈenet"
+  },
+  {
+   "text": "מְתַקֶּ֫נֶת",
+   "phonemes": "mtakˈenet"
+  },
+  {
+   "text": "לֶ֫חֶם",
+   "phonemes": "lˈeχem"
+  },
+  {
+   "text": "מְיֻותֶּ֫רֶת",
+   "phonemes": "mjutˈeʁet"
+  },
+  {
+   "text": "קָ֫מָה",
+   "phonemes": "kˈama"
+  },
+  {
+   "text": "רוֹצֵ֫חַ",
+   "phonemes": "ʁotsˈeaχ"
+  },
+  {
+   "text": "הִיסְט֫וֹרִי",
+   "phonemes": "histˈoʁi"
+  },
+  {
+   "text": "אֶ֫לֶף",
+   "phonemes": "ʔˈelef"
+  },
+  {
+   "text": "מָצָ֫אתִי",
+   "phonemes": "matsˈati"
+  },
+  {
+   "text": "לֵגִיטִ֫ימִית",
+   "phonemes": "leɡitˈimit"
+  },
+  {
+   "text": "יוֹשֶׁ֫בֶת",
+   "phonemes": "joʃˈevet"
+  },
+  {
+   "text": "סְטוּדֶ֫נְטִים",
+   "phonemes": "studˈentim"
+  },
+  {
+   "text": "בִיקֹּ֫ורֶת",
+   "phonemes": "vikˈoʁet"
+  },
+  {
+   "text": "בֶּ֫זֶק",
+   "phonemes": "bˈezek"
+  },
+  {
+   "text": "רֶ֫צַח",
+   "phonemes": "ʁˈetsaχ"
+  },
+  {
+   "text": "פֶּ֫לֶא",
+   "phonemes": "pˈele"
+  },
+  {
+   "text": "י֫וּלִי",
+   "phonemes": "jˈuli"
+  },
+  {
+   "text": "יָבִ֫יאוּ",
+   "phonemes": "javˈiʔu"
+  },
+  {
+   "text": "מוֹנֵ֫עַ",
+   "phonemes": "monˈea"
+  },
+  {
+   "text": "קֹ֫ושִׁי",
+   "phonemes": "kˈoʃi"
+  },
+  {
+   "text": "סֶּ֫קְטוֹר",
+   "phonemes": "sˈektoʁ"
+  },
+  {
+   "text": "הֵחֵ֫לָּה",
+   "phonemes": "heχˈela"
+  },
+  {
+   "text": "הִיסְט֫וֹרִית",
+   "phonemes": "histˈoʁit"
+  },
+  {
+   "text": "רַ֫דְיוֹ",
+   "phonemes": "ʁˈadjo"
+  },
+  {
+   "text": "עֶ֫צֶם",
+   "phonemes": "ʔˈetsem"
+  },
+  {
+   "text": "רָאִ֫יתָ",
+   "phonemes": "ʁaʔˈita"
+  },
+  {
+   "text": "דִּיוּ֫וּחַ",
+   "phonemes": "dijvˈuaχ"
+  },
+  {
+   "text": "מִּסְגֶּ֫רֶת",
+   "phonemes": "misɡˈeʁet"
+  },
+  {
+   "text": "נוֹסֵ֫עַ",
+   "phonemes": "nosˈea"
+  },
+  {
+   "text": "אִפְשַׁ֫רְתִּי",
+   "phonemes": "ʔifʃˈaʁti"
+  },
+  {
+   "text": "רָצִ֫יתָ",
+   "phonemes": "ʁatsˈita"
+  },
+  {
+   "text": "בְּגֶ֫דֶר",
+   "phonemes": "bɡˈedeʁ"
+  },
+  {
+   "text": "אוֹמֶ֫רֶת",
+   "phonemes": "ʔomˈeʁet"
+  },
+  {
+   "text": "קוֹנְסֶ֫פְּצִיָּה",
+   "phonemes": "konsˈeptsija"
+  },
+  {
+   "text": "פוֹרְמָ֫לִיִּים",
+   "phonemes": "foʁmˈalijim"
+  },
+  {
+   "text": "דְּרַ֫סְטִיִּים",
+   "phonemes": "dʁˈastijim"
+  },
+  {
+   "text": "מַּ֫שֶּׁהוּ",
+   "phonemes": "mˈaʃehu"
+  },
+  {
+   "text": "אֵנֶ֫רְגִּיָּה",
+   "phonemes": "ʔenˈeʁɡija"
+  },
+  {
+   "text": "מִ֫ינִימוּם",
+   "phonemes": "mˈinimum"
+  },
+  {
+   "text": "בַּמִּ֫ינִימוּם",
+   "phonemes": "bamˈinimum"
+  },
+  {
+   "text": "פְּסִיכוֹמֶ֫טְרִיּוֹת",
+   "phonemes": "psiχomˈetʁijot"
+  },
+  {
+   "text": "א֫וֹטוֹבּוּס",
+   "phonemes": "ʔˈotobus"
+  },
+  {
+   "text": "פִ֫יזִיּוֹת",
+   "phonemes": "fˈizijot"
+  },
+  {
+   "text": "רֶפּ֫וּבְּלִיקָה",
+   "phonemes": "ʁepˈublika"
+  },
+  {
+   "text": "אוֹפֵּרָטִ֫יבִיּוֹת",
+   "phonemes": "ʔopeʁatˈivijot"
+  },
+  {
+   "text": "א֫וֹבֶרְדְּרַפְט",
+   "phonemes": "ʔˈoveʁdʁaft"
+  },
+  {
+   "text": "אֵיר֫וֹפִּיּוֹת",
+   "phonemes": "ʔejʁˈopijot"
+  },
+  {
+   "text": "אֵלֶקְטְר֫וֹנִיִּים",
+   "phonemes": "ʔelektʁˈonijim"
+  },
+  {
+   "text": "אִינְטֶנְסִ֫יבִיּוּת",
+   "phonemes": "ʔintensˈivijut"
+  },
+  {
+   "text": "סְּטָטִ֫יסְטִיקָה",
+   "phonemes": "statˈistika"
+  },
+  {
+   "text": "פֶּרְסוֹנָ֫לִיִּים",
+   "phonemes": "peʁsonˈalijim"
+  },
+  {
+   "text": "סְּטָטִ֫יסְטִיקוֹת",
+   "phonemes": "statˈistikot"
+  },
+  {
+   "text": "פִיקְטִ֫יבִיּוֹת",
+   "phonemes": "fiktˈivijot"
+  },
+  {
+   "text": "אַלְטֶרְנָטִ֫יבִיּוֹת",
+   "phonemes": "ʔalteʁnatˈivijot"
+  },
+  {
+   "text": "אַנְטִיבִּיּ֫וֹטִיקָה",
+   "phonemes": "ʔantibijˈotika"
+  },
+  {
+   "text": "פָּ֫אנִיקָה",
+   "phonemes": "pˈanika"
+  },
+  {
+   "text": "אַבְּס֫וּרְדִּיִּים",
+   "phonemes": "ʔabsˈuʁdijim"
+  },
+  {
+   "text": "אֵלֶקְטְר֫וֹנִיּוֹת",
+   "phonemes": "ʔelektʁˈonijot"
+  },
+  {
+   "text": "סְּטָטִ֫יסְטִיִּים",
+   "phonemes": "statˈistijim"
+  },
+  {
+   "text": "בּ֫וּמֵרַנְג",
+   "phonemes": "bˈumeʁanɡ"
+  },
+  {
+   "text": "טֶּ֫רְמִינָל",
+   "phonemes": "tˈeʁminal"
+  },
+  {
+   "text": "רֶטְרוֹאַקְטִ֫יבִיּוּת",
+   "phonemes": "ʁetʁoʔaktˈivijut"
+  },
+  {
+   "text": "אָנַ֫רְכִיָּה",
+   "phonemes": "ʔanˈaʁχija"
+  },
+  {
+   "text": "קָדֶ֫נְצִיָּה",
+   "phonemes": "kadˈentsija"
+  },
+  {
+   "text": "מּ֫וּסִיקָה",
+   "phonemes": "mˈusika"
+  },
+  {
+   "text": "רֵט֫וֹרִיקָה",
+   "phonemes": "ʁetˈoʁika"
+  },
+  {
+   "text": "מּוֹדֶ֫רְנִיִּים",
+   "phonemes": "modˈeʁnijim"
+  },
+  {
+   "text": "כִּ֫ימִיִּים",
+   "phonemes": "kˈimijim"
+  },
+  {
+   "text": "אֵנֶ֫רְגִּיּוֹת",
+   "phonemes": "ʔenˈeʁɡijot"
+  },
+  {
+   "text": "פּוֹפּוּלָ֫רִיִּים",
+   "phonemes": "populˈaʁijim"
+  },
+  {
+   "text": "הַקָּדֶ֫נְצִיָּה",
+   "phonemes": "hakadˈentsija"
+  },
+  {
+   "text": "פְּסִיכוֹל֫וֹגִיִּים",
+   "phonemes": "psiχolˈoɡijim"
+  },
+  {
+   "text": "אוּנִיבֶ֫רְסִיטָה",
+   "phonemes": "ʔunivˈeʁsita"
+  },
+  {
+   "text": "אַנְטִישֵׁ֫מִיּוֹת",
+   "phonemes": "ʔantiʃˈemijot"
+  },
+  {
+   "text": "גִּ֫ימִיקִים",
+   "phonemes": "ɡˈimikim"
+  },
+  {
+   "text": "רֵלֵוַ֫ונְטִיּוֹת",
+   "phonemes": "ʁelevˈantijot"
+  },
+  {
+   "text": "ה֫וֹמְלֵסִים",
+   "phonemes": "hˈomlesim"
+  },
+  {
+   "text": "טֶכְנוֹל֫וֹגִיּוֹת",
+   "phonemes": "teχnolˈoɡijot"
+  },
+  {
+   "text": "טוֹטָלִיטָ֫רִיִּים",
+   "phonemes": "totalitˈaʁijim"
+  },
+  {
+   "text": "אַטְרַקְטִ֫יבִיִּים",
+   "phonemes": "ʔatʁaktˈivijim"
+  },
+  {
+   "text": "סְּטָטוּט֫וֹרִיִּים",
+   "phonemes": "statutˈoʁijim"
+  },
+  {
+   "text": "סְטִ֫יקֵרִים",
+   "phonemes": "stˈikeʁim"
+  },
+  {
+   "text": "אוֹרְתּוֹד֫וֹקְסִיָּה",
+   "phonemes": "ʔoʁtodˈoksija"
+  },
+  {
+   "text": "פָּ֫נִיקָה",
+   "phonemes": "pˈanika"
+  },
+  {
+   "text": "קָדֶ֫נְצִיּוֹת",
+   "phonemes": "kadˈentsijot"
+  },
+  {
+   "text": "טְּרָ֫גִיּוֹת",
+   "phonemes": "tʁˈaɡijot"
+  },
+  {
+   "text": "מוֹדִיעִ֫ינִיּוֹת",
+   "phonemes": "modiʔˈinijot"
+  },
+  {
+   "text": "לִּיבֵּרָ֫לִיִּים",
+   "phonemes": "libeʁˈalijim"
+  },
+  {
+   "text": "דִּיפְּלוֹמָ֫טִיּוֹת",
+   "phonemes": "diplomˈatijot"
+  },
+  {
+   "text": "פֶּ֫נְסִיָּה",
+   "phonemes": "pˈensija"
+  },
+  {
+   "text": "קוֹלֶקְטִ֫יבִיּוֹת",
+   "phonemes": "kolektˈivijot"
+  },
+  {
+   "text": "נוֹרְמָטִ֫יבִיִּים",
+   "phonemes": "noʁmatˈivijim"
+  },
+  {
+   "text": "אָקָדֵ֫מִיּוֹת",
+   "phonemes": "ʔakadˈemijot"
+  },
+  {
+   "text": "א֫וֹפְּצִיַּית",
+   "phonemes": "ʔˈoptsijat"
+  },
+  {
+   "text": "פְּרַ֫קְטִיִּים",
+   "phonemes": "pʁˈaktijim"
+  },
+  {
+   "text": "רֶטְרוֹאַקְטִ֫יבִיִּים",
+   "phonemes": "ʁetʁoʔaktˈivijim"
+  },
+  {
+   "text": "טְרָ֫אוּמָה",
+   "phonemes": "tʁˈaʔuma"
+  },
+  {
+   "text": "סַ֫נְקְצִיָּה",
+   "phonemes": "sˈanktsija"
+  },
+  {
+   "text": "טְרָ֫אוֹמוֹת",
+   "phonemes": "tʁˈaʔomot"
+  },
+  {
+   "text": "קָּדֶ֫נְצִיּוֹת",
+   "phonemes": "kadˈentsijot"
+  },
+  {
+   "text": "פּוֹפּוּלָ֫רִיּוּת",
+   "phonemes": "populˈaʁijut"
+  },
+  {
+   "text": "מִּ֫ינִימוּם",
+   "phonemes": "mˈinimum"
+  },
+  {
+   "text": "מִ֫ינִימוּמִים",
+   "phonemes": "mˈinimumim"
+  },
+  {
+   "text": "שָׁלוֹם 20. ",
+   "phonemes": "ʃalˈom ʔesʁˈim ."
+  },
+  {
+   "text": "עֶ֫רֶב לִוְיָתָ֫ן. ",
+   "phonemes": "ʔˈeʁev livjatˈan."
+  },
+  {
+   "text": "יָאִיר סְתָו. ",
+   "phonemes": "jaʔˈiʁ stˈav."
+  },
+  {
+   "text": "הַשֵּׁם עַכְשָׁו. ",
+   "phonemes": "haʃˈem ʔaχʃˈav."
+  },
+  {
+   "text": "אָשֵׁ֫ם עַכְשָׁ֫יו. ",
+   "phonemes": "ʔaʃˈem ʔaχʃˈav."
+  },
+  {
+   "text": "הַמָּלֵא ר֫וֹלֶרְבְּלֶיְדְס. ",
+   "phonemes": "hamalˈe ʁˈoleʁblejds."
+  },
+  {
+   "text": "שָׁלוֹם עֶ֫רֶב יָאִיר הַשֵּׁם",
+   "phonemes": "ʃalˈom ʔˈeʁev jaʔˈiʁ haʃˈem"
+  },
+  {
+   "text": "לִוְיָתָ֫ן סְתָו עַכְשָׁו עַכְשָׁ֫יו?",
+   "phonemes": "livjatˈan stˈav ʔaχʃˈav ʔaχʃˈav?"
+  },
+  {
+   "text": "יִשְׂרָאֵל מַחְשֽבוֹן ר֫וּחַ רַכֶּ֫בֶל!",
+   "phonemes": "jisʁaʔˈel maχʃevˈon ʁˈuaχ ʁakˈevel!"
+  },
+  {
+   "text": "שלום",
+   "phonemes": "ʃˈlm"
+  },
+  {
+   "text": "יין",
+   "phonemes": "jˈn"
+  },
+  {
+   "text": "לראות",
+   "phonemes": "lˈʁʔt"
+  },
+  {
+   "text": "לויתן",
+   "phonemes": "lˈtn"
+  },
+  {
+   "text": "רולרבלידס",
+   "phonemes": "ʁˈlʁvlds"
+  },
+  {
+   "text": "35",
+   "phonemes": "ʃloʃˈim veχamˈeʃ"
+  },
+  {
+   "text": "2024",
+   "phonemes": "ʔalpˈajim ʔesʁˈim veʔˈaʁba"
+  },
+  {
+   "text": "12:30",
+   "phonemes": "ʃtˈem ʔesʁˈe veʃloʃˈim  dakˈot"
+  },
+  {
+   "text": "2024-01-31",
+   "phonemes": "ʃloʃˈim veʔaχˈat bejˈanuʔaʁ ʔalpˈajim ʔesʁˈim veʔˈaʁba"
+  },
+  {
+   "text": "₪",
+   "phonemes": "ʃˈekel"
+  },
+  {
+   "text": "$",
+   "phonemes": "dˈolar"
+  },
+  {
+   "text": "hello שָׁלוֹם",
+   "phonemes": "hello ʃalˈom"
+  },
+  {
+   "text": "שָׁלוֹם, יָאִיר!",
+   "phonemes": "ʃalˈom, jaʔˈiʁ!"
+  }
+ ]
+}

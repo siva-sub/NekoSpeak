@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "NekoSpeak"
-include(":app")
+include(":app", ":core", ":g2p", ":audio", ":data", ":native", ":runtime-onnx", ":engines", ":service")

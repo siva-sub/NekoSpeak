@@ -1,0 +1,7 @@
+# Engine upstream tracker check · 29 November 2026
+
+* **Pocket:** [Quantized cloning fix #181](https://github.com/kyutai-labs/pocket-tts/pull/181) was merged. [Android exports #345](https://github.com/kyutai-labs/pocket-tts/issues/345) and [Android request #446](https://github.com/kyutai-labs/pocket-tts/issues/446) are distinct from the KevinAHM ONNX bundle used by this app. Bundle the matching encoder and learned BOS conditioning, not a similarly named voice state.
+* **Phonon:** [PR #341](https://github.com/gradium-ai/xn-ptts/pull/341) improved using existing alternate voices; it did not release speaker-encoder weights. [Arabic #376](https://github.com/gradium-ai/xn-ptts/issues/376) is a request, not support in the five-language model. [#370](https://github.com/gradium-ai/xn-ptts/issues/370) and [#377](https://github.com/gradium-ai/xn-ptts/pull/377) concern language selection/normalization in server sessions, not WAV enrollment.
+* **Reverb:** [#10](https://github.com/software-mansion-labs/Reverb-TTS/issues/10) tracks an unwanted word at the start of some cloned outputs; this is separate from Android boosting quiet audio at the end. [#9](https://github.com/software-mansion-labs/Reverb-TTS/issues/9) tracks more languages, and [discussion #8](https://huggingface.co/software-mansion/Reverb-TTS/discussions/8) asks about Japanese; neither makes those languages available in the installed bank.
+
+[Review of incoming NekoSpeak pull requests and issues](github-issue-triage.md). No external tracker was modified during this check.

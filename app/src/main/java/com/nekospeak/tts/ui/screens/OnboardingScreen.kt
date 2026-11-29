@@ -1,523 +1,427 @@
 package com.nekospeak.tts.ui.screens
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.Check
-import androidx.compose.material.icons.filled.Person
-import android.content.Intent
 import android.provider.Settings
-import androidx.compose.foundation.ExperimentalFoundationApi
-import kotlinx.coroutines.launch
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.navigation.NavController
-import com.nekospeak.tts.data.PrefsManager
+import com.nekospeak.tts.data.*
 import com.nekospeak.tts.ui.navigation.Screen
+import com.nekospeak.tts.ui.screens.onboarding.*
+import java.util.Locale
+import kotlinx.coroutines.launch
 
-@OptIn(ExperimentalFoundationApi::class)
-@Composable
-fun OnboardingScreen(navController: NavController) {
-    val context = LocalContext.current
-    val prefs = remember { PrefsManager(context) }
-    
-    var selectedModel by remember { mutableStateOf("kokoro_v1.0") }
-    var selectedVoice by remember { mutableStateOf("af_heart") }
-    
-    // Model Installation State
-    var isModelInstalled by remember { mutableStateOf(false) }
-    var isDownloading by remember { mutableStateOf(false) }
-    var downloadProgress by remember { mutableFloatStateOf(0f) }
-    
-    // Check installation status when model changes
-    LaunchedEffect(selectedModel) {
-        // Piper is bundled/managed differently usually, but we check repository if defined
-        if (selectedModel.startsWith("piper")) {
-            isModelInstalled = true // Assuming bundled or managed by PiperEngine for starters
-        } else {
-            isModelInstalled = com.nekospeak.tts.data.ModelRepository.isInstalled(context, selectedModel)
+private fun languageName(code: String): String {
+    val locale = Locale.forLanguageTag(code)
+    val local = locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) }
+    val translated =
+        locale.getDisplayLanguage(Locale.getDefault()).replaceFirstChar {
+            it.titlecase(Locale.getDefault())
         }
-        
-        // Reset voices logic
-        val voices = if (selectedModel.startsWith("piper")) {
-            listOf(com.nekospeak.tts.data.VoiceDefinition("en_US-amy-low", "Amy (Low)", "Female", "US", null, null, "piper"))
-        } else if (selectedModel == "pocket_v1") {
-            // Show only bundled voices for onboarding (not celebrity voices)
-            com.nekospeak.tts.data.VoiceDefinitions.POCKET_VOICES
-        } else {
-            com.nekospeak.tts.data.VoiceDefinitions.getVoicesForModel(selectedModel)
-        }
-        
-        val validIds = voices.map { it.id }
-        if (selectedVoice !in validIds) {
-            selectedVoice = validIds.firstOrNull() ?: ""
-        }
-    }
-    
-    // Observe download progress
-    DisposableEffect(selectedModel) {
-        val flow = com.nekospeak.tts.data.ModelRepository.getDownloadProgress(selectedModel)
-        if (flow != null) {
-            isDownloading = true
-            // In a real app we would collect the flow here to update progress
-        }
-        onDispose { }
-    }
-
-    val pagerState = androidx.compose.foundation.pager.rememberPagerState(pageCount = { 3 })
-    val scope = rememberCoroutineScope()
-    
-    // Monitor download progress flow if active
-    LaunchedEffect(selectedModel, isDownloading) {
-        if (isDownloading) {
-             val flow = com.nekospeak.tts.data.ModelRepository.getDownloadProgress(selectedModel)
-             flow?.collect { 
-                 downloadProgress = it
-                 if (it >= 1.0f) {
-                     isDownloading = false
-                     isModelInstalled = true
-                 }
-             }
-        }
-    }
-
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(
-                brush = Brush.verticalGradient(
-                    colors = listOf(Color(0xFF1A1B2E), Color(0xFF10111C))
-                )
-            )
-    ) {
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            Spacer(modifier = Modifier.height(32.dp))
-            
-            // Header (Static)
-            Text(
-                text = "Welcome to NekoSpeak",
-                style = MaterialTheme.typography.headlineMedium,
-                fontWeight = FontWeight.Bold,
-                color = Color.White,
-                textAlign = TextAlign.Center
-            )
-            
-            Text(
-                text = "Private, on-device AI Text-to-Speech.",
-                style = MaterialTheme.typography.bodyMedium,
-                color = Color.White.copy(alpha = 0.7f),
-                textAlign = TextAlign.Center,
-                modifier = Modifier.padding(top = 8.dp)
-            )
-            
-            Spacer(modifier = Modifier.height(24.dp))
-            
-            // Pager Content
-            androidx.compose.foundation.pager.HorizontalPager(
-                state = pagerState,
-                modifier = Modifier
-                    .weight(1f)
-                    .fillMaxWidth(),
-                userScrollEnabled = false // Force navigation via buttons for flow control
-            ) { page ->
-                Column(
-                    modifier = Modifier.fillMaxSize(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.Top
-                ) {
-                    when (page) {
-                        0 -> {
-                            // Step 1: Model Selection
-                            Text(
-                                text = "1. Choose AI Model",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme.colorScheme.primary,
-                                fontWeight = FontWeight.Bold,
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
-                            )
-                            
-                            ModelSelectionCard(
-                                title = "Kokoro v1.0",
-                                description = "Expressive, realistic, and emotional. Best for short content.",
-                                warning = if(!com.nekospeak.tts.data.ModelRepository.isInstalled(context, "kokoro_v1.0")) "Download Required" else "CPU Intensive",
-                                isSelected = selectedModel == "kokoro_v1.0",
-                                onClick = { selectedModel = "kokoro_v1.0" }
-                            )
-                            
-                            Spacer(modifier = Modifier.height(12.dp))
-                            
-                                ModelSelectionCard(
-                                title = "Kitten TTS Nano",
-                                description = "Lightning fast and battery efficient. Ideal for long books.",
-                                warning = if(!com.nekospeak.tts.data.ModelRepository.isInstalled(context, "kitten_nano")) "Download Required" else null,
-                                isSelected = selectedModel == "kitten_nano",
-                                onClick = { selectedModel = "kitten_nano" }
-                            )
-                            
-                            Spacer(modifier = Modifier.height(12.dp))
-                            
-                            ModelSelectionCard(
-                                title = "Pocket-TTS",
-                                description = "Voice cloning engine. Create custom voices.",
-                                warning = if(!com.nekospeak.tts.data.ModelRepository.isInstalled(context, "pocket_v1")) "Download Required (~70MB)" else "Experimental",
-                                isSelected = selectedModel == "pocket_v1",
-                                onClick = { selectedModel = "pocket_v1" }
-                            )
-                            
-                            Spacer(modifier = Modifier.height(12.dp))
-
-                            ModelSelectionCard(
-                                title = "Piper (Amy Low)",
-                                description = "Fast, natural English voice. Bundled offline.",
-                                warning = null,
-                                isSelected = selectedModel == "piper_en_US-amy-low",
-                                onClick = { selectedModel = "piper_en_US-amy-low" }
-                            )
-                        }
-                        1 -> {
-                            // Step 2: Voice Selection
-                            Text(
-                                text = "2. Choose Starter Voice",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme.colorScheme.primary,
-                                fontWeight = FontWeight.Bold,
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
-                            )
-                            
-                            val voices = if (selectedModel.startsWith("piper")) {
-                                listOf(com.nekospeak.tts.data.VoiceDefinition("en_US-amy-low", "Amy (Low)", "Female", "US", null, null, "piper"))
-                            } else if (selectedModel == "pocket_v1") {
-                                // Show only bundled voices for onboarding (not celebrity voices)
-                                com.nekospeak.tts.data.VoiceDefinitions.POCKET_VOICES
-                            } else {
-                                com.nekospeak.tts.data.VoiceDefinitions.getVoicesForModel(selectedModel)
-                            }
-                            
-                            // Simple list for voices
-                            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                                voices.forEach { voice ->
-                                    VoiceChip(
-                                        name = "${voice.name} (${voice.gender})",
-                                        isSelected = selectedVoice == voice.id,
-                                        onClick = { selectedVoice = voice.id },
-                                        modifier = Modifier.fillMaxWidth()
-                                    )
-                                }
-                            }
-                            
-                            if (selectedModel == "pocket_v1") {
-                                Spacer(modifier = Modifier.height(16.dp))
-                                Text(
-                                    "Note: Pocket-TTS voices are experimental. See HuggingFace for licenses.",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = Color.White.copy(alpha = 0.5f),
-                                    textAlign = TextAlign.Center,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        2 -> {
-                            // Step 3: System Setup + Theme
-                            Text(
-                                text = "3. Customize Your Experience",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = MaterialTheme.colorScheme.primary,
-                                fontWeight = FontWeight.Bold,
-                                modifier = Modifier.fillMaxWidth().padding(bottom = 16.dp)
-                            )
-                            
-                            // Theme Selection - Book-Story inspired mini preview cards
-                            var appTheme by remember { mutableStateOf(prefs.appTheme) }
-                            var darkMode by remember { mutableStateOf(prefs.darkMode) }
-                            
-                            // Determine if dark mode preview should be shown
-                            val isDarkPreview = when (darkMode) {
-                                "FOLLOW_SYSTEM" -> androidx.compose.foundation.isSystemInDarkTheme()
-                                "LIGHT" -> false
-                                else -> true
-                            }
-                            val isPureDark = darkMode == "PURE_DARK"
-                            
-                            Card(
-                                modifier = Modifier.fillMaxWidth(),
-                                shape = RoundedCornerShape(12.dp),
-                                colors = CardDefaults.cardColors(
-                                    containerColor = Color.White.copy(alpha = 0.05f)
-                                )
-                            ) {
-                                Column(
-                                    modifier = Modifier.padding(vertical = 12.dp)
-                                ) {
-                                    // Theme color picker with mini preview cards
-                                    com.nekospeak.tts.ui.theme.ThemePicker(
-                                        selectedTheme = appTheme,
-                                        isDarkMode = isDarkPreview,
-                                        isPureDark = isPureDark,
-                                        onThemeSelected = { theme ->
-                                            appTheme = theme
-                                            prefs.appTheme = theme
-                                        }
-                                    )
-                                    
-                                    Spacer(modifier = Modifier.height(16.dp))
-                                    
-                                    // Dark mode picker
-                                    com.nekospeak.tts.ui.theme.DarkModePicker(
-                                        selectedMode = darkMode,
-                                        onModeSelected = { mode ->
-                                            darkMode = mode
-                                            prefs.darkMode = mode
-                                        }
-                                    )
-                                }
-                            }
-                            
-                            Spacer(modifier = Modifier.height(16.dp))
-                            
-                            // TTS Setup
-                            Card(
-                                modifier = Modifier.fillMaxWidth(),
-                                shape = RoundedCornerShape(12.dp),
-                                colors = CardDefaults.cardColors(
-                                    containerColor = Color.White.copy(alpha = 0.05f)
-                                )
-                            ) {
-                                Column(
-                                    modifier = Modifier.padding(16.dp)
-                                ) {
-                                    Text(
-                                        text = "Enable System-wide TTS (Optional)",
-                                        style = MaterialTheme.typography.titleSmall,
-                                        fontWeight = FontWeight.Bold,
-                                        color = Color.White
-                                    )
-                                    Spacer(modifier = Modifier.height(8.dp))
-                                    Text(
-                                        text = "To use NekoSpeak with other apps, set it as your default TTS engine.",
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = Color.White.copy(alpha = 0.7f)
-                                    )
-                                    Spacer(modifier = Modifier.height(12.dp))
-                                    OutlinedButton(
-                                        onClick = {
-                                            try {
-                                                val intent = android.content.Intent("com.android.settings.TTS_SETTINGS")
-                                                intent.flags = android.content.Intent.FLAG_ACTIVITY_NEW_TASK
-                                                context.startActivity(intent)
-                                            } catch (e: Exception) {
-                                                // Fallback
-                                            }
-                                        },
-                                        modifier = Modifier.fillMaxWidth().height(40.dp),
-                                        shape = RoundedCornerShape(8.dp)
-                                    ) {
-                                        Text("Open TTS Settings", color = Color.White)
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-            
-            // Pager Indicators
-            Row(
-                Modifier
-                    .wrapContentHeight()
-                    .fillMaxWidth()
-                    .padding(bottom = 8.dp),
-                horizontalArrangement = Arrangement.Center
-            ) {
-                repeat(pagerState.pageCount) { iteration ->
-                    val color = if (pagerState.currentPage == iteration) MaterialTheme.colorScheme.primary else Color.White.copy(alpha = 0.3f)
-                    Box(
-                        modifier = Modifier
-                            .padding(4.dp)
-                            .clip(CircleShape)
-                            .background(color)
-                            .size(8.dp)
-                    )
-                }
-            }
-            
-            Spacer(modifier = Modifier.height(24.dp))
-
-            // Navigation Buttons
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                if (pagerState.currentPage > 0) {
-                     TextButton(
-                        onClick = { 
-                            scope.launch { pagerState.animateScrollToPage(pagerState.currentPage - 1) }
-                        },
-                        enabled = !isDownloading
-                    ) {
-                        Text("Back", color = Color.White.copy(alpha = 0.7f))
-                    }
-                } else {
-                    Spacer(Modifier.width(8.dp))
-                }
-
-                if (pagerState.currentPage < 2) {
-                    // Logic for Next/Download
-                    if (!isModelInstalled && pagerState.currentPage == 0) {
-                        if (isDownloading) {
-                             Row(verticalAlignment = Alignment.CenterVertically) {
-                                 CircularProgressIndicator(
-                                     progress = { downloadProgress },
-                                     modifier = Modifier.size(24.dp),
-                                     color = MaterialTheme.colorScheme.primary,
-                                 )
-                                 Spacer(Modifier.width(8.dp))
-                                 Text("${(downloadProgress * 100).toInt()}%", color = Color.White)
-                             }
-                        } else {
-                            Button(
-                                onClick = { 
-                                    isDownloading = true
-                                    scope.launch {
-                                        com.nekospeak.tts.data.ModelRepository.downloadModel(context, selectedModel) { success ->
-                                            if (success) {
-                                                isModelInstalled = true
-                                                isDownloading = false
-                                                scope.launch { pagerState.animateScrollToPage(1) }
-                                            } else {
-                                                isDownloading = false
-                                                // Handle error (show toast/snackbar)
-                                            }
-                                        }
-                                    }
-                                },
-                                colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondary)
-                            ) {
-                                Icon(Icons.Default.Check, null, modifier = Modifier.size(16.dp))
-                                Spacer(Modifier.width(8.dp))
-                                Text("Download & Continue")
-                            }
-                        }
-                    } else {
-                        Button(
-                            onClick = { 
-                                scope.launch { pagerState.animateScrollToPage(pagerState.currentPage + 1) }
-                            }
-                        ) {
-                            Text("Next")
-                        }
-                    }
-                } else {
-                    Button(
-                        onClick = {
-                            prefs.currentModel = selectedModel
-                            prefs.currentVoice = selectedVoice
-                            prefs.isOnboardingComplete = true
-                            
-                            navController.navigate(Screen.Voices.route) {
-                                popUpTo("onboarding") { inclusive = true }
-                            }
-                        },
-                        colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
-                    ) {
-                        Text("Get Started")
-                    }
-                }
-            }
-        }
-    }
+    return if (local.equals(translated, true)) local else "$local · $translated"
 }
 
 @Composable
-fun ModelSelectionCard(
-    title: String,
-    description: String,
-    warning: String?,
-    isSelected: Boolean,
-    onClick: () -> Unit
-) {
-    Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable { onClick() }
-            .then(if (isSelected) Modifier.border(2.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(12.dp)) else Modifier),
-        shape = RoundedCornerShape(12.dp),
-        colors = CardDefaults.cardColors(
-            containerColor = if (isSelected) MaterialTheme.colorScheme.primary.copy(alpha = 0.1f) else Color.White.copy(alpha = 0.05f)
+private fun ChooseLanguage(current: String, codes: List<String>, choose: (String) -> Unit) {
+    var open by rememberSaveable { mutableStateOf(false) }
+    OutlinedButton(onClick = { open = true }, modifier = Modifier.fillMaxWidth()) {
+        Text("Reading language: ${languageName(current)}")
+    }
+    if (open) {
+        var search by rememberSaveable { mutableStateOf("") }
+        AlertDialog(
+            onDismissRequest = { open = false },
+            title = { Text("Choose reading language") },
+            text = {
+                Column {
+                    OutlinedTextField(
+                        value = search,
+                        onValueChange = { search = it },
+                        modifier = Modifier.fillMaxWidth(),
+                        singleLine = true,
+                        label = { Text("Find a language") },
+                    )
+                    val matches = codes.filter { code ->
+                        listOf(
+                                code,
+                                languageName(code),
+                                Locale.forLanguageTag(code).getDisplayLanguage(Locale.ENGLISH),
+                            )
+                            .any { it.contains(search.trim(), true) }
+                    }
+                    if (matches.isEmpty())
+                        Text("No matching language", modifier = Modifier.padding(vertical = 16.dp))
+                    LazyColumn(Modifier.heightIn(max = 320.dp).selectableGroup()) {
+                        items(matches, key = { it }) { code ->
+                            ChoiceRow(languageName(code), null, code == current) {
+                                choose(code)
+                                open = false
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = { TextButton(onClick = { open = false }) { Text("Close") } },
         )
-    ) {
-        Row(
-            modifier = Modifier.padding(16.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            RadioButton(
-                selected = isSelected,
-                onClick = onClick,
-                colors = RadioButtonDefaults.colors(selectedColor = MaterialTheme.colorScheme.primary)
-            )
-            Spacer(modifier = Modifier.width(12.dp))
-            Column {
-                Text(text = title, fontWeight = FontWeight.Bold, color = Color.White)
-                Text(
-                    text = description,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = Color.White.copy(alpha = 0.7f)
-                )
-                if (warning != null) {
-                    Text(
-                        text = warning,
-                        style = MaterialTheme.typography.labelSmall,
-                        color = Color(0xFFFF8A65), // Orange-ish
-                        modifier = Modifier.padding(top = 4.dp)
-                    )
-                }
-            }
-        }
     }
 }
 
 @Composable
-fun VoiceChip(
-    name: String,
-    isSelected: Boolean,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    Surface(
-        onClick = onClick,
-        shape = RoundedCornerShape(8.dp),
-        color = if (isSelected) MaterialTheme.colorScheme.primary else Color.White.copy(alpha = 0.1f),
-        modifier = modifier.height(48.dp)
+private fun ChoiceRow(title: String, detail: String?, chosen: Boolean, onClick: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth()
+            .selectable(selected = chosen, role = Role.RadioButton, onClick = onClick)
+            .heightIn(min = 48.dp)
+            .padding(horizontal = 10.dp, vertical = 7.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(contentAlignment = Alignment.Center) {
-            Text(
-                text = name,
-                style = MaterialTheme.typography.labelMedium,
-                color = Color.White,
-                fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal
+        RadioButton(selected = chosen, onClick = null)
+        Spacer(Modifier.width(12.dp))
+        Column {
+            Text(title, style = MaterialTheme.typography.titleSmall)
+            if (detail != null)
+                Text(
+                    detail,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+        }
+    }
+}
+
+private fun setupTitle(id: String) =
+    if (id == EngineSelection.BUNDLED_PIPER) "Piper · Amy (US English)"
+    else ModelRepository.models.firstOrNull { it.id == id }?.name ?: id
+
+private fun sizeNote(id: String): String? {
+    val bytes = ModelRepository.downloadBytes(id) ?: return null
+    val size = "${bytes / 1_000_000} MB"
+    return if (id == "reverb_q8") "$size · slow on CPU" else size
+}
+
+@Composable
+internal fun OnboardingScreen(
+    navController: NavController,
+    downloads: StarterDownloads = LocalStarterDownloads,
+    openAndroidSettings: (android.content.Context) -> Boolean = ::openTtsSettings,
+) {
+    val context = LocalContext.current
+    val prefs = remember(context) { PrefsManager.forApp(context) }
+    val scope = rememberCoroutineScope()
+    val fallback =
+        if (prefs.isOnboardingComplete) ReaderVoices.voiceIdToLocale(prefs.currentVoice).language
+        else context.resources.configuration.locales[0].language
+    var language by rememberSaveable {
+        mutableStateOf(fallback.takeIf { it in SetupLanguages.codes } ?: "en")
+    }
+    val choices =
+        remember(language) {
+            SetupLanguages.choices(language)
+                .sortedBy { if (downloads.installed(context, it.modelId)) 0 else 1 }
+                .filter {
+                    it.modelId != "reverb_q8" ||
+                        (android.os.Build.VERSION.SDK_INT >= 28 &&
+                            java.io
+                                .File(
+                                    context.applicationInfo.nativeLibraryDir,
+                                    "libreverb_render.so",
+                                )
+                                .canExecute())
+                }
+                .filter { it.modelId != PhononImport.ID || PhononImport.supported(context) }
+        }
+    var selected by
+        rememberSaveable(language) {
+            mutableStateOf(
+                choices
+                    .firstOrNull {
+                        prefs.isOnboardingComplete &&
+                            it.modelId == prefs.currentModel &&
+                            language == fallback
+                    }
+                    ?.modelId ?: choices.firstOrNull()?.modelId.orEmpty(),
             )
+        }
+    val choice = choices.firstOrNull { it.modelId == selected }
+    val recommended = choices.firstOrNull()?.modelId
+    var inv by remember { mutableIntStateOf(0) }
+    val voices =
+        remember(language, selected, inv) {
+            starterVoices(context, selected)
+                .map {
+                    if (selected == "supertonic")
+                        it.copy(id = SupertonicLocales.voice(it.id, language))
+                    else it
+                }
+                .filter { v ->
+                    ReaderVoices.voiceIdToLocale(v.id).language == language
+                }
+        }
+    var pickedVoice by
+        rememberSaveable(language, selected) {
+            mutableStateOf(
+                prefs.currentVoice.takeIf { id ->
+                    prefs.isOnboardingComplete &&
+                        selected == prefs.currentModel &&
+                        voices.any { it.id == id }
+                }
+                    ?: choice?.voiceId?.takeIf { id -> voices.any { it.id == id } }
+                    ?: voices.firstOrNull()?.id.orEmpty(),
+            )
+        }
+    val voice =
+        pickedVoice.takeIf { id -> voices.any { it.id == id } }
+            ?: choice?.voiceId?.takeIf { id -> voices.any { it.id == id } }
+            ?: voices.firstOrNull()?.id.orEmpty()
+    var page by rememberSaveable { mutableIntStateOf(0) }
+    var expanded by rememberSaveable(language) { mutableStateOf(false) }
+    var rev by remember { mutableIntStateOf(0) }
+    var settingsError by remember { mutableStateOf(false) }
+    var isDefault by remember { mutableStateOf(false) }
+    val active = remember { mutableStateMapOf<String, ModelFileProgress?>() }
+    val errors = remember { mutableStateMapOf<String, String>() }
+    val installed =
+        remember(selected, inv) { choice != null && downloads.installed(context, selected) }
+    LifecycleResumeEffect(Unit) {
+        inv++
+        isDefault =
+            Settings.Secure.getString(context.contentResolver, "tts_default_synth") ==
+                context.packageName
+        onPauseOrDispose {}
+    }
+    BackHandler(enabled = page > 0) { page-- }
+    val ready = voices.any { it.id == voice }
+    val transferring = selected in active
+    Column(
+        Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp),
+    ) {
+        Text(
+            "NekoSpeak   ·   ${page+1} of 3",
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.primary,
+        )
+        Spacer(Modifier.height(8.dp))
+        LinearProgressIndicator(progress = { (page + 1) / 3f }, modifier = Modifier.fillMaxWidth())
+        Spacer(Modifier.height(18.dp))
+        Text(
+            listOf("What language do you read?", "Choose your voice", "Ready to read")[page],
+            style = MaterialTheme.typography.headlineSmall,
+        )
+        Spacer(Modifier.height(4.dp))
+        Text(
+            when (page) {
+                0 -> "Choose a language to see voices that can read it offline."
+                1 -> "${languageName(language)} · ${setupTitle(selected)}"
+                else ->
+                    "${languageName(language)} · ${voices.firstOrNull { it.id==voice }?.name.orEmpty()}"
+            },
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Spacer(Modifier.height(12.dp))
+        key(page) {
+            Column(
+                Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
+            ) {
+                when (page) {
+                    0 -> {
+                        ChooseLanguage(language, SetupLanguages.codes) {
+                            if (it != language) {
+                                rev++
+                                language = it
+                            }
+                        }
+                        if (choice == null)
+                            Text(
+                                "No starter voice for this language on this device. Choose another language.",
+                            )
+                        else {
+                            Text("Speech model", style = MaterialTheme.typography.titleMedium)
+                            OutlinedCard(Modifier.fillMaxWidth()) {
+                                Column(Modifier.selectableGroup()) {
+                                    for (item in
+                                        if (expanded) choices
+                                        else choices.filter { it.modelId == selected }) {
+                                        val id = item.modelId
+                                        val available =
+                                            remember(inv, id) { downloads.installed(context, id) }
+                                        ChoiceRow(
+                                            setupTitle(id),
+                                            listOfNotNull(
+                                                    if (id == recommended) "Recommended" else null,
+                                                    if (available) "Ready offline"
+                                                    else
+                                                        sizeNote(id)?.let { "Download · $it" }
+                                                            ?: "Download",
+                                                )
+                                                .joinToString("  ·  "),
+                                            id == selected,
+                                        ) {
+                                            if (selected != id) {
+                                                rev++
+                                                selected = id
+                                            }
+                                        }
+                                    }
+                                    if (choices.size > 1)
+                                        TextButton(onClick = { expanded = !expanded }) {
+                                            Text(
+                                                if (expanded) "Show selected model"
+                                                else "Other models for this language",
+                                            )
+                                        }
+                                }
+                            }
+                            if (!installed && selected in setOf(PhononImport.ID, PhononLibrary.MULTI, "reverb_q8"))
+                                Text(
+                                    ModelRepository.models.first { it.id == selected }.description,
+                                    style = MaterialTheme.typography.bodySmall,
+                                )
+                        }
+                    }
+                    1 -> {
+                        if (voices.isEmpty())
+                            Text(
+                                "This download has no voice for ${languageName(language)}. Go back and choose another model.",
+                            )
+                        Column(Modifier.selectableGroup()) {
+                            voices.forEach { v ->
+                                ChoiceRow(
+                                    v.name,
+                                    v.gender.takeIf { it.isNotBlank() },
+                                    voice == v.id,
+                                ) {
+                                    pickedVoice = v.id
+                                }
+                            }
+                        }
+                    }
+                    else -> {
+                        Text(
+                            "These settings are optional. You can change them later.",
+                            style = MaterialTheme.typography.bodyMedium,
+                        )
+                        OutlinedCard(Modifier.fillMaxWidth()) {
+                            Column(Modifier.padding(16.dp)) {
+                                Text(
+                                    "Read in other apps",
+                                    style = MaterialTheme.typography.titleMedium,
+                                )
+                                Text(
+                                    if (isDefault) "NekoSpeak is your preferred engine."
+                                    else
+                                        "Choose NekoSpeak in Android’s text-to-speech settings to use it in compatible readers.",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                )
+                                TextButton(
+                                    onClick = {
+                                        if (ready && downloads.installed(context, selected)) {
+                                            prefs.completeOnboarding(selected, voice)
+                                            settingsError = !openAndroidSettings(context)
+                                            if (!settingsError)
+                                                navController.navigate(Screen.Voices.route) {
+                                                    popUpTo(Screen.Onboarding.route) {
+                                                        inclusive = true
+                                                    }
+                                                }
+                                        }
+                                    },
+                                ) {
+                                    Text("Finish & open Android settings")
+                                }
+                                if (settingsError)
+                                    Text(
+                                        "Voice saved. Open Settings → Text-to-speech to choose your system engine.",
+                                    )
+                            }
+                        }
+                        BackgroundReadingHelp()
+                    }
+                }
+            }
+        }
+        Spacer(Modifier.height(8.dp))
+        errors[selected]
+            ?.takeIf { page == 0 }
+            ?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+        if (page == 0 && transferring) {
+            val f = active[selected]
+            Text(
+                f?.let { "Downloading file ${it.fileNumber} of ${it.fileCount}" }
+                    ?: "Preparing download…",
+            )
+            LinearProgressIndicator(Modifier.fillMaxWidth())
+        }
+        var showTerms by remember { mutableStateOf(false) }
+        if(showTerms) com.nekospeak.tts.ui.screens.settings.PhononTermsDialog(selected,{showTerms=false},{showTerms=false})
+        Row(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            if (page > 0) TextButton(onClick = { page-- }) { Text("Back") }
+            else Spacer(Modifier.width(1.dp))
+            Button(
+                enabled = choice != null && (page != 0 || !transferring) && (page == 0 || ready),
+                onClick = {
+                    if(!com.nekospeak.tts.data.PhononTerms.allowed(context,selected)){showTerms=true;return@Button}
+                    when {
+                        page == 0 && !installed -> {
+                            val id = selected
+                            val revision = rev
+                            if (id in active) return@Button
+                            active[id] = null
+                            errors.remove(id)
+                            scope.launch {
+                                try {
+                                    val err = downloads.transfer(context, id) { active[id] = it }
+                                    inv++
+                                    if (err != null) errors[id] = err
+                                    else if (revision == rev && selected == id && page == 0)
+                                        page = 1
+                                } finally {
+                                    active.remove(id)
+                                }
+                            }
+                        }
+                        page < 2 -> page++
+                        downloads.installed(context, selected) && ready -> {
+                            prefs.completeOnboarding(selected, voice)
+                            navController.navigate(Screen.Voices.route) {
+                                popUpTo(Screen.Onboarding.route) { inclusive = true }
+                            }
+                        }
+                        else -> {
+                            inv++
+                            page = 0
+                        }
+                    }
+                },
+            ) {
+                Text(
+                    when {
+                        page == 2 -> "Finish setup"
+                        page == 0 && !installed ->
+                            if (selected in errors) "Retry download" else "Download & continue"
+                        else -> "Continue"
+                    },
+                )
+            }
         }
     }
 }

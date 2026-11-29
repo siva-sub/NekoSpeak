@@ -1,0 +1,3 @@
+Paradee 8M v1.3 — sahilmahendrakar. Apache-2.0.
+https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3/tree/b569f5efb789af5ba643a44af348427242ceb784
+The Android build bundles the unmodified Paradee INT8 graph and supporting files.

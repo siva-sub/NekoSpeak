@@ -104,7 +104,7 @@ object SupportReportManager {
 
     fun collectMetadata(context: Context): Map<String, String> {
         val activityManager = context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-        val prefs = PrefsManager(context)
+        val prefs = PrefsManager.forApp(context)
 
         return linkedMapOf(
             "generated_at" to isoTimestamp(),
@@ -127,7 +127,7 @@ object SupportReportManager {
     }
 
     private fun collectPrefsSnapshot(context: Context): Map<String, String> {
-        val prefs = PrefsManager(context)
+        val prefs = PrefsManager.forApp(context)
         return linkedMapOf(
             "current_model" to prefs.currentModel,
             "current_voice" to prefs.currentVoice,

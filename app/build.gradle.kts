@@ -1,32 +1,29 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
+    id("jacoco")
 }
 
 android {
     namespace = "com.nekospeak.tts"
-    compileSdk = 35
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
 
     defaultConfig {
         applicationId = "com.nekospeak.tts"
         minSdk = 26
         targetSdk = 35
-        versionCode = 17
-        versionName = "1.5.0"
+        versionCode = 24
+        versionName = "1.5.7"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
         }
-        
-        externalNativeBuild {
-            cmake {
-                cppFlags("")
-            }
-        }
+
     }
-    
+
     splits {
         abi {
             isEnable = true
@@ -35,95 +32,265 @@ android {
             isUniversalApk = true // Also generate a universal APK
         }
     }
-    
-    externalNativeBuild {
-        cmake {
-            path("src/main/cpp/CMakeLists.txt")
-        }
-    }
+
+    // :native builds the JNI bridges and packages the existing prebuilt binaries.
+    sourceSets["main"].jniLibs.setSrcDirs(emptyList<String>())
 
     signingConfigs {
         create("release") {
-            storeFile = file("release.keystore")
-            storePassword = "nekospeak123"
-            keyAlias = "nekospeak"
-            keyPassword = "nekospeak123"
+            val privateProperties = Properties().apply {
+                rootProject.file(".gradle/nekospeak-signing.properties").takeIf { it.isFile }
+                    ?.inputStream()?.use { load(it) }
+            }
+            fun credential(key: String, env: String) = providers.environmentVariable(env).orNull ?: privateProperties.getProperty(key)
+            val keystoreFile = file(providers.environmentVariable("NEKOSPEAK_KEYSTORE").orElse("release.keystore").get())
+            if (keystoreFile.isFile) {
+                storeFile = keystoreFile
+                storePassword = credential("storePassword", "NEKOSPEAK_STORE_PASSWORD")
+                keyAlias = credential("keyAlias", "NEKOSPEAK_KEY_ALIAS")
+                keyPassword = credential("keyPassword", "NEKOSPEAK_KEY_PASSWORD")
+            }
         }
     }
 
     buildTypes {
+        debug {
+            // Opt-in USB verification never overwrites the user’s active development TTS engine.
+            applicationIdSuffix = if (providers.gradleProperty("handsetQa").orNull == "true") ".handsetqa" else ".dev"
+            enableUnitTestCoverage = true
+            enableAndroidTestCoverage = true
+        }
+
         release {
             isMinifyEnabled = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro"
+                "proguard-rules.pro",
             )
-            signingConfig = signingConfigs.getByName("release")
+            if (signingConfigs.getByName("release").storeFile?.isFile == true) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
     }
-    
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    
-    kotlinOptions {
-        jvmTarget = "17"
+
+    testOptions {
+        unitTests {
+            isReturnDefaultValues = true
+        }
     }
-    
+
     buildFeatures {
         compose = true
         buildConfig = true
     }
-    
+
     packaging {
+        // The signed Reverb PIE is launched from the read-only native library directory.
+        jniLibs.useLegacyPackaging = true
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
         }
     }
-    
+
     lint {
         checkReleaseBuilds = false
         abortOnError = false
     }
 }
 
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
+}
+
 dependencies {
+    implementation(project(":core"))
+    implementation(project(":g2p"))
+    implementation(project(":audio"))
+    implementation(project(":data"))
+    implementation(project(":native"))
+
     // ONNX Runtime Android
-    implementation("com.microsoft.onnxruntime:onnxruntime-android:1.18.0")
-    
+    implementation(project(":runtime-onnx"))
+    implementation(project(":engines"))
+    implementation(project(":service"))
+
+    // ADR-006: additive graph backend; existing ONNX engines remain unchanged.
+    implementation(libs.litert)
+
     // AndroidX Core
-    implementation("androidx.core:core-ktx:1.12.0")
-    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
-    implementation("androidx.appcompat:appcompat:1.6.1")
-    
-    // Jetpack Compose - BOM
-    implementation(platform("androidx.compose:compose-bom:2024.06.00"))
+    implementation(libs.androidx.core)
+    implementation(libs.androidx.lifecycle.runtime)
+    implementation(libs.appcompat)
+
+    // Keep Compose UI, Material and test artifacts on the same BOM.
+    implementation(platform(libs.compose.bom))
+    androidTestImplementation(platform(libs.compose.bom))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
-    
-    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.2")
-    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.2")
-    implementation("androidx.navigation:navigation-compose:2.7.7")
-    
+    implementation("androidx.compose.material:material-icons-core")
+
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.lifecycle.compose)
+    implementation(libs.navigation.compose)
+
     // Material Design
-    implementation("com.google.android.material:material:1.11.0")
-    
+    implementation(libs.material)
+
     // Coroutines
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+    implementation(libs.coroutines.android)
 
     // JSON
-    implementation("com.google.code.gson:gson:2.10.1")
-    
+    implementation(libs.gson)
+
     // JTransforms FFT library for GTCRN denoising STFT/iSTFT
-    implementation("com.github.wendykierp:JTransforms:3.2")
-    
+    implementation(libs.jtransforms)
+
     // Testing
-    testImplementation("junit:junit:4.13.2")
-    androidTestImplementation("androidx.test.ext:junit:1.1.5")
-    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
+    testImplementation(libs.junit)
+    androidTestImplementation(libs.androidx.test.junit)
+    androidTestImplementation(libs.espresso)
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
+}
+
+// Open JTalk dictionary pre-compilation task
+tasks.register("compileOpenJtalkDict") {
+    group = "assets"
+    description = "Pre-compile MeCab dictionary to binary format for faster loading on Android"
+
+    doLast {
+        val dictDir = file("src/main/assets/open_jtalk_dic")
+
+        // Check if already compiled
+        if (dictDir.exists() && File(dictDir, "sys.dic").exists() && File(dictDir, "matrix.bin").exists()) {
+            println("Dictionary already compiled at: ${dictDir.absolutePath}")
+            return@doLast
+        }
+
+        // Create output directory
+        dictDir.mkdirs()
+
+        // For now, document that precompiled files should be provided
+        // The actual compilation requires mecab-dict-index on build server
+        println("═══════════════════════════════════════════════════════════")
+        println("NOTE: Open JTalk dictionary needs to be pre-compiled")
+        println("═══════════════════════════════════════════════════════════")
+        println("")
+        println("Required files in: ${dictDir.absolutePath}")
+        println("  - sys.dic (system dictionary)")
+        println("  - matrix.bin (connection cost matrix)")
+        println("  - char.bin (character categories)")
+        println("  - unk.dic (unknown word dictionary)")
+        println("")
+        println("OPTIONS:")
+        println("")
+        println("1. Run on build server with MeCab installed:")
+        println("   scripts/compile_openjtalk_dict.sh")
+        println("")
+        println("2. Copy precompiled files:")
+        println("   cp precompiled/open_jtalk_dic/* ${dictDir.absolutePath}/")
+        println("")
+        println("3. Manual compilation:")
+        println("   mecab-dict-index -d src/main/assets/open_jtalk-1.11/mecab-naist-jdic \\")
+        println("                    -o ${dictDir.absolutePath} \\")
+        println("                    -f utf-8 -t utf-8")
+        println("")
+        println("FALLBACK: App will extract CSV dictionary at runtime (slower)")
+        println("═══════════════════════════════════════════════════════════")
+    }
+}
+
+// JaCoCo test coverage report task
+// TEST-04: Coverage metrics for G2P and TTS engine validation
+tasks.register("testCoverageReport", JacocoReport::class) {
+    group = "verification"
+    description = "Generates code coverage report for unit and instrumented tests"
+
+    dependsOn("testDebugUnitTest", "connectedDebugAndroidTest")
+
+    reports {
+        xml.required.set(true)
+        html.required.set(true)
+        html.outputLocation.set(file("$buildDir/reports/coverage"))
+    }
+
+    sourceDirectories.setFrom(files("src/main/java"))
+    classDirectories.setFrom(
+        fileTree("$buildDir/intermediates/classes/debug") {
+            exclude(
+                "**/R.class",
+                "**/R\$*.class",
+                "**/BuildConfig.*",
+                "**/BuildConfig\$*.*",
+            )
+        },
+    )
+    executionData.setFrom(
+        fileTree(buildDir) {
+            include("**/*.exec", "**/*.ec")
+        },
+    )
+
+    doLast {
+        println("═══════════════════════════════════════════════════════════")
+        println("JaCoCo Coverage Report Generated")
+        println("═══════════════════════════════════════════════════════════")
+        println("")
+        println("Open in browser: file://${file("$buildDir/reports/coverage/index.html")}")
+        println("")
+        println("XML report (CI integration): $buildDir/reports/jacoco/testCoverageReport/testCoverageReport.xml")
+        println("═══════════════════════════════════════════════════════════")
+    }
+}
+
+// Ensure coverage generates after connected tests complete
+tasks.configureEach {
+    if (name == "connectedDebugAndroidTest") {
+        finalizedBy("testCoverageReport")
+    }
+}
+
+// Alternative task name matching the RESEARCH.md pattern
+tasks.register("testCoverage", JacocoReport::class) {
+    group = "verification"
+    description = "Alias for testCoverageReport - generates coverage metrics"
+
+    dependsOn("testDebugUnitTest")
+    dependsOn("connectedDebugAndroidTest")
+
+    reports {
+        xml.required.set(true)
+        html.required.set(true)
+        html.outputLocation.set(file("$buildDir/reports/coverage"))
+    }
+
+    sourceDirectories.setFrom(files("src/main/java"))
+    classDirectories.setFrom(
+        fileTree("$buildDir/intermediates/classes/debug") {
+            exclude(
+                "**/R.class",
+                "**/R\$*.class",
+                "**/BuildConfig.*",
+            )
+        },
+    )
+    executionData.setFrom(
+        fileTree(buildDir) {
+            include("**/*.exec", "**/*.ec")
+        },
+    )
+
+    doLast {
+        println("Coverage report: file://${file("$buildDir/reports/coverage/index.html")}")
+    }
 }

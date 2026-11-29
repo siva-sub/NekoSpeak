@@ -1,8 +1,17 @@
 # ADR-004: GPU/NPU Acceleration Investigation - ExecuTorch, LiteRT, and QNN
 
-**Status:** Reverted  
+**Status:** Reverted (historical Pocket-TTS experiment; scoped follow-up in ADR-006)
 **Date:** 2026-01-30 to 2026-01-31  
 **Decision Makers:** @siva-sub  
+
+## Follow-up — 2026-09-23
+
+[ADR-006](ADR-006-additive-model-backends.md) permits additive backends for explicitly
+requested upstream LiteRT/Arm model bundles. It does not replace existing ONNX
+engines or reverse the results below. The earlier general statements about mobile
+GPU and autoregressive models describe these tested configurations, not every
+future export/runtime/device combination. Correctness, synchronized readback and
+end-to-end measurements on the target device remain mandatory.
 
 ## Context
 
@@ -185,7 +194,7 @@ app/src/main/java/com/nekospeak/tts/ui/screens/SettingsScreen.kt
 2. **Compatibility**: SM7675 not in official NPU supported device lists
 3. **Complexity**: QNN requires source builds and model restructuring
 4. **Effort vs Benefit**: 20+ hours investment for uncertain improvement
-5. **Current State**: ONNX CPU with XNNPACK (5-8s) is acceptable for TTS
+5. **Current State**: ONNX Runtime CPU EP (XNNPACK is not registered); latency varies by graph and handset
 
 ### Lessons Learned
 

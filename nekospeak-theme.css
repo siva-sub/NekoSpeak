@@ -1,0 +1,290 @@
+/* @theme nekospeak */
+
+@import 'default';
+
+:root {
+  /* Primary Colors */
+  --color-bg: #0d0d1a;
+  --color-bg-secondary: #1a1a2e;
+  --color-accent-primary: #00d9ff;
+  --color-accent-secondary: #ff6b9d;
+  --color-text: #f0f0f0;
+  --color-text-muted: #a0a0b0;
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, var(--color-accent-primary) 0%, var(--color-accent-secondary) 100%);
+  --gradient-glass: linear-gradient(135deg, rgba(0,217,255,0.1) 0%, rgba(255,107,157,0.1) 100%);
+  
+  /* Spacing */
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --spacing-lg: 40px;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+section {
+  font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 22px;
+  padding: var(--spacing-lg) 60px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+/* Typography */
+h1 {
+  color: var(--color-accent-primary);
+  font-size: 2.4em;
+  font-weight: 800;
+  margin-bottom: 0.3em;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  color: var(--color-accent-secondary);
+  font-size: 1.3em;
+  font-weight: 600;
+  margin-bottom: 0.6em;
+}
+
+h3 {
+  color: var(--color-accent-primary);
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-bottom: 0.4em;
+}
+
+strong {
+  color: var(--color-accent-primary);
+  font-weight: 600;
+}
+
+em {
+  color: var(--color-accent-secondary);
+}
+
+/* Links */
+a {
+  color: var(--color-accent-primary);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--color-accent-primary);
+}
+
+a:hover {
+  color: var(--color-accent-secondary);
+  border-bottom-color: var(--color-accent-secondary);
+}
+
+/* Code */
+code {
+  background: rgba(0, 217, 255, 0.15);
+  color: var(--color-accent-primary);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+pre {
+  background: var(--color-bg-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+}
+
+/* Blockquotes */
+blockquote {
+  background: var(--gradient-glass);
+  border-left: 4px solid var(--color-accent-primary);
+  padding: 15px 20px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin: 1em 0;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+blockquote strong {
+  color: var(--color-text);
+}
+
+/* Images */
+img {
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Tables */
+table {
+  font-size: 0.85em;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+}
+
+th {
+  background: rgba(0, 217, 255, 0.2);
+  color: var(--color-accent-primary);
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Lists */
+ul {
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.4em;
+}
+
+li::marker {
+  color: var(--color-accent-primary);
+}
+
+/* Utility Classes */
+section.lead {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+section.lead h1 {
+  font-size: 3em;
+}
+
+section.invert {
+  background: var(--color-accent-primary);
+  color: var(--color-bg);
+}
+
+section.invert h1,
+section.invert h2,
+section.invert strong {
+  color: var(--color-bg);
+}
+
+/* Layout Helpers */
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+.columns-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+  align-items: start;
+}
+
+/* Card Components */
+.card {
+  background: var(--gradient-glass);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+}
+
+.stat-box {
+  background: var(--gradient-glass);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-number {
+  font-size: 2.8em;
+  font-weight: 800;
+  color: var(--color-accent-primary);
+  line-height: 1;
+}
+
+.stat-label {
+  color: var(--color-text-muted);
+  font-size: 0.9em;
+  margin-top: 0.3em;
+}
+
+/* Feature List */
+.feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-list li {
+  padding-left: 1.8em;
+  position: relative;
+  margin-bottom: 0.6em;
+}
+
+.feature-list li::before {
+  content: "✓";
+  color: var(--color-accent-primary);
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* Author Card */
+.author-card {
+  background: var(--gradient-glass);
+  padding: 25px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Screenshot Showcase */
+.screenshot {
+  max-height: 450px;
+  width: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.screenshot-caption {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.85em;
+  margin-top: 0.5em;
+}
+
+/* Pagination */
+section::after {
+  color: var(--color-text-muted);
+  font-size: 0.7em;
+}
+
+/* Background Image Handling */
+section[data-background-image] {
+  background-size: cover;
+  background-position: center;
+}
+
+/* Title Slide Variant */
+section.title {
+  background: radial-gradient(ellipse at bottom, var(--color-bg-secondary) 0%, var(--color-bg) 100%);
+}
+
+/* Accent Backgrounds */
+section.accent-bg {
+  background: linear-gradient(135deg, rgba(0,217,255,0.05) 0%, rgba(255,107,157,0.05) 100%);
+}

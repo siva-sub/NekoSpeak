@@ -1,0 +1,48 @@
+{
+ "es": [
+  {
+   "text": "veinte años",
+   "phonemes": "bˈAnte ˈaɲos"
+  },
+  {
+   "text": "Hola, ¿cómo estás?",
+   "phonemes": "ˈola, ¿kˈomo estˈas?"
+  }
+ ],
+ "fr-fr": [
+  {
+   "text": "Bonjour, comment allez-vous?",
+   "phonemes": "bɔ̃ʒˈuʁ, kɔmˌɑ̃ alˈevˈu?"
+  },
+  {
+   "text": "un vin blanc",
+   "phonemes": "œ̃ vˈɛ̃ blˈɑ̃"
+  }
+ ],
+ "hi": [
+  {
+   "text": "नमस्ते, आप कैसे हैं?",
+   "phonemes": "nəmˈʌsteː, ˌaːp kˈɛːseː hɛ̃?"
+  }
+ ],
+ "it": [
+  {
+   "text": "Ciao, come stai?",
+   "phonemes": "ʧˈao, kˌome stˈaj?"
+  },
+  {
+   "text": "grazie mille",
+   "phonemes": "ɡrˈaʦje mˈille"
+  }
+ ],
+ "pt-br": [
+  {
+   "text": "Olá, como você está?",
+   "phonemes": "olˈa, kˌomʊ vosˌe estˌa?"
+  },
+  {
+   "text": "tem vinte anos",
+   "phonemes": "tAŋ vˈiŋʧj ˈɐ̃nʊs"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "source": "nodes: pyopenjtalk 0.4.1 (open_jtalk_dic_utf_8-1.11); phonemes: misaki@fba12365 ja.JAG2P(version='cutlet')",
+  "cases": [
+    {
+      "input": "世界",
+      "nodes": [
+        "セカイ"
+      ],
+      "reading": "セカイ",
+      "phonemes": "sekai"
+    },
+    {
+      "input": "東京",
+      "nodes": [
+        "トーキョー"
+      ],
+      "reading": "トーキョー",
+      "phonemes": "toːkʲoː"
+    },
+    {
+      "input": "新聞",
+      "nodes": [
+        "シンブン"
+      ],
+      "reading": "シンブン",
+      "phonemes": "ɕimbɯɴ"
+    },
+    {
+      "input": "がっこう",
+      "nodes": [
+        "ガッコー"
+      ],
+      "reading": "ガッコー",
+      "phonemes": "ɡaʔkoː"
+    },
+    {
+      "input": "こんにちは世界",
+      "nodes": [
+        "コンニチワ",
+        "セカイ"
+      ],
+      "reading": "コンニチワ セカイ",
+      "phonemes": "koɲɲiʨiβa sekai"
+    }
+  ],
+  "knownDivergent": [
+    {
+      "input": "日本語",
+      "nodes": [
+        "ニホンゴ"
+      ],
+      "reading": "ニホンゴ",
+      "phonemes": "ɲiʔpoŋɡo"
+    }
+  ]
+}

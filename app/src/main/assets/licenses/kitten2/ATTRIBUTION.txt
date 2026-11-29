@@ -1,0 +1,4 @@
+KittenTTS 2 Mini — KittenML. Model and English voice data distributed by the publisher under Apache License 2.0.
+Release: https://huggingface.co/KittenML/kitten-tts-2-mini/tree/8e89ae2a718ee4bb893c67d67657e520e6112faf
+Nano 2 release: https://huggingface.co/KittenML/kitten-tts-2-nano/tree/0843ae614780b04e4260c91b601e374c4b81250d (Apache-2.0).
+Unmodified graphs and English voice banks, downloaded separately. License text: ../paradee/LICENSE.

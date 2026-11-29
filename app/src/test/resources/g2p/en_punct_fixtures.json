@@ -1,0 +1,88 @@
+[
+ {
+  "text": "It costs $5.50 today.",
+  "tags": [
+   [
+    "It",
+    "PRP"
+   ],
+   [
+    "costs",
+    "VBZ"
+   ],
+   [
+    "$",
+    "$"
+   ],
+   [
+    "5.50",
+    "CD"
+   ],
+   [
+    "today",
+    "NN"
+   ],
+   [
+    ".",
+    "."
+   ]
+  ],
+  "phonemes": "ˌɪt kˈɔsts fˈIv dˈɑləɹz ænd fˈɪfti sˈɛnts tədˈA."
+ },
+ {
+  "text": "The price is 3.5% higher.",
+  "tags": [
+   [
+    "The",
+    "DT"
+   ],
+   [
+    "price",
+    "NN"
+   ],
+   [
+    "is",
+    "VBZ"
+   ],
+   [
+    "3.5",
+    "CD"
+   ],
+   [
+    "%",
+    "NN"
+   ],
+   [
+    "higher",
+    "JJR"
+   ],
+   [
+    ".",
+    "."
+   ]
+  ],
+  "phonemes": "ðə pɹˈIs ɪz θɹˈi pYnt fˈIv pəɹsˈɛnt hˈIəɹ."
+ },
+ {
+  "text": "Hello, world!",
+  "tags": [
+   [
+    "Hello",
+    "UH"
+   ],
+   [
+    ",",
+    ","
+   ],
+   [
+    "world",
+    "NN"
+   ],
+   [
+    "!",
+    "."
+   ]
+  ],
+  "phonemes": "həlˈO, wˈɜɹld!"
+ }
+]

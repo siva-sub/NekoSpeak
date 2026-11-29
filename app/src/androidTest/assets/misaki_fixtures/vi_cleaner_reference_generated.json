@@ -1,0 +1,58 @@
+[
+  {
+    "input": "v/v kế hoạch",
+    "expected": "về việc kế hoạch"
+  },
+  {
+    "input": "TP.HCM",
+    "expected": "thành phố hồ chí minh"
+  },
+  {
+    "input": "12/04/2024",
+    "expected": "ngày mười hai tháng tư năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "20kg",
+    "expected": "hai mươi ki lô gam"
+  },
+  {
+    "input": "100$",
+    "expected": "một trăm đô la"
+  },
+  {
+    "input": "3x4",
+    "expected": "ba nhân bốn"
+  },
+  {
+    "input": "điện_thoại/laptop",
+    "expected": "điện_thoại trên laptop"
+  },
+  {
+    "input": "03-12345678",
+    "expected": "ba - mười hai triệu ba trăm bốn mươi lăm nghìn sáu trăm bảy mươi tám"
+  },
+  {
+    "input": "Q.1",
+    "expected": "kiu một"
+  },
+  {
+    "input": "5km",
+    "expected": "năm ki lô mét"
+  },
+  {
+    "input": "2m",
+    "expected": "hai mét"
+  },
+  {
+    "input": "15%",
+    "expected": "mười lăm phần trăm"
+  },
+  {
+    "input": "A.I",
+    "expected": "ây một"
+  },
+  {
+    "input": "dr. nguyễn",
+    "expected": "dr. nguyễn"
+  }
+]

@@ -17,6 +17,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.NavDestination.Companion.hierarchy
@@ -38,9 +39,9 @@ import com.nekospeak.tts.ui.screens.ModelManagerScreen
 fun MainScreen() {
     val navController = rememberNavController()
     val context = LocalContext.current
-    val prefs = remember { PrefsManager(context) }
+    val prefs = remember { PrefsManager.forApp(context) }
     
-    val startDestination = if (prefs.isOnboardingComplete) Screen.Voices.route else Screen.Onboarding.route
+    val startDestination = remember { if (prefs.isOnboardingComplete) Screen.Voices.route else Screen.Onboarding.route }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
     
@@ -50,10 +51,11 @@ fun MainScreen() {
         Screen.VoiceRecorder.route,
         Screen.ModelManager.route
     )
-    val showBottomBar = currentRoute !in hideBottomBarRoutes
+    val showBottomBar = currentRoute != null && currentRoute !in hideBottomBarRoutes
     
-    // State for voice cloning callback (Path, Name, Transcript)
-    var pendingVoiceCloneData by remember { mutableStateOf<Triple<String, String, String>?>(null) }
+    // Recorder returns an owned draft ID, never its disposable working path.
+    var pendingCloneId by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf<String?>(null) }
+    var pendingCloneName by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf("") }
     
     Scaffold(
         bottomBar = {
@@ -75,8 +77,8 @@ fun MainScreen() {
             composable(Screen.Voices.route) {
                 VoicesScreen(
                     navController = navController,
-                    pendingVoiceCloneData = pendingVoiceCloneData,
-                    onVoiceCloneHandled = { pendingVoiceCloneData = null }
+                    pendingVoiceCloneData = pendingCloneId?.let { it to pendingCloneName },
+                    onVoiceCloneHandled = { pendingCloneId = null; pendingCloneName = "" }
                 )
             }
             
@@ -84,17 +86,25 @@ fun MainScreen() {
                 SettingsScreen(navController = navController)
             }
             
+            composable(Screen.ReaderOverrides.route) {
+                com.nekospeak.tts.ui.screens.ReaderOverridesScreen(onBack = { navController.popBackStack() },onModels = { id -> navController.navigate(Screen.ModelManager.route + (id?.let { "?filter=${android.net.Uri.encode(it)}" } ?: "")) })
+            }
+
+            composable(Screen.Audio.route) {
+                com.nekospeak.tts.ui.screens.AudioOutputScreen(navController = navController)
+            }
+            
             composable(Screen.VoiceRecorder.route) {
                 VoiceRecorderScreen(
-                    navController = navController,
-                    onVoiceRecorded = { path: String, name: String, transcript: String ->
-                        pendingVoiceCloneData = Triple(path, name, transcript)
+                    onBack = {navController.popBackStack()},
+                    onVoiceRecorded = { draftId, name ->
+                        pendingCloneName = name; pendingCloneId = draftId
                     }
                 )
             }
             
-            composable(Screen.ModelManager.route) {
-                com.nekospeak.tts.ui.screens.ModelManagerScreen(navController = navController)
+            composable(Screen.ModelManager.route + "?filter={filter}", arguments=listOf(androidx.navigation.navArgument("filter"){ type=androidx.navigation.NavType.StringType;defaultValue="" })) { entry ->
+                com.nekospeak.tts.ui.screens.ModelManagerScreen(navController = navController,initialQuery=entry.arguments?.getString("filter").orEmpty())
             }
         }
     }
@@ -113,19 +123,23 @@ fun BottomNavBar(navController: NavHostController) {
 
         items.forEach { (screen, icon) ->
             NavigationBarItem(
-                icon = { Icon(icon, contentDescription = screen.title) },
+                modifier = Modifier.testTag("tab:${screen.route}"),
+                icon = { Icon(icon, contentDescription = null) },
                 label = { Text(screen.title) },
                 selected = currentDestination?.hierarchy?.any { it.route == screen.route } == true,
                 onClick = {
-                    navController.navigate(screen.route) {
-                        popUpTo(navController.graph.findStartDestination().id) {
-                            saveState = true
-                        }
-                        launchSingleTop = true
-                        restoreState = true
-                    }
+                    navController.selectMainTab(screen)
                 }
             )
         }
+    }
+}
+
+internal fun androidx.navigation.NavController.selectMainTab(screen: Screen) {
+    navigate(screen.route) {
+        // After first-run Finish, Onboarding has been popped. Voices is the actual tab root.
+        popUpTo(Screen.Voices.route) { saveState = true }
+        launchSingleTop = true
+        restoreState = true
     }
 }

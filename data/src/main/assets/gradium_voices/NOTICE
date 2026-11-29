@@ -1,0 +1,4 @@
+Phonon voices by Gradium: https://huggingface.co/gradium/phonon-voices
+Revision 0ee17205f254b5abc43b266c8a0f215565c352f7; the repository is marked Apache-2.0.
+Five unmodified starter speaker tensors and catalog names are included. Other voices can be downloaded individually from the same revision.
+The multilingual synthesis model by Gradium, exported to ONNX by melser, is separately CC BY-NC 4.0. No multilingual model weights are included here.

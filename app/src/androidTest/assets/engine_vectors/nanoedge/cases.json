@@ -1,0 +1,9 @@
+{
+  "revision": "05a5440992f07bf80ebf74943141ee84c8939ed0",
+  "cases": [
+    {"text": "The red kite is rising.", "voice": "af_heart"},
+    {"text": "The blue kite is falling.", "voice": "bf_emma"}
+  ],
+  "speed": 1.0,
+  "decoder_inputs": {"noise": 0.125, "jitter": 0.0, "shape": "[1, f0.shape[1] * 300]", "dtype": "float32"}
+}

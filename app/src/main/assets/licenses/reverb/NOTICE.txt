@@ -1,0 +1,9 @@
+Reverb-TTS is by Software Mansion AI Labs, CC BY-NC 4.0, noncommercial use only. No endorsement.
+Q8 GGUF conversion by JRufer. The app supports preset playback and local reference-audio enrollment. Reverb weights are downloaded separately, not bundled in the APK.
+https://huggingface.co/software-mansion/Reverb-TTS · https://huggingface.co/JRufer/Reverb-TTS-GGUF
+https://creativecommons.org/licenses/by-nc/4.0/ · See included original licenses.
+Higgs Audio tokenizer: Boson AI. Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Right Reserved.
+Meta Llama 3 is licensed under the Meta Llama 3 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+Boson Higgs Audio 2 is licensed under the Boson Community License, Copyright © Boson AI USA, Inc. All Rights Reserved.
+Android renderer built from https://github.com/JRufer/audio.cpp at bb8c03348d2a01cee1ff0bedc6e51f10a3c658d4, using NDK r28c, CPU only; source unmodified.
+Model outputs are synthetic. Respect third-party rights. Boson requires separate authorization above its 100,000 annual active user threshold.

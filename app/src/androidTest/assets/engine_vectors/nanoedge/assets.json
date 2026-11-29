@@ -1,0 +1,21 @@
+{
+  "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+  "config.json": "49fb2660501a7a04b46e539063aef411aea9cc36",
+  "frontend/espeak-gb.tsv.gz": "0b739a978f9982050e8f64ce7bad038710006d86b3d4f135547e31a9af4a75e2",
+  "frontend/espeak-us.tsv.gz": "619bb09ef33f010dca599f1f1750e01fae31fc0cb5e1c275e6d6a0b6a25e334a",
+  "frontend/g2p.LICENSE": "8dada3edaf50dbc082c9a125058f25def75e625a",
+  "frontend/g2p.safetensors": "a6d11170f62732f85dd5187031320973a994cc2893697bab62512f488c44cd38",
+  "frontend/lexicon-gb.tsv.gz": "ba3f1be6bd99371d3bcd963d838ffe4f2b6b2d345e286127cb9d21b51acdf3e1",
+  "frontend/lexicon-us.tsv.gz": "654a407e7b485982807cad5f521f9313c6f24c57a322b29cfe71a12de935a4b1",
+  "frontend/tagger.json": "c4e0a90357d4910e2f14b495b51309d2e7df479b",
+  "frontend/tagger.safetensors": "f22b72c88cb801ad28621ace4b607815e87a08f3388a62d521773ebfb472ca4a",
+  "frontend/tokenizer.json": "e66e21f06ca874dcb483add51e0f62662e5afc74",
+  "nano_frontend.py": "03fbf3bf37b23098b9049a0f06bd07c2239c6688",
+  "onnx/decoder.onnx": "8b0f87ce781e685aa0a0b77c1bd914056bd76ae36015540692b3fcc160c13c3d",
+  "onnx/decoder.onnx.data": "0c4ae0c94659aeefbcac0f89d6a277ec13f5a43b906767b8f04e5d75dbdf2774",
+  "onnx/text_encoder.onnx": "c6f57777344433d69696e90854cea92ea95ef38256a5088d4279b9f258ec9e1f",
+  "onnx/text_encoder.onnx.data": "95816a1791695af0b566b8c9ff4adb6890d19c372154b21b9e54649e2e785b52",
+  "onnx/text_frames.onnx": "161e9b1d400aa2ae4d52849f1851d4276200fda04893fc4cc0dfa159fb6c839a",
+  "onnx/text_frames.onnx.data": "19ce2c56e8f990d74da1c50d051b840e9ab4dc15e0dcf2ff4be87c46fde40327",
+  "voices.safetensors": "792976381ed89db1102fd8e07dd925d5225ec0689bec01ce4805b949b24c795c"
+}

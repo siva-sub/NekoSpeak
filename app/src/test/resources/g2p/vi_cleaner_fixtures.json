@@ -1,0 +1,7822 @@
+[
+  {
+    "input": "xin chào",
+    "cleaned": "xin chào"
+  },
+  {
+    "input": "Tôi tên là Nguyễn Văn A.",
+    "cleaned": "tôi tên là nguyễn văn ây"
+  },
+  {
+    "input": "Việt Nam",
+    "cleaned": "việt nam"
+  },
+  {
+    "input": "nghiêng người",
+    "cleaned": "nghiêng người"
+  },
+  {
+    "input": "quyển sách",
+    "cleaned": "quyển sách"
+  },
+  {
+    "input": "giường",
+    "cleaned": "giường"
+  },
+  {
+    "input": "trường học",
+    "cleaned": "trường học"
+  },
+  {
+    "input": "khuyến mãi",
+    "cleaned": "khuyến mãi"
+  },
+  {
+    "input": "đường phố",
+    "cleaned": "đường phố"
+  },
+  {
+    "input": "thuyền",
+    "cleaned": "thuyền"
+  },
+  {
+    "input": "khuya",
+    "cleaned": "khuya"
+  },
+  {
+    "input": "tuyết",
+    "cleaned": "tuyết"
+  },
+  {
+    "input": "ương",
+    "cleaned": "ương"
+  },
+  {
+    "input": "hoa",
+    "cleaned": "hoa"
+  },
+  {
+    "input": "quả",
+    "cleaned": "quả"
+  },
+  {
+    "input": "quốc",
+    "cleaned": "quốc"
+  },
+  {
+    "input": "quang",
+    "cleaned": "quang"
+  },
+  {
+    "input": "loắt choắt",
+    "cleaned": "loắt choắt"
+  },
+  {
+    "input": "ngoằn ngoèo",
+    "cleaned": "ngoằn ngoèo"
+  },
+  {
+    "input": "đêm khuya",
+    "cleaned": "đêm khuya"
+  },
+  {
+    "input": "ạ ơi",
+    "cleaned": "ạ ơi"
+  },
+  {
+    "input": "ừ",
+    "cleaned": "ừ"
+  },
+  {
+    "input": "à",
+    "cleaned": "à"
+  },
+  {
+    "input": "bác",
+    "cleaned": "bác"
+  },
+  {
+    "input": "tách",
+    "cleaned": "tách"
+  },
+  {
+    "input": "ngạch",
+    "cleaned": "ngạch"
+  },
+  {
+    "input": "ếch",
+    "cleaned": "ếch"
+  },
+  {
+    "input": "óc",
+    "cleaned": "óc"
+  },
+  {
+    "input": "ụp",
+    "cleaned": "ụp"
+  },
+  {
+    "input": "ịt",
+    "cleaned": "ịt"
+  },
+  {
+    "input": "ượt",
+    "cleaned": "ượt"
+  },
+  {
+    "input": "ập",
+    "cleaned": "ập"
+  },
+  {
+    "input": "ịch",
+    "cleaned": "ịch"
+  },
+  {
+    "input": "TP.HCM",
+    "cleaned": "thành phố hồ chí minh"
+  },
+  {
+    "input": "UBND",
+    "cleaned": "ủy ban nhân dân"
+  },
+  {
+    "input": "TV",
+    "cleaned": "ti vi"
+  },
+  {
+    "input": "VN",
+    "cleaned": "việt nam"
+  },
+  {
+    "input": "A.I",
+    "cleaned": "ây một"
+  },
+  {
+    "input": "BLÔK",
+    "cleaned": "blôk"
+  },
+  {
+    "input": "F.C.",
+    "cleaned": "ép c."
+  },
+  {
+    "input": "GS. Nguyễn",
+    "cleaned": "giáo sư. nguyễn"
+  },
+  {
+    "input": "ThS. Trần",
+    "cleaned": "thạc sĩ. trần"
+  },
+  {
+    "input": "NVIDIA",
+    "cleaned": "nvidia"
+  },
+  {
+    "input": "III",
+    "cleaned": "ba"
+  },
+  {
+    "input": "IV",
+    "cleaned": "bốn"
+  },
+  {
+    "input": "XIV",
+    "cleaned": "mười bốn"
+  },
+  {
+    "input": "quý III/2024",
+    "cleaned": "quý ba xuyệt hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "chương V",
+    "cleaned": "chương năm"
+  },
+  {
+    "input": "LLC",
+    "cleaned": "llc"
+  },
+  {
+    "input": "năm 2024",
+    "cleaned": "năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "1234",
+    "cleaned": "một nghìn hai trăm ba mươi bốn"
+  },
+  {
+    "input": "1.234.567",
+    "cleaned": "một triệu hai trăm ba mươi bốn nghìn năm trăm sáu mươi bảy"
+  },
+  {
+    "input": "1 234 567",
+    "cleaned": "một triệu hai trăm ba mươi bốn nghìn năm trăm sáu mươi bảy"
+  },
+  {
+    "input": "12,5",
+    "cleaned": "một trăm hai mươi lăm"
+  },
+  {
+    "input": "-10",
+    "cleaned": "mười"
+  },
+  {
+    "input": "thứ 1",
+    "cleaned": "thứ nhất"
+  },
+  {
+    "input": "thứ 4",
+    "cleaned": "thứ tư"
+  },
+  {
+    "input": "hạng 2",
+    "cleaned": "hạng hai"
+  },
+  {
+    "input": "3x4",
+    "cleaned": "ba nhân bốn"
+  },
+  {
+    "input": "3 x 4",
+    "cleaned": "ba nhân bốn"
+  },
+  {
+    "input": "từ 3-5",
+    "cleaned": "từ ba đến năm"
+  },
+  {
+    "input": "từ 10 đến 20",
+    "cleaned": "từ mười đến hai mươi"
+  },
+  {
+    "input": "SĐT 0912345678",
+    "cleaned": "số điện thoại không chín một hai ba bốn năm sáu bảy tám"
+  },
+  {
+    "input": "03-12345678",
+    "cleaned": "ba - mười hai triệu ba trăm bốn mươi lăm nghìn sáu trăm bảy mươi tám"
+  },
+  {
+    "input": "+84912345678",
+    "cleaned": "cộng tám bốn chín một hai ba bốn năm sáu bảy tám"
+  },
+  {
+    "input": "00843912345678",
+    "cleaned": "không không tám bốn ba chín một hai ba bốn năm sáu bảy tám"
+  },
+  {
+    "input": "15%",
+    "cleaned": "mười lăm phần trăm"
+  },
+  {
+    "input": "5%",
+    "cleaned": "năm phần trăm"
+  },
+  {
+    "input": "20kg",
+    "cleaned": "hai mươi ki lô gam"
+  },
+  {
+    "input": "5km",
+    "cleaned": "năm ki lô mét"
+  },
+  {
+    "input": "3,5m",
+    "cleaned": "ba mươi lăm mét"
+  },
+  {
+    "input": "100$",
+    "cleaned": "một trăm đô la"
+  },
+  {
+    "input": "50€",
+    "cleaned": "năm mươi ê rô"
+  },
+  {
+    "input": "20₫",
+    "cleaned": "hai mươi đồng"
+  },
+  {
+    "input": "3x",
+    "cleaned": "ba ít"
+  },
+  {
+    "input": "1s",
+    "cleaned": "một giây"
+  },
+  {
+    "input": "2h",
+    "cleaned": "hai giờ"
+  },
+  {
+    "input": "10GB",
+    "cleaned": "mười gi ga bai"
+  },
+  {
+    "input": "5m2",
+    "cleaned": "năm mét vuông"
+  },
+  {
+    "input": "3m3",
+    "cleaned": "ba mét khối"
+  },
+  {
+    "input": "&",
+    "cleaned": "và"
+  },
+  {
+    "input": "@",
+    "cleaned": "ây còng"
+  },
+  {
+    "input": "a+b",
+    "cleaned": "ây cộng bê"
+  },
+  {
+    "input": "a//b",
+    "cleaned": "ây xuyệt bê"
+  },
+  {
+    "input": "12/04/2024",
+    "cleaned": "ngày mười hai tháng tư năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "ngày 15/4/2026",
+    "cleaned": "ngày mười lăm tháng tư năm hai nghìn không trăm hai mươi sáu"
+  },
+  {
+    "input": "1/2/2000",
+    "cleaned": "ngày một tháng hai năm hai nghìn"
+  },
+  {
+    "input": "32/13/2020",
+    "cleaned": "ba mươi hai xuyệt mười ba xuyệt hai nghìn không trăm hai mươi"
+  },
+  {
+    "input": "05-06-1999",
+    "cleaned": "ngày năm tháng sáu năm một nghìn chín trăm chín mươi chín"
+  },
+  {
+    "input": "20.08.2014",
+    "cleaned": "ngày hai mươi tháng tám năm hai nghìn không trăm mười bốn"
+  },
+  {
+    "input": "2014/08/20",
+    "cleaned": "hai nghìn không trăm mười bốn xuyệt tám xuyệt hai mươi"
+  },
+  {
+    "input": "tháng 4/2024",
+    "cleaned": "tháng tư năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "4/2024",
+    "cleaned": "tháng tư năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "ngày 3-5/4/2024",
+    "cleaned": "ngày ba đến ngày năm tháng tư năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "tháng 4-6/2024",
+    "cleaned": "tháng tư đến tháng sáu năm hai nghìn không trăm hai mươi bốn"
+  },
+  {
+    "input": "8:30",
+    "cleaned": "tám giờ ba mươi phút"
+  },
+  {
+    "input": "08:03:05",
+    "cleaned": "tám giờ ba phút năm giây"
+  },
+  {
+    "input": "12h30",
+    "cleaned": "mười hai giờ ba mươi phút"
+  },
+  {
+    "input": "8g30p",
+    "cleaned": "tám giờ ba mươi phút"
+  },
+  {
+    "input": "10:20:50",
+    "cleaned": "mười giờ hai mươi phút năm mươi giây"
+  },
+  {
+    "input": "25:99",
+    "cleaned": "hai mươi lăm hai chấm chín mươi chín"
+  },
+  {
+    "input": "v.v",
+    "cleaned": "vân vân."
+  },
+  {
+    "input": "v/v kế hoạch",
+    "cleaned": "về việc kế hoạch"
+  },
+  {
+    "input": "đ/c",
+    "cleaned": "địa chỉ"
+  },
+  {
+    "input": "k/g",
+    "cleaned": "kính gửi"
+  },
+  {
+    "input": "ko bit",
+    "cleaned": "không biết"
+  },
+  {
+    "input": "bit",
+    "cleaned": "biết"
+  },
+  {
+    "input": "bik",
+    "cleaned": "biết"
+  },
+  {
+    "input": "môtô",
+    "cleaned": "mô tô"
+  },
+  {
+    "input": "ôtô",
+    "cleaned": "ô tô"
+  },
+  {
+    "input": "youtube",
+    "cleaned": "du túp"
+  },
+  {
+    "input": "facebook",
+    "cleaned": "phây búc"
+  },
+  {
+    "input": "tiktok",
+    "cleaned": "tíc tót"
+  },
+  {
+    "input": "covid",
+    "cleaned": "cô vít"
+  },
+  {
+    "input": "coronavirus",
+    "cleaned": "cô rô na vai rớt"
+  },
+  {
+    "input": "sars-cov",
+    "cleaned": "sát cô vi"
+  },
+  {
+    "input": "chữ a",
+    "cleaned": "chữ ây"
+  },
+  {
+    "input": "chữ b",
+    "cleaned": "chữ bê"
+  },
+  {
+    "input": "kí tự z",
+    "cleaned": "kí tự dét"
+  },
+  {
+    "input": "ký tự đ",
+    "cleaned": "ký tự đồng"
+  },
+  {
+    "input": "chữ cái m",
+    "cleaned": "chữ cái em mờ"
+  },
+  {
+    "input": "Xin chào, thế giới!",
+    "cleaned": "xin chào, thế giới!"
+  },
+  {
+    "input": "“trích dẫn”",
+    "cleaned": "“trích dẫn”"
+  },
+  {
+    "input": "(ngoặc)",
+    "cleaned": "(ngoặc)"
+  },
+  {
+    "input": "[mở]",
+    "cleaned": "[mở]"
+  },
+  {
+    "input": "{nhọn}",
+    "cleaned": "{nhọn}"
+  },
+  {
+    "input": "dấu–gạch",
+    "cleaned": "dấu–gạch"
+  },
+  {
+    "input": "a-b_c",
+    "cleaned": "ây- b_c"
+  },
+  {
+    "input": "Neko[/nɛko/]",
+    "cleaned": "neko [trên nɛko trên]"
+  },
+  {
+    "input": "[Kokoro](/kokoɽo/) là tốt",
+    "cleaned": "[kokoro] (trên kokoɽo trên) là tốt"
+  },
+  {
+    "input": "nhà_xe",
+    "cleaned": "nhà_xe"
+  },
+  {
+    "input": "điện-thoại",
+    "cleaned": "điện thoại"
+  },
+  {
+    "input": "hello world",
+    "cleaned": "hello world"
+  },
+  {
+    "input": "python",
+    "cleaned": "python"
+  },
+  {
+    "input": "dr. nguyễn",
+    "cleaned": "dr. nguyễn"
+  },
+  {
+    "input": "Q.1",
+    "cleaned": "kiu một"
+  },
+  {
+    "input": "a",
+    "cleaned": "ây"
+  },
+  {
+    "input": "ha",
+    "cleaned": "héc ta"
+  },
+  {
+    "input": "á",
+    "cleaned": "á"
+  },
+  {
+    "input": "há",
+    "cleaned": "há"
+  },
+  {
+    "input": "hà",
+    "cleaned": "hà"
+  },
+  {
+    "input": "ả",
+    "cleaned": "ả"
+  },
+  {
+    "input": "hả",
+    "cleaned": "hả"
+  },
+  {
+    "input": "ã",
+    "cleaned": "ã"
+  },
+  {
+    "input": "hã",
+    "cleaned": "hã"
+  },
+  {
+    "input": "ạ",
+    "cleaned": "ạ"
+  },
+  {
+    "input": "hạ",
+    "cleaned": "hạ"
+  },
+  {
+    "input": "â",
+    "cleaned": "â"
+  },
+  {
+    "input": "hâ",
+    "cleaned": "hâ"
+  },
+  {
+    "input": "ấ",
+    "cleaned": "ấ"
+  },
+  {
+    "input": "hấ",
+    "cleaned": "hấ"
+  },
+  {
+    "input": "ầ",
+    "cleaned": "ầ"
+  },
+  {
+    "input": "hầ",
+    "cleaned": "hầ"
+  },
+  {
+    "input": "ẩ",
+    "cleaned": "ẩ"
+  },
+  {
+    "input": "hẩ",
+    "cleaned": "hẩ"
+  },
+  {
+    "input": "ẫ",
+    "cleaned": "ẫ"
+  },
+  {
+    "input": "hẫ",
+    "cleaned": "hẫ"
+  },
+  {
+    "input": "ậ",
+    "cleaned": "ậ"
+  },
+  {
+    "input": "hậ",
+    "cleaned": "hậ"
+  },
+  {
+    "input": "ă",
+    "cleaned": "ă"
+  },
+  {
+    "input": "hă",
+    "cleaned": "hă"
+  },
+  {
+    "input": "ắ",
+    "cleaned": "ắ"
+  },
+  {
+    "input": "hắ",
+    "cleaned": "hắ"
+  },
+  {
+    "input": "ằ",
+    "cleaned": "ằ"
+  },
+  {
+    "input": "hằ",
+    "cleaned": "hằ"
+  },
+  {
+    "input": "ẳ",
+    "cleaned": "ẳ"
+  },
+  {
+    "input": "hẳ",
+    "cleaned": "hẳ"
+  },
+  {
+    "input": "ẵ",
+    "cleaned": "ẵ"
+  },
+  {
+    "input": "hẵ",
+    "cleaned": "hẵ"
+  },
+  {
+    "input": "ặ",
+    "cleaned": "ặ"
+  },
+  {
+    "input": "hặ",
+    "cleaned": "hặ"
+  },
+  {
+    "input": "e",
+    "cleaned": "e"
+  },
+  {
+    "input": "he",
+    "cleaned": "he"
+  },
+  {
+    "input": "é",
+    "cleaned": "é"
+  },
+  {
+    "input": "hé",
+    "cleaned": "hé"
+  },
+  {
+    "input": "è",
+    "cleaned": "è"
+  },
+  {
+    "input": "hè",
+    "cleaned": "hè"
+  },
+  {
+    "input": "ẻ",
+    "cleaned": "ẻ"
+  },
+  {
+    "input": "hẻ",
+    "cleaned": "hẻ"
+  },
+  {
+    "input": "ẽ",
+    "cleaned": "ẽ"
+  },
+  {
+    "input": "hẽ",
+    "cleaned": "hẽ"
+  },
+  {
+    "input": "ẹ",
+    "cleaned": "ẹ"
+  },
+  {
+    "input": "hẹ",
+    "cleaned": "hẹ"
+  },
+  {
+    "input": "ê",
+    "cleaned": "ê"
+  },
+  {
+    "input": "hê",
+    "cleaned": "hê"
+  },
+  {
+    "input": "ế",
+    "cleaned": "ế"
+  },
+  {
+    "input": "hế",
+    "cleaned": "hế"
+  },
+  {
+    "input": "ề",
+    "cleaned": "ề"
+  },
+  {
+    "input": "hề",
+    "cleaned": "hề"
+  },
+  {
+    "input": "ể",
+    "cleaned": "ể"
+  },
+  {
+    "input": "hể",
+    "cleaned": "hể"
+  },
+  {
+    "input": "ễ",
+    "cleaned": "ễ"
+  },
+  {
+    "input": "hễ",
+    "cleaned": "hễ"
+  },
+  {
+    "input": "ệ",
+    "cleaned": "ệ"
+  },
+  {
+    "input": "hệ",
+    "cleaned": "hệ"
+  },
+  {
+    "input": "i",
+    "cleaned": "ai"
+  },
+  {
+    "input": "hi",
+    "cleaned": "hi"
+  },
+  {
+    "input": "í",
+    "cleaned": "í"
+  },
+  {
+    "input": "hí",
+    "cleaned": "hí"
+  },
+  {
+    "input": "ì",
+    "cleaned": "ì"
+  },
+  {
+    "input": "hì",
+    "cleaned": "hì"
+  },
+  {
+    "input": "ỉ",
+    "cleaned": "ỉ"
+  },
+  {
+    "input": "hỉ",
+    "cleaned": "hỉ"
+  },
+  {
+    "input": "ĩ",
+    "cleaned": "ĩ"
+  },
+  {
+    "input": "hĩ",
+    "cleaned": "hĩ"
+  },
+  {
+    "input": "ị",
+    "cleaned": "ị"
+  },
+  {
+    "input": "hị",
+    "cleaned": "hị"
+  },
+  {
+    "input": "o",
+    "cleaned": "ô"
+  },
+  {
+    "input": "ho",
+    "cleaned": "ho"
+  },
+  {
+    "input": "ó",
+    "cleaned": "ó"
+  },
+  {
+    "input": "hó",
+    "cleaned": "hó"
+  },
+  {
+    "input": "ò",
+    "cleaned": "ò"
+  },
+  {
+    "input": "hò",
+    "cleaned": "hò"
+  },
+  {
+    "input": "ỏ",
+    "cleaned": "ỏ"
+  },
+  {
+    "input": "hỏ",
+    "cleaned": "hỏ"
+  },
+  {
+    "input": "õ",
+    "cleaned": "õ"
+  },
+  {
+    "input": "hõ",
+    "cleaned": "hõ"
+  },
+  {
+    "input": "ọ",
+    "cleaned": "ọ"
+  },
+  {
+    "input": "họ",
+    "cleaned": "họ"
+  },
+  {
+    "input": "ô",
+    "cleaned": "ô"
+  },
+  {
+    "input": "hô",
+    "cleaned": "hô"
+  },
+  {
+    "input": "ố",
+    "cleaned": "ố"
+  },
+  {
+    "input": "hố",
+    "cleaned": "hố"
+  },
+  {
+    "input": "ồ",
+    "cleaned": "ồ"
+  },
+  {
+    "input": "hồ",
+    "cleaned": "hồ"
+  },
+  {
+    "input": "ổ",
+    "cleaned": "ổ"
+  },
+  {
+    "input": "hổ",
+    "cleaned": "hổ"
+  },
+  {
+    "input": "ỗ",
+    "cleaned": "ỗ"
+  },
+  {
+    "input": "hỗ",
+    "cleaned": "hỗ"
+  },
+  {
+    "input": "ộ",
+    "cleaned": "ộ"
+  },
+  {
+    "input": "hộ",
+    "cleaned": "hộ"
+  },
+  {
+    "input": "ơ",
+    "cleaned": "ơ"
+  },
+  {
+    "input": "hơ",
+    "cleaned": "hơ"
+  },
+  {
+    "input": "ớ",
+    "cleaned": "ớ"
+  },
+  {
+    "input": "hớ",
+    "cleaned": "hớ"
+  },
+  {
+    "input": "ờ",
+    "cleaned": "ờ"
+  },
+  {
+    "input": "hờ",
+    "cleaned": "hờ"
+  },
+  {
+    "input": "ở",
+    "cleaned": "ở"
+  },
+  {
+    "input": "hở",
+    "cleaned": "hở"
+  },
+  {
+    "input": "ỡ",
+    "cleaned": "ỡ"
+  },
+  {
+    "input": "hỡ",
+    "cleaned": "hỡ"
+  },
+  {
+    "input": "ợ",
+    "cleaned": "ợ"
+  },
+  {
+    "input": "hợ",
+    "cleaned": "hợ"
+  },
+  {
+    "input": "u",
+    "cleaned": "u"
+  },
+  {
+    "input": "hu",
+    "cleaned": "hu"
+  },
+  {
+    "input": "ú",
+    "cleaned": "ú"
+  },
+  {
+    "input": "hú",
+    "cleaned": "hú"
+  },
+  {
+    "input": "ù",
+    "cleaned": "ù"
+  },
+  {
+    "input": "hù",
+    "cleaned": "hù"
+  },
+  {
+    "input": "ủ",
+    "cleaned": "ủ"
+  },
+  {
+    "input": "hủ",
+    "cleaned": "hủ"
+  },
+  {
+    "input": "ũ",
+    "cleaned": "ũ"
+  },
+  {
+    "input": "hũ",
+    "cleaned": "hũ"
+  },
+  {
+    "input": "ụ",
+    "cleaned": "ụ"
+  },
+  {
+    "input": "hụ",
+    "cleaned": "hụ"
+  },
+  {
+    "input": "ư",
+    "cleaned": "ư"
+  },
+  {
+    "input": "hư",
+    "cleaned": "hư"
+  },
+  {
+    "input": "ứ",
+    "cleaned": "ứ"
+  },
+  {
+    "input": "hứ",
+    "cleaned": "hứ"
+  },
+  {
+    "input": "hừ",
+    "cleaned": "hừ"
+  },
+  {
+    "input": "ử",
+    "cleaned": "ử"
+  },
+  {
+    "input": "hử",
+    "cleaned": "hử"
+  },
+  {
+    "input": "ữ",
+    "cleaned": "ữ"
+  },
+  {
+    "input": "hữ",
+    "cleaned": "hữ"
+  },
+  {
+    "input": "ự",
+    "cleaned": "ự"
+  },
+  {
+    "input": "hự",
+    "cleaned": "hự"
+  },
+  {
+    "input": "y",
+    "cleaned": "y"
+  },
+  {
+    "input": "hy",
+    "cleaned": "hy"
+  },
+  {
+    "input": "ý",
+    "cleaned": "ý"
+  },
+  {
+    "input": "hý",
+    "cleaned": "hý"
+  },
+  {
+    "input": "ỳ",
+    "cleaned": "ỳ"
+  },
+  {
+    "input": "hỳ",
+    "cleaned": "hỳ"
+  },
+  {
+    "input": "ỷ",
+    "cleaned": "ỷ"
+  },
+  {
+    "input": "hỷ",
+    "cleaned": "hỷ"
+  },
+  {
+    "input": "ỹ",
+    "cleaned": "ỹ"
+  },
+  {
+    "input": "hỹ",
+    "cleaned": "hỹ"
+  },
+  {
+    "input": "ỵ",
+    "cleaned": "ỵ"
+  },
+  {
+    "input": "hỵ",
+    "cleaned": "hỵ"
+  },
+  {
+    "input": "eo",
+    "cleaned": "eo"
+  },
+  {
+    "input": "heo",
+    "cleaned": "heo"
+  },
+  {
+    "input": "éo",
+    "cleaned": "éo"
+  },
+  {
+    "input": "héo",
+    "cleaned": "héo"
+  },
+  {
+    "input": "èo",
+    "cleaned": "èo"
+  },
+  {
+    "input": "hèo",
+    "cleaned": "hèo"
+  },
+  {
+    "input": "ẻo",
+    "cleaned": "ẻo"
+  },
+  {
+    "input": "hẻo",
+    "cleaned": "hẻo"
+  },
+  {
+    "input": "ẽo",
+    "cleaned": "ẽo"
+  },
+  {
+    "input": "hẽo",
+    "cleaned": "hẽo"
+  },
+  {
+    "input": "ẹo",
+    "cleaned": "ẹo"
+  },
+  {
+    "input": "hẹo",
+    "cleaned": "hẹo"
+  },
+  {
+    "input": "êu",
+    "cleaned": "êu"
+  },
+  {
+    "input": "hêu",
+    "cleaned": "hêu"
+  },
+  {
+    "input": "ếu",
+    "cleaned": "ếu"
+  },
+  {
+    "input": "hếu",
+    "cleaned": "hếu"
+  },
+  {
+    "input": "ều",
+    "cleaned": "ều"
+  },
+  {
+    "input": "hều",
+    "cleaned": "hều"
+  },
+  {
+    "input": "ểu",
+    "cleaned": "ểu"
+  },
+  {
+    "input": "hểu",
+    "cleaned": "hểu"
+  },
+  {
+    "input": "ễu",
+    "cleaned": "ễu"
+  },
+  {
+    "input": "hễu",
+    "cleaned": "hễu"
+  },
+  {
+    "input": "ệu",
+    "cleaned": "ệu"
+  },
+  {
+    "input": "hệu",
+    "cleaned": "hệu"
+  },
+  {
+    "input": "ia",
+    "cleaned": "ia"
+  },
+  {
+    "input": "hia",
+    "cleaned": "hia"
+  },
+  {
+    "input": "ía",
+    "cleaned": "ía"
+  },
+  {
+    "input": "hía",
+    "cleaned": "hía"
+  },
+  {
+    "input": "ìa",
+    "cleaned": "ìa"
+  },
+  {
+    "input": "hìa",
+    "cleaned": "hìa"
+  },
+  {
+    "input": "ỉa",
+    "cleaned": "ỉa"
+  },
+  {
+    "input": "hỉa",
+    "cleaned": "hỉa"
+  },
+  {
+    "input": "ĩa",
+    "cleaned": "ĩa"
+  },
+  {
+    "input": "hĩa",
+    "cleaned": "hĩa"
+  },
+  {
+    "input": "ịa",
+    "cleaned": "ịa"
+  },
+  {
+    "input": "hịa",
+    "cleaned": "hịa"
+  },
+  {
+    "input": "iá",
+    "cleaned": "iá"
+  },
+  {
+    "input": "hiá",
+    "cleaned": "hiá"
+  },
+  {
+    "input": "ià",
+    "cleaned": "ià"
+  },
+  {
+    "input": "hià",
+    "cleaned": "hià"
+  },
+  {
+    "input": "iả",
+    "cleaned": "iả"
+  },
+  {
+    "input": "hiả",
+    "cleaned": "hiả"
+  },
+  {
+    "input": "iã",
+    "cleaned": "iã"
+  },
+  {
+    "input": "hiã",
+    "cleaned": "hiã"
+  },
+  {
+    "input": "iạ",
+    "cleaned": "iạ"
+  },
+  {
+    "input": "hiạ",
+    "cleaned": "hiạ"
+  },
+  {
+    "input": "iê",
+    "cleaned": "iê"
+  },
+  {
+    "input": "hiê",
+    "cleaned": "hiê"
+  },
+  {
+    "input": "iế",
+    "cleaned": "iế"
+  },
+  {
+    "input": "hiế",
+    "cleaned": "hiế"
+  },
+  {
+    "input": "iề",
+    "cleaned": "iề"
+  },
+  {
+    "input": "hiề",
+    "cleaned": "hiề"
+  },
+  {
+    "input": "iể",
+    "cleaned": "iể"
+  },
+  {
+    "input": "hiể",
+    "cleaned": "hiể"
+  },
+  {
+    "input": "iễ",
+    "cleaned": "iễ"
+  },
+  {
+    "input": "hiễ",
+    "cleaned": "hiễ"
+  },
+  {
+    "input": "iệ",
+    "cleaned": "iệ"
+  },
+  {
+    "input": "hiệ",
+    "cleaned": "hiệ"
+  },
+  {
+    "input": "oo",
+    "cleaned": "oo"
+  },
+  {
+    "input": "hoo",
+    "cleaned": "hoo"
+  },
+  {
+    "input": "óo",
+    "cleaned": "óo"
+  },
+  {
+    "input": "hóo",
+    "cleaned": "hóo"
+  },
+  {
+    "input": "òo",
+    "cleaned": "òo"
+  },
+  {
+    "input": "hòo",
+    "cleaned": "hòo"
+  },
+  {
+    "input": "ỏo",
+    "cleaned": "ỏo"
+  },
+  {
+    "input": "hỏo",
+    "cleaned": "hỏo"
+  },
+  {
+    "input": "õo",
+    "cleaned": "õo"
+  },
+  {
+    "input": "hõo",
+    "cleaned": "hõo"
+  },
+  {
+    "input": "ọo",
+    "cleaned": "ọo"
+  },
+  {
+    "input": "họo",
+    "cleaned": "họo"
+  },
+  {
+    "input": "oó",
+    "cleaned": "oó"
+  },
+  {
+    "input": "hoó",
+    "cleaned": "hoó"
+  },
+  {
+    "input": "oò",
+    "cleaned": "oò"
+  },
+  {
+    "input": "hoò",
+    "cleaned": "hoò"
+  },
+  {
+    "input": "oỏ",
+    "cleaned": "oỏ"
+  },
+  {
+    "input": "hoỏ",
+    "cleaned": "hoỏ"
+  },
+  {
+    "input": "oõ",
+    "cleaned": "oõ"
+  },
+  {
+    "input": "hoõ",
+    "cleaned": "hoõ"
+  },
+  {
+    "input": "oọ",
+    "cleaned": "oọ"
+  },
+  {
+    "input": "hoọ",
+    "cleaned": "hoọ"
+  },
+  {
+    "input": "ôô",
+    "cleaned": "ôô"
+  },
+  {
+    "input": "hôô",
+    "cleaned": "hôô"
+  },
+  {
+    "input": "ốô",
+    "cleaned": "ốô"
+  },
+  {
+    "input": "hốô",
+    "cleaned": "hốô"
+  },
+  {
+    "input": "ồô",
+    "cleaned": "ồô"
+  },
+  {
+    "input": "hồô",
+    "cleaned": "hồô"
+  },
+  {
+    "input": "ổô",
+    "cleaned": "ổô"
+  },
+  {
+    "input": "hổô",
+    "cleaned": "hổô"
+  },
+  {
+    "input": "ỗô",
+    "cleaned": "ỗô"
+  },
+  {
+    "input": "hỗô",
+    "cleaned": "hỗô"
+  },
+  {
+    "input": "ộô",
+    "cleaned": "ộô"
+  },
+  {
+    "input": "hộô",
+    "cleaned": "hộô"
+  },
+  {
+    "input": "ôố",
+    "cleaned": "ôố"
+  },
+  {
+    "input": "hôố",
+    "cleaned": "hôố"
+  },
+  {
+    "input": "ôồ",
+    "cleaned": "ôồ"
+  },
+  {
+    "input": "hôồ",
+    "cleaned": "hôồ"
+  },
+  {
+    "input": "ôổ",
+    "cleaned": "ôổ"
+  },
+  {
+    "input": "hôổ",
+    "cleaned": "hôổ"
+  },
+  {
+    "input": "ôỗ",
+    "cleaned": "ôỗ"
+  },
+  {
+    "input": "hôỗ",
+    "cleaned": "hôỗ"
+  },
+  {
+    "input": "ôộ",
+    "cleaned": "ôộ"
+  },
+  {
+    "input": "hôộ",
+    "cleaned": "hôộ"
+  },
+  {
+    "input": "ua",
+    "cleaned": "ua"
+  },
+  {
+    "input": "hua",
+    "cleaned": "hua"
+  },
+  {
+    "input": "úa",
+    "cleaned": "úa"
+  },
+  {
+    "input": "húa",
+    "cleaned": "húa"
+  },
+  {
+    "input": "ùa",
+    "cleaned": "ùa"
+  },
+  {
+    "input": "hùa",
+    "cleaned": "hùa"
+  },
+  {
+    "input": "ủa",
+    "cleaned": "ủa"
+  },
+  {
+    "input": "hủa",
+    "cleaned": "hủa"
+  },
+  {
+    "input": "ũa",
+    "cleaned": "ũa"
+  },
+  {
+    "input": "hũa",
+    "cleaned": "hũa"
+  },
+  {
+    "input": "ụa",
+    "cleaned": "ụa"
+  },
+  {
+    "input": "hụa",
+    "cleaned": "hụa"
+  },
+  {
+    "input": "uô",
+    "cleaned": "uô"
+  },
+  {
+    "input": "huô",
+    "cleaned": "huô"
+  },
+  {
+    "input": "uố",
+    "cleaned": "uố"
+  },
+  {
+    "input": "huố",
+    "cleaned": "huố"
+  },
+  {
+    "input": "uồ",
+    "cleaned": "uồ"
+  },
+  {
+    "input": "huồ",
+    "cleaned": "huồ"
+  },
+  {
+    "input": "uổ",
+    "cleaned": "uổ"
+  },
+  {
+    "input": "huổ",
+    "cleaned": "huổ"
+  },
+  {
+    "input": "uỗ",
+    "cleaned": "uỗ"
+  },
+  {
+    "input": "huỗ",
+    "cleaned": "huỗ"
+  },
+  {
+    "input": "uộ",
+    "cleaned": "uộ"
+  },
+  {
+    "input": "huộ",
+    "cleaned": "huộ"
+  },
+  {
+    "input": "ưa",
+    "cleaned": "ưa"
+  },
+  {
+    "input": "hưa",
+    "cleaned": "hưa"
+  },
+  {
+    "input": "ứa",
+    "cleaned": "ứa"
+  },
+  {
+    "input": "hứa",
+    "cleaned": "hứa"
+  },
+  {
+    "input": "ừa",
+    "cleaned": "ừa"
+  },
+  {
+    "input": "hừa",
+    "cleaned": "hừa"
+  },
+  {
+    "input": "ửa",
+    "cleaned": "ửa"
+  },
+  {
+    "input": "hửa",
+    "cleaned": "hửa"
+  },
+  {
+    "input": "ữa",
+    "cleaned": "ữa"
+  },
+  {
+    "input": "hữa",
+    "cleaned": "hữa"
+  },
+  {
+    "input": "ựa",
+    "cleaned": "ựa"
+  },
+  {
+    "input": "hựa",
+    "cleaned": "hựa"
+  },
+  {
+    "input": "ươ",
+    "cleaned": "ươ"
+  },
+  {
+    "input": "hươ",
+    "cleaned": "hươ"
+  },
+  {
+    "input": "ướ",
+    "cleaned": "ướ"
+  },
+  {
+    "input": "hướ",
+    "cleaned": "hướ"
+  },
+  {
+    "input": "ườ",
+    "cleaned": "ườ"
+  },
+  {
+    "input": "hườ",
+    "cleaned": "hườ"
+  },
+  {
+    "input": "ưở",
+    "cleaned": "ưở"
+  },
+  {
+    "input": "hưở",
+    "cleaned": "hưở"
+  },
+  {
+    "input": "ưỡ",
+    "cleaned": "ưỡ"
+  },
+  {
+    "input": "hưỡ",
+    "cleaned": "hưỡ"
+  },
+  {
+    "input": "ượ",
+    "cleaned": "ượ"
+  },
+  {
+    "input": "hượ",
+    "cleaned": "hượ"
+  },
+  {
+    "input": "yê",
+    "cleaned": "yê"
+  },
+  {
+    "input": "hyê",
+    "cleaned": "hyê"
+  },
+  {
+    "input": "yế",
+    "cleaned": "yế"
+  },
+  {
+    "input": "hyế",
+    "cleaned": "hyế"
+  },
+  {
+    "input": "yề",
+    "cleaned": "yề"
+  },
+  {
+    "input": "hyề",
+    "cleaned": "hyề"
+  },
+  {
+    "input": "yể",
+    "cleaned": "yể"
+  },
+  {
+    "input": "hyể",
+    "cleaned": "hyể"
+  },
+  {
+    "input": "yễ",
+    "cleaned": "yễ"
+  },
+  {
+    "input": "hyễ",
+    "cleaned": "hyễ"
+  },
+  {
+    "input": "yệ",
+    "cleaned": "yệ"
+  },
+  {
+    "input": "hyệ",
+    "cleaned": "hyệ"
+  },
+  {
+    "input": "uơ",
+    "cleaned": "uơ"
+  },
+  {
+    "input": "huơ",
+    "cleaned": "huơ"
+  },
+  {
+    "input": "uở",
+    "cleaned": "uở"
+  },
+  {
+    "input": "huở",
+    "cleaned": "huở"
+  },
+  {
+    "input": "uờ",
+    "cleaned": "uờ"
+  },
+  {
+    "input": "huờ",
+    "cleaned": "huờ"
+  },
+  {
+    "input": "uỡ",
+    "cleaned": "uỡ"
+  },
+  {
+    "input": "huỡ",
+    "cleaned": "huỡ"
+  },
+  {
+    "input": "uợ",
+    "cleaned": "uợ"
+  },
+  {
+    "input": "huợ",
+    "cleaned": "huợ"
+  },
+  {
+    "input": "ai",
+    "cleaned": "ai"
+  },
+  {
+    "input": "hai",
+    "cleaned": "hai"
+  },
+  {
+    "input": "ái",
+    "cleaned": "ái"
+  },
+  {
+    "input": "hái",
+    "cleaned": "hái"
+  },
+  {
+    "input": "ài",
+    "cleaned": "ài"
+  },
+  {
+    "input": "hài",
+    "cleaned": "hài"
+  },
+  {
+    "input": "ải",
+    "cleaned": "ải"
+  },
+  {
+    "input": "hải",
+    "cleaned": "hải"
+  },
+  {
+    "input": "ãi",
+    "cleaned": "ãi"
+  },
+  {
+    "input": "hãi",
+    "cleaned": "hãi"
+  },
+  {
+    "input": "ại",
+    "cleaned": "ại"
+  },
+  {
+    "input": "hại",
+    "cleaned": "hại"
+  },
+  {
+    "input": "ay",
+    "cleaned": "ay"
+  },
+  {
+    "input": "hay",
+    "cleaned": "hay"
+  },
+  {
+    "input": "áy",
+    "cleaned": "áy"
+  },
+  {
+    "input": "háy",
+    "cleaned": "háy"
+  },
+  {
+    "input": "ày",
+    "cleaned": "ày"
+  },
+  {
+    "input": "hày",
+    "cleaned": "hày"
+  },
+  {
+    "input": "ảy",
+    "cleaned": "ảy"
+  },
+  {
+    "input": "hảy",
+    "cleaned": "hảy"
+  },
+  {
+    "input": "ãy",
+    "cleaned": "ãy"
+  },
+  {
+    "input": "hãy",
+    "cleaned": "hãy"
+  },
+  {
+    "input": "ạy",
+    "cleaned": "ạy"
+  },
+  {
+    "input": "hạy",
+    "cleaned": "hạy"
+  },
+  {
+    "input": "ao",
+    "cleaned": "ao"
+  },
+  {
+    "input": "hao",
+    "cleaned": "hao"
+  },
+  {
+    "input": "áo",
+    "cleaned": "áo"
+  },
+  {
+    "input": "háo",
+    "cleaned": "háo"
+  },
+  {
+    "input": "ào",
+    "cleaned": "ào"
+  },
+  {
+    "input": "hào",
+    "cleaned": "hào"
+  },
+  {
+    "input": "ảo",
+    "cleaned": "ảo"
+  },
+  {
+    "input": "hảo",
+    "cleaned": "hảo"
+  },
+  {
+    "input": "ão",
+    "cleaned": "ão"
+  },
+  {
+    "input": "hão",
+    "cleaned": "hão"
+  },
+  {
+    "input": "ạo",
+    "cleaned": "ạo"
+  },
+  {
+    "input": "hạo",
+    "cleaned": "hạo"
+  },
+  {
+    "input": "au",
+    "cleaned": "au"
+  },
+  {
+    "input": "hau",
+    "cleaned": "hau"
+  },
+  {
+    "input": "áu",
+    "cleaned": "áu"
+  },
+  {
+    "input": "háu",
+    "cleaned": "háu"
+  },
+  {
+    "input": "àu",
+    "cleaned": "àu"
+  },
+  {
+    "input": "hàu",
+    "cleaned": "hàu"
+  },
+  {
+    "input": "ảu",
+    "cleaned": "ảu"
+  },
+  {
+    "input": "hảu",
+    "cleaned": "hảu"
+  },
+  {
+    "input": "ãu",
+    "cleaned": "ãu"
+  },
+  {
+    "input": "hãu",
+    "cleaned": "hãu"
+  },
+  {
+    "input": "ạu",
+    "cleaned": "ạu"
+  },
+  {
+    "input": "hạu",
+    "cleaned": "hạu"
+  },
+  {
+    "input": "ây",
+    "cleaned": "ây"
+  },
+  {
+    "input": "hây",
+    "cleaned": "hây"
+  },
+  {
+    "input": "ấy",
+    "cleaned": "ấy"
+  },
+  {
+    "input": "hấy",
+    "cleaned": "hấy"
+  },
+  {
+    "input": "ầy",
+    "cleaned": "ầy"
+  },
+  {
+    "input": "hầy",
+    "cleaned": "hầy"
+  },
+  {
+    "input": "ẩy",
+    "cleaned": "ẩy"
+  },
+  {
+    "input": "hẩy",
+    "cleaned": "hẩy"
+  },
+  {
+    "input": "ẫy",
+    "cleaned": "ẫy"
+  },
+  {
+    "input": "hẫy",
+    "cleaned": "hẫy"
+  },
+  {
+    "input": "ậy",
+    "cleaned": "ậy"
+  },
+  {
+    "input": "hậy",
+    "cleaned": "hậy"
+  },
+  {
+    "input": "âu",
+    "cleaned": "âu"
+  },
+  {
+    "input": "hâu",
+    "cleaned": "hâu"
+  },
+  {
+    "input": "ấu",
+    "cleaned": "ấu"
+  },
+  {
+    "input": "hấu",
+    "cleaned": "hấu"
+  },
+  {
+    "input": "ầu",
+    "cleaned": "ầu"
+  },
+  {
+    "input": "hầu",
+    "cleaned": "hầu"
+  },
+  {
+    "input": "ẩu",
+    "cleaned": "ẩu"
+  },
+  {
+    "input": "hẩu",
+    "cleaned": "hẩu"
+  },
+  {
+    "input": "ẫu",
+    "cleaned": "ẫu"
+  },
+  {
+    "input": "hẫu",
+    "cleaned": "hẫu"
+  },
+  {
+    "input": "ậu",
+    "cleaned": "ậu"
+  },
+  {
+    "input": "hậu",
+    "cleaned": "hậu"
+  },
+  {
+    "input": "iu",
+    "cleaned": "iu"
+  },
+  {
+    "input": "hiu",
+    "cleaned": "hiu"
+  },
+  {
+    "input": "íu",
+    "cleaned": "íu"
+  },
+  {
+    "input": "híu",
+    "cleaned": "híu"
+  },
+  {
+    "input": "ìu",
+    "cleaned": "ìu"
+  },
+  {
+    "input": "hìu",
+    "cleaned": "hìu"
+  },
+  {
+    "input": "ỉu",
+    "cleaned": "ỉu"
+  },
+  {
+    "input": "hỉu",
+    "cleaned": "hỉu"
+  },
+  {
+    "input": "ĩu",
+    "cleaned": "ĩu"
+  },
+  {
+    "input": "hĩu",
+    "cleaned": "hĩu"
+  },
+  {
+    "input": "ịu",
+    "cleaned": "ịu"
+  },
+  {
+    "input": "hịu",
+    "cleaned": "hịu"
+  },
+  {
+    "input": "oi",
+    "cleaned": "oi"
+  },
+  {
+    "input": "hoi",
+    "cleaned": "hoi"
+  },
+  {
+    "input": "ói",
+    "cleaned": "ói"
+  },
+  {
+    "input": "hói",
+    "cleaned": "hói"
+  },
+  {
+    "input": "òi",
+    "cleaned": "òi"
+  },
+  {
+    "input": "hòi",
+    "cleaned": "hòi"
+  },
+  {
+    "input": "ỏi",
+    "cleaned": "ỏi"
+  },
+  {
+    "input": "hỏi",
+    "cleaned": "hỏi"
+  },
+  {
+    "input": "õi",
+    "cleaned": "õi"
+  },
+  {
+    "input": "hõi",
+    "cleaned": "hõi"
+  },
+  {
+    "input": "ọi",
+    "cleaned": "ọi"
+  },
+  {
+    "input": "họi",
+    "cleaned": "họi"
+  },
+  {
+    "input": "ôi",
+    "cleaned": "ôi"
+  },
+  {
+    "input": "hôi",
+    "cleaned": "hôi"
+  },
+  {
+    "input": "ối",
+    "cleaned": "ối"
+  },
+  {
+    "input": "hối",
+    "cleaned": "hối"
+  },
+  {
+    "input": "ồi",
+    "cleaned": "ồi"
+  },
+  {
+    "input": "hồi",
+    "cleaned": "hồi"
+  },
+  {
+    "input": "ổi",
+    "cleaned": "ổi"
+  },
+  {
+    "input": "hổi",
+    "cleaned": "hổi"
+  },
+  {
+    "input": "ỗi",
+    "cleaned": "ỗi"
+  },
+  {
+    "input": "hỗi",
+    "cleaned": "hỗi"
+  },
+  {
+    "input": "ội",
+    "cleaned": "ội"
+  },
+  {
+    "input": "hội",
+    "cleaned": "hội"
+  },
+  {
+    "input": "ui",
+    "cleaned": "ui"
+  },
+  {
+    "input": "hui",
+    "cleaned": "hui"
+  },
+  {
+    "input": "úi",
+    "cleaned": "úi"
+  },
+  {
+    "input": "húi",
+    "cleaned": "húi"
+  },
+  {
+    "input": "ùi",
+    "cleaned": "ùi"
+  },
+  {
+    "input": "hùi",
+    "cleaned": "hùi"
+  },
+  {
+    "input": "ủi",
+    "cleaned": "ủi"
+  },
+  {
+    "input": "hủi",
+    "cleaned": "hủi"
+  },
+  {
+    "input": "ũi",
+    "cleaned": "ũi"
+  },
+  {
+    "input": "hũi",
+    "cleaned": "hũi"
+  },
+  {
+    "input": "ụi",
+    "cleaned": "ụi"
+  },
+  {
+    "input": "hụi",
+    "cleaned": "hụi"
+  },
+  {
+    "input": "uy",
+    "cleaned": "uy"
+  },
+  {
+    "input": "huy",
+    "cleaned": "huy"
+  },
+  {
+    "input": "úy",
+    "cleaned": "úy"
+  },
+  {
+    "input": "húy",
+    "cleaned": "húy"
+  },
+  {
+    "input": "ùy",
+    "cleaned": "ùy"
+  },
+  {
+    "input": "hùy",
+    "cleaned": "hùy"
+  },
+  {
+    "input": "ủy",
+    "cleaned": "ủy"
+  },
+  {
+    "input": "hủy",
+    "cleaned": "hủy"
+  },
+  {
+    "input": "ũy",
+    "cleaned": "ũy"
+  },
+  {
+    "input": "hũy",
+    "cleaned": "hũy"
+  },
+  {
+    "input": "ụy",
+    "cleaned": "ụy"
+  },
+  {
+    "input": "hụy",
+    "cleaned": "hụy"
+  },
+  {
+    "input": "uý",
+    "cleaned": "uý"
+  },
+  {
+    "input": "huý",
+    "cleaned": "huý"
+  },
+  {
+    "input": "uỳ",
+    "cleaned": "uỳ"
+  },
+  {
+    "input": "huỳ",
+    "cleaned": "huỳ"
+  },
+  {
+    "input": "uỷ",
+    "cleaned": "uỷ"
+  },
+  {
+    "input": "huỷ",
+    "cleaned": "huỷ"
+  },
+  {
+    "input": "uỹ",
+    "cleaned": "uỹ"
+  },
+  {
+    "input": "huỹ",
+    "cleaned": "huỹ"
+  },
+  {
+    "input": "uỵ",
+    "cleaned": "uỵ"
+  },
+  {
+    "input": "huỵ",
+    "cleaned": "huỵ"
+  },
+  {
+    "input": "ơi",
+    "cleaned": "ơi"
+  },
+  {
+    "input": "hơi",
+    "cleaned": "hơi"
+  },
+  {
+    "input": "ới",
+    "cleaned": "ới"
+  },
+  {
+    "input": "hới",
+    "cleaned": "hới"
+  },
+  {
+    "input": "ời",
+    "cleaned": "ời"
+  },
+  {
+    "input": "hời",
+    "cleaned": "hời"
+  },
+  {
+    "input": "ởi",
+    "cleaned": "ởi"
+  },
+  {
+    "input": "hởi",
+    "cleaned": "hởi"
+  },
+  {
+    "input": "ỡi",
+    "cleaned": "ỡi"
+  },
+  {
+    "input": "hỡi",
+    "cleaned": "hỡi"
+  },
+  {
+    "input": "ợi",
+    "cleaned": "ợi"
+  },
+  {
+    "input": "hợi",
+    "cleaned": "hợi"
+  },
+  {
+    "input": "ưi",
+    "cleaned": "ưi"
+  },
+  {
+    "input": "hưi",
+    "cleaned": "hưi"
+  },
+  {
+    "input": "ứi",
+    "cleaned": "ứi"
+  },
+  {
+    "input": "hứi",
+    "cleaned": "hứi"
+  },
+  {
+    "input": "ừi",
+    "cleaned": "ừi"
+  },
+  {
+    "input": "hừi",
+    "cleaned": "hừi"
+  },
+  {
+    "input": "ửi",
+    "cleaned": "ửi"
+  },
+  {
+    "input": "hửi",
+    "cleaned": "hửi"
+  },
+  {
+    "input": "ữi",
+    "cleaned": "ữi"
+  },
+  {
+    "input": "hữi",
+    "cleaned": "hữi"
+  },
+  {
+    "input": "ựi",
+    "cleaned": "ựi"
+  },
+  {
+    "input": "hựi",
+    "cleaned": "hựi"
+  },
+  {
+    "input": "ưu",
+    "cleaned": "ưu"
+  },
+  {
+    "input": "hưu",
+    "cleaned": "hưu"
+  },
+  {
+    "input": "ứu",
+    "cleaned": "ứu"
+  },
+  {
+    "input": "hứu",
+    "cleaned": "hứu"
+  },
+  {
+    "input": "ừu",
+    "cleaned": "ừu"
+  },
+  {
+    "input": "hừu",
+    "cleaned": "hừu"
+  },
+  {
+    "input": "ửu",
+    "cleaned": "ửu"
+  },
+  {
+    "input": "hửu",
+    "cleaned": "hửu"
+  },
+  {
+    "input": "ữu",
+    "cleaned": "ữu"
+  },
+  {
+    "input": "hữu",
+    "cleaned": "hữu"
+  },
+  {
+    "input": "ựu",
+    "cleaned": "ựu"
+  },
+  {
+    "input": "hựu",
+    "cleaned": "hựu"
+  },
+  {
+    "input": "iêu",
+    "cleaned": "iêu"
+  },
+  {
+    "input": "hiêu",
+    "cleaned": "hiêu"
+  },
+  {
+    "input": "iếu",
+    "cleaned": "iếu"
+  },
+  {
+    "input": "hiếu",
+    "cleaned": "hiếu"
+  },
+  {
+    "input": "iều",
+    "cleaned": "iều"
+  },
+  {
+    "input": "hiều",
+    "cleaned": "hiều"
+  },
+  {
+    "input": "iểu",
+    "cleaned": "iểu"
+  },
+  {
+    "input": "hiểu",
+    "cleaned": "hiểu"
+  },
+  {
+    "input": "iễu",
+    "cleaned": "iễu"
+  },
+  {
+    "input": "hiễu",
+    "cleaned": "hiễu"
+  },
+  {
+    "input": "iệu",
+    "cleaned": "iệu"
+  },
+  {
+    "input": "hiệu",
+    "cleaned": "hiệu"
+  },
+  {
+    "input": "yêu",
+    "cleaned": "yêu"
+  },
+  {
+    "input": "hyêu",
+    "cleaned": "hyêu"
+  },
+  {
+    "input": "yếu",
+    "cleaned": "yếu"
+  },
+  {
+    "input": "hyếu",
+    "cleaned": "hyếu"
+  },
+  {
+    "input": "yều",
+    "cleaned": "yều"
+  },
+  {
+    "input": "hyều",
+    "cleaned": "hyều"
+  },
+  {
+    "input": "yểu",
+    "cleaned": "yểu"
+  },
+  {
+    "input": "hyểu",
+    "cleaned": "hyểu"
+  },
+  {
+    "input": "yễu",
+    "cleaned": "yễu"
+  },
+  {
+    "input": "hyễu",
+    "cleaned": "hyễu"
+  },
+  {
+    "input": "yệu",
+    "cleaned": "yệu"
+  },
+  {
+    "input": "hyệu",
+    "cleaned": "hyệu"
+  },
+  {
+    "input": "uôi",
+    "cleaned": "uôi"
+  },
+  {
+    "input": "huôi",
+    "cleaned": "huôi"
+  },
+  {
+    "input": "uối",
+    "cleaned": "uối"
+  },
+  {
+    "input": "huối",
+    "cleaned": "huối"
+  },
+  {
+    "input": "uồi",
+    "cleaned": "uồi"
+  },
+  {
+    "input": "huồi",
+    "cleaned": "huồi"
+  },
+  {
+    "input": "uổi",
+    "cleaned": "uổi"
+  },
+  {
+    "input": "huổi",
+    "cleaned": "huổi"
+  },
+  {
+    "input": "uỗi",
+    "cleaned": "uỗi"
+  },
+  {
+    "input": "huỗi",
+    "cleaned": "huỗi"
+  },
+  {
+    "input": "uội",
+    "cleaned": "uội"
+  },
+  {
+    "input": "huội",
+    "cleaned": "huội"
+  },
+  {
+    "input": "ươi",
+    "cleaned": "ươi"
+  },
+  {
+    "input": "hươi",
+    "cleaned": "hươi"
+  },
+  {
+    "input": "ưới",
+    "cleaned": "ưới"
+  },
+  {
+    "input": "hưới",
+    "cleaned": "hưới"
+  },
+  {
+    "input": "ười",
+    "cleaned": "ười"
+  },
+  {
+    "input": "hười",
+    "cleaned": "hười"
+  },
+  {
+    "input": "ưởi",
+    "cleaned": "ưởi"
+  },
+  {
+    "input": "hưởi",
+    "cleaned": "hưởi"
+  },
+  {
+    "input": "ưỡi",
+    "cleaned": "ưỡi"
+  },
+  {
+    "input": "hưỡi",
+    "cleaned": "hưỡi"
+  },
+  {
+    "input": "ượi",
+    "cleaned": "ượi"
+  },
+  {
+    "input": "hượi",
+    "cleaned": "hượi"
+  },
+  {
+    "input": "ươu",
+    "cleaned": "ươu"
+  },
+  {
+    "input": "hươu",
+    "cleaned": "hươu"
+  },
+  {
+    "input": "ướu",
+    "cleaned": "ướu"
+  },
+  {
+    "input": "hướu",
+    "cleaned": "hướu"
+  },
+  {
+    "input": "ườu",
+    "cleaned": "ườu"
+  },
+  {
+    "input": "hườu",
+    "cleaned": "hườu"
+  },
+  {
+    "input": "ưởu",
+    "cleaned": "ưởu"
+  },
+  {
+    "input": "hưởu",
+    "cleaned": "hưởu"
+  },
+  {
+    "input": "ưỡu",
+    "cleaned": "ưỡu"
+  },
+  {
+    "input": "hưỡu",
+    "cleaned": "hưỡu"
+  },
+  {
+    "input": "ượu",
+    "cleaned": "ượu"
+  },
+  {
+    "input": "hượu",
+    "cleaned": "hượu"
+  },
+  {
+    "input": "oa",
+    "cleaned": "oa"
+  },
+  {
+    "input": "oá",
+    "cleaned": "oá"
+  },
+  {
+    "input": "hoá",
+    "cleaned": "hoá"
+  },
+  {
+    "input": "oà",
+    "cleaned": "oà"
+  },
+  {
+    "input": "hoà",
+    "cleaned": "hòa"
+  },
+  {
+    "input": "oả",
+    "cleaned": "oả"
+  },
+  {
+    "input": "hoả",
+    "cleaned": "hoả"
+  },
+  {
+    "input": "oã",
+    "cleaned": "oã"
+  },
+  {
+    "input": "hoã",
+    "cleaned": "hoã"
+  },
+  {
+    "input": "oạ",
+    "cleaned": "oạ"
+  },
+  {
+    "input": "hoạ",
+    "cleaned": "hoạ"
+  },
+  {
+    "input": "óa",
+    "cleaned": "óa"
+  },
+  {
+    "input": "hóa",
+    "cleaned": "hóa"
+  },
+  {
+    "input": "òa",
+    "cleaned": "òa"
+  },
+  {
+    "input": "hòa",
+    "cleaned": "hòa"
+  },
+  {
+    "input": "ỏa",
+    "cleaned": "ỏa"
+  },
+  {
+    "input": "hỏa",
+    "cleaned": "hỏa"
+  },
+  {
+    "input": "õa",
+    "cleaned": "õa"
+  },
+  {
+    "input": "hõa",
+    "cleaned": "hõa"
+  },
+  {
+    "input": "ọa",
+    "cleaned": "ọa"
+  },
+  {
+    "input": "họa",
+    "cleaned": "họa"
+  },
+  {
+    "input": "oă",
+    "cleaned": "oă"
+  },
+  {
+    "input": "hoă",
+    "cleaned": "hoă"
+  },
+  {
+    "input": "oắ",
+    "cleaned": "oắ"
+  },
+  {
+    "input": "hoắ",
+    "cleaned": "hoắ"
+  },
+  {
+    "input": "oằ",
+    "cleaned": "oằ"
+  },
+  {
+    "input": "hoằ",
+    "cleaned": "hoằ"
+  },
+  {
+    "input": "oẳ",
+    "cleaned": "oẳ"
+  },
+  {
+    "input": "hoẳ",
+    "cleaned": "hoẳ"
+  },
+  {
+    "input": "oẵ",
+    "cleaned": "oẵ"
+  },
+  {
+    "input": "hoẵ",
+    "cleaned": "hoẵ"
+  },
+  {
+    "input": "oặ",
+    "cleaned": "oặ"
+  },
+  {
+    "input": "hoặ",
+    "cleaned": "hoặ"
+  },
+  {
+    "input": "oe",
+    "cleaned": "oe"
+  },
+  {
+    "input": "hoe",
+    "cleaned": "hoe"
+  },
+  {
+    "input": "oé",
+    "cleaned": "oé"
+  },
+  {
+    "input": "hoé",
+    "cleaned": "hoé"
+  },
+  {
+    "input": "oè",
+    "cleaned": "oè"
+  },
+  {
+    "input": "hoè",
+    "cleaned": "hoè"
+  },
+  {
+    "input": "oẻ",
+    "cleaned": "oẻ"
+  },
+  {
+    "input": "hoẻ",
+    "cleaned": "hoẻ"
+  },
+  {
+    "input": "oẽ",
+    "cleaned": "oẽ"
+  },
+  {
+    "input": "hoẽ",
+    "cleaned": "hoẽ"
+  },
+  {
+    "input": "oẹ",
+    "cleaned": "oẹ"
+  },
+  {
+    "input": "hoẹ",
+    "cleaned": "hoẹ"
+  },
+  {
+    "input": "óe",
+    "cleaned": "óe"
+  },
+  {
+    "input": "hóe",
+    "cleaned": "hóe"
+  },
+  {
+    "input": "òe",
+    "cleaned": "òe"
+  },
+  {
+    "input": "hòe",
+    "cleaned": "hòe"
+  },
+  {
+    "input": "ỏe",
+    "cleaned": "ỏe"
+  },
+  {
+    "input": "hỏe",
+    "cleaned": "hỏe"
+  },
+  {
+    "input": "õe",
+    "cleaned": "õe"
+  },
+  {
+    "input": "hõe",
+    "cleaned": "hõe"
+  },
+  {
+    "input": "ọe",
+    "cleaned": "ọe"
+  },
+  {
+    "input": "họe",
+    "cleaned": "họe"
+  },
+  {
+    "input": "uá",
+    "cleaned": "uá"
+  },
+  {
+    "input": "huá",
+    "cleaned": "huá"
+  },
+  {
+    "input": "uà",
+    "cleaned": "uà"
+  },
+  {
+    "input": "huà",
+    "cleaned": "huà"
+  },
+  {
+    "input": "uả",
+    "cleaned": "uả"
+  },
+  {
+    "input": "huả",
+    "cleaned": "huả"
+  },
+  {
+    "input": "uã",
+    "cleaned": "uã"
+  },
+  {
+    "input": "huã",
+    "cleaned": "huã"
+  },
+  {
+    "input": "uạ",
+    "cleaned": "uạ"
+  },
+  {
+    "input": "huạ",
+    "cleaned": "huạ"
+  },
+  {
+    "input": "uă",
+    "cleaned": "uă"
+  },
+  {
+    "input": "huă",
+    "cleaned": "huă"
+  },
+  {
+    "input": "uắ",
+    "cleaned": "uắ"
+  },
+  {
+    "input": "huắ",
+    "cleaned": "huắ"
+  },
+  {
+    "input": "uằ",
+    "cleaned": "uằ"
+  },
+  {
+    "input": "huằ",
+    "cleaned": "huằ"
+  },
+  {
+    "input": "uẳ",
+    "cleaned": "uẳ"
+  },
+  {
+    "input": "huẳ",
+    "cleaned": "huẳ"
+  },
+  {
+    "input": "uẵ",
+    "cleaned": "uẵ"
+  },
+  {
+    "input": "huẵ",
+    "cleaned": "huẵ"
+  },
+  {
+    "input": "uặ",
+    "cleaned": "uặ"
+  },
+  {
+    "input": "huặ",
+    "cleaned": "huặ"
+  },
+  {
+    "input": "uâ",
+    "cleaned": "uâ"
+  },
+  {
+    "input": "huâ",
+    "cleaned": "huâ"
+  },
+  {
+    "input": "uấ",
+    "cleaned": "uấ"
+  },
+  {
+    "input": "huấ",
+    "cleaned": "huấ"
+  },
+  {
+    "input": "uầ",
+    "cleaned": "uầ"
+  },
+  {
+    "input": "huầ",
+    "cleaned": "huầ"
+  },
+  {
+    "input": "uẩ",
+    "cleaned": "uẩ"
+  },
+  {
+    "input": "huẩ",
+    "cleaned": "huẩ"
+  },
+  {
+    "input": "uẫ",
+    "cleaned": "uẫ"
+  },
+  {
+    "input": "huẫ",
+    "cleaned": "huẫ"
+  },
+  {
+    "input": "uậ",
+    "cleaned": "uậ"
+  },
+  {
+    "input": "huậ",
+    "cleaned": "huậ"
+  },
+  {
+    "input": "ue",
+    "cleaned": "ue"
+  },
+  {
+    "input": "hue",
+    "cleaned": "hue"
+  },
+  {
+    "input": "ué",
+    "cleaned": "ué"
+  },
+  {
+    "input": "hué",
+    "cleaned": "hué"
+  },
+  {
+    "input": "uè",
+    "cleaned": "uè"
+  },
+  {
+    "input": "huè",
+    "cleaned": "huè"
+  },
+  {
+    "input": "uẻ",
+    "cleaned": "uẻ"
+  },
+  {
+    "input": "huẻ",
+    "cleaned": "huẻ"
+  },
+  {
+    "input": "uẽ",
+    "cleaned": "uẽ"
+  },
+  {
+    "input": "huẽ",
+    "cleaned": "huẽ"
+  },
+  {
+    "input": "uẹ",
+    "cleaned": "uẹ"
+  },
+  {
+    "input": "huẹ",
+    "cleaned": "huẹ"
+  },
+  {
+    "input": "uê",
+    "cleaned": "uê"
+  },
+  {
+    "input": "huê",
+    "cleaned": "huê"
+  },
+  {
+    "input": "uế",
+    "cleaned": "uế"
+  },
+  {
+    "input": "huế",
+    "cleaned": "huế"
+  },
+  {
+    "input": "uề",
+    "cleaned": "uề"
+  },
+  {
+    "input": "huề",
+    "cleaned": "huề"
+  },
+  {
+    "input": "uể",
+    "cleaned": "uể"
+  },
+  {
+    "input": "huể",
+    "cleaned": "huể"
+  },
+  {
+    "input": "uễ",
+    "cleaned": "uễ"
+  },
+  {
+    "input": "huễ",
+    "cleaned": "huễ"
+  },
+  {
+    "input": "uệ",
+    "cleaned": "uệ"
+  },
+  {
+    "input": "huệ",
+    "cleaned": "huệ"
+  },
+  {
+    "input": "uớ",
+    "cleaned": "uớ"
+  },
+  {
+    "input": "huớ",
+    "cleaned": "huớ"
+  },
+  {
+    "input": "uya",
+    "cleaned": "uya"
+  },
+  {
+    "input": "huya",
+    "cleaned": "huya"
+  },
+  {
+    "input": "uyá",
+    "cleaned": "uyá"
+  },
+  {
+    "input": "huyá",
+    "cleaned": "huyá"
+  },
+  {
+    "input": "uyà",
+    "cleaned": "uyà"
+  },
+  {
+    "input": "huyà",
+    "cleaned": "huyà"
+  },
+  {
+    "input": "uyả",
+    "cleaned": "uyả"
+  },
+  {
+    "input": "huyả",
+    "cleaned": "huyả"
+  },
+  {
+    "input": "uyã",
+    "cleaned": "uyã"
+  },
+  {
+    "input": "huyã",
+    "cleaned": "huyã"
+  },
+  {
+    "input": "uyạ",
+    "cleaned": "uyạ"
+  },
+  {
+    "input": "huyạ",
+    "cleaned": "huyạ"
+  },
+  {
+    "input": "uyê",
+    "cleaned": "uyê"
+  },
+  {
+    "input": "huyê",
+    "cleaned": "huyê"
+  },
+  {
+    "input": "uyế",
+    "cleaned": "uyế"
+  },
+  {
+    "input": "huyế",
+    "cleaned": "huyế"
+  },
+  {
+    "input": "uyề",
+    "cleaned": "uyề"
+  },
+  {
+    "input": "huyề",
+    "cleaned": "huyề"
+  },
+  {
+    "input": "uyể",
+    "cleaned": "uyể"
+  },
+  {
+    "input": "huyể",
+    "cleaned": "huyể"
+  },
+  {
+    "input": "uyễ",
+    "cleaned": "uyễ"
+  },
+  {
+    "input": "huyễ",
+    "cleaned": "huyễ"
+  },
+  {
+    "input": "uyệ",
+    "cleaned": "uyệ"
+  },
+  {
+    "input": "huyệ",
+    "cleaned": "huyệ"
+  },
+  {
+    "input": "uyu",
+    "cleaned": "uyu"
+  },
+  {
+    "input": "huyu",
+    "cleaned": "huyu"
+  },
+  {
+    "input": "uyú",
+    "cleaned": "uyú"
+  },
+  {
+    "input": "huyú",
+    "cleaned": "huyú"
+  },
+  {
+    "input": "uyù",
+    "cleaned": "uyù"
+  },
+  {
+    "input": "huyù",
+    "cleaned": "huyù"
+  },
+  {
+    "input": "uyủ",
+    "cleaned": "uyủ"
+  },
+  {
+    "input": "huyủ",
+    "cleaned": "huyủ"
+  },
+  {
+    "input": "uyũ",
+    "cleaned": "uyũ"
+  },
+  {
+    "input": "huyũ",
+    "cleaned": "huyũ"
+  },
+  {
+    "input": "uyụ",
+    "cleaned": "uyụ"
+  },
+  {
+    "input": "huyụ",
+    "cleaned": "huyụ"
+  },
+  {
+    "input": "uýu",
+    "cleaned": "uýu"
+  },
+  {
+    "input": "huýu",
+    "cleaned": "huýu"
+  },
+  {
+    "input": "uỳu",
+    "cleaned": "uỳu"
+  },
+  {
+    "input": "huỳu",
+    "cleaned": "huỳu"
+  },
+  {
+    "input": "uỷu",
+    "cleaned": "uỷu"
+  },
+  {
+    "input": "huỷu",
+    "cleaned": "huỷu"
+  },
+  {
+    "input": "uỹu",
+    "cleaned": "uỹu"
+  },
+  {
+    "input": "huỹu",
+    "cleaned": "huỹu"
+  },
+  {
+    "input": "uỵu",
+    "cleaned": "uỵu"
+  },
+  {
+    "input": "huỵu",
+    "cleaned": "huỵu"
+  },
+  {
+    "input": "oen",
+    "cleaned": "oen"
+  },
+  {
+    "input": "hoen",
+    "cleaned": "hoen"
+  },
+  {
+    "input": "oén",
+    "cleaned": "oén"
+  },
+  {
+    "input": "hoén",
+    "cleaned": "hoén"
+  },
+  {
+    "input": "oèn",
+    "cleaned": "oèn"
+  },
+  {
+    "input": "hoèn",
+    "cleaned": "hoèn"
+  },
+  {
+    "input": "oẻn",
+    "cleaned": "oẻn"
+  },
+  {
+    "input": "hoẻn",
+    "cleaned": "hoẻn"
+  },
+  {
+    "input": "oẽn",
+    "cleaned": "oẽn"
+  },
+  {
+    "input": "hoẽn",
+    "cleaned": "hoẽn"
+  },
+  {
+    "input": "oẹn",
+    "cleaned": "oẹn"
+  },
+  {
+    "input": "hoẹn",
+    "cleaned": "hoẹn"
+  },
+  {
+    "input": "oet",
+    "cleaned": "oet"
+  },
+  {
+    "input": "hoet",
+    "cleaned": "hoet"
+  },
+  {
+    "input": "oét",
+    "cleaned": "oét"
+  },
+  {
+    "input": "hoét",
+    "cleaned": "hoét"
+  },
+  {
+    "input": "oèt",
+    "cleaned": "oèt"
+  },
+  {
+    "input": "hoèt",
+    "cleaned": "hoèt"
+  },
+  {
+    "input": "oẻt",
+    "cleaned": "oẻt"
+  },
+  {
+    "input": "hoẻt",
+    "cleaned": "hoẻt"
+  },
+  {
+    "input": "oẽt",
+    "cleaned": "oẽt"
+  },
+  {
+    "input": "hoẽt",
+    "cleaned": "hoẽt"
+  },
+  {
+    "input": "oẹt",
+    "cleaned": "oẹt"
+  },
+  {
+    "input": "hoẹt",
+    "cleaned": "hoẹt"
+  },
+  {
+    "input": "oai",
+    "cleaned": "oai"
+  },
+  {
+    "input": "hoai",
+    "cleaned": "hoai"
+  },
+  {
+    "input": "oái",
+    "cleaned": "oái"
+  },
+  {
+    "input": "hoái",
+    "cleaned": "hoái"
+  },
+  {
+    "input": "oài",
+    "cleaned": "oài"
+  },
+  {
+    "input": "hoài",
+    "cleaned": "hoài"
+  },
+  {
+    "input": "oải",
+    "cleaned": "oải"
+  },
+  {
+    "input": "hoải",
+    "cleaned": "hoải"
+  },
+  {
+    "input": "oãi",
+    "cleaned": "oãi"
+  },
+  {
+    "input": "hoãi",
+    "cleaned": "hoãi"
+  },
+  {
+    "input": "oại",
+    "cleaned": "oại"
+  },
+  {
+    "input": "hoại",
+    "cleaned": "hoại"
+  },
+  {
+    "input": "oay",
+    "cleaned": "oay"
+  },
+  {
+    "input": "hoay",
+    "cleaned": "hoay"
+  },
+  {
+    "input": "oáy",
+    "cleaned": "oáy"
+  },
+  {
+    "input": "hoáy",
+    "cleaned": "hoáy"
+  },
+  {
+    "input": "oày",
+    "cleaned": "oày"
+  },
+  {
+    "input": "hoày",
+    "cleaned": "hoày"
+  },
+  {
+    "input": "oảy",
+    "cleaned": "oảy"
+  },
+  {
+    "input": "hoảy",
+    "cleaned": "hoảy"
+  },
+  {
+    "input": "oãy",
+    "cleaned": "oãy"
+  },
+  {
+    "input": "hoãy",
+    "cleaned": "hoãy"
+  },
+  {
+    "input": "oạy",
+    "cleaned": "oạy"
+  },
+  {
+    "input": "hoạy",
+    "cleaned": "hoạy"
+  },
+  {
+    "input": "oao",
+    "cleaned": "oao"
+  },
+  {
+    "input": "hoao",
+    "cleaned": "hoao"
+  },
+  {
+    "input": "oáo",
+    "cleaned": "oáo"
+  },
+  {
+    "input": "hoáo",
+    "cleaned": "hoáo"
+  },
+  {
+    "input": "oào",
+    "cleaned": "oào"
+  },
+  {
+    "input": "hoào",
+    "cleaned": "hoào"
+  },
+  {
+    "input": "oảo",
+    "cleaned": "oảo"
+  },
+  {
+    "input": "hoảo",
+    "cleaned": "hoảo"
+  },
+  {
+    "input": "oão",
+    "cleaned": "oão"
+  },
+  {
+    "input": "hoão",
+    "cleaned": "hoão"
+  },
+  {
+    "input": "oạo",
+    "cleaned": "oạo"
+  },
+  {
+    "input": "hoạo",
+    "cleaned": "hoạo"
+  },
+  {
+    "input": "oeo",
+    "cleaned": "oeo"
+  },
+  {
+    "input": "hoeo",
+    "cleaned": "hoeo"
+  },
+  {
+    "input": "oéo",
+    "cleaned": "oéo"
+  },
+  {
+    "input": "hoéo",
+    "cleaned": "hoéo"
+  },
+  {
+    "input": "oèo",
+    "cleaned": "oèo"
+  },
+  {
+    "input": "hoèo",
+    "cleaned": "hoèo"
+  },
+  {
+    "input": "oẻo",
+    "cleaned": "oẻo"
+  },
+  {
+    "input": "hoẻo",
+    "cleaned": "hoẻo"
+  },
+  {
+    "input": "oẽo",
+    "cleaned": "oẽo"
+  },
+  {
+    "input": "hoẽo",
+    "cleaned": "hoẽo"
+  },
+  {
+    "input": "oẹo",
+    "cleaned": "oẹo"
+  },
+  {
+    "input": "hoẹo",
+    "cleaned": "hoẹo"
+  },
+  {
+    "input": "óeo",
+    "cleaned": "óeo"
+  },
+  {
+    "input": "hóeo",
+    "cleaned": "hóeo"
+  },
+  {
+    "input": "òeo",
+    "cleaned": "òeo"
+  },
+  {
+    "input": "hòeo",
+    "cleaned": "hòeo"
+  },
+  {
+    "input": "ỏeo",
+    "cleaned": "ỏeo"
+  },
+  {
+    "input": "hỏeo",
+    "cleaned": "hỏeo"
+  },
+  {
+    "input": "õeo",
+    "cleaned": "õeo"
+  },
+  {
+    "input": "hõeo",
+    "cleaned": "hõeo"
+  },
+  {
+    "input": "ọeo",
+    "cleaned": "ọeo"
+  },
+  {
+    "input": "họeo",
+    "cleaned": "họeo"
+  },
+  {
+    "input": "ueo",
+    "cleaned": "ueo"
+  },
+  {
+    "input": "hueo",
+    "cleaned": "hueo"
+  },
+  {
+    "input": "uéo",
+    "cleaned": "uéo"
+  },
+  {
+    "input": "huéo",
+    "cleaned": "huéo"
+  },
+  {
+    "input": "uèo",
+    "cleaned": "uèo"
+  },
+  {
+    "input": "huèo",
+    "cleaned": "huèo"
+  },
+  {
+    "input": "uẻo",
+    "cleaned": "uẻo"
+  },
+  {
+    "input": "huẻo",
+    "cleaned": "huẻo"
+  },
+  {
+    "input": "uẽo",
+    "cleaned": "uẽo"
+  },
+  {
+    "input": "huẽo",
+    "cleaned": "huẽo"
+  },
+  {
+    "input": "uẹo",
+    "cleaned": "uẹo"
+  },
+  {
+    "input": "huẹo",
+    "cleaned": "huẹo"
+  },
+  {
+    "input": "uai",
+    "cleaned": "uai"
+  },
+  {
+    "input": "huai",
+    "cleaned": "huai"
+  },
+  {
+    "input": "uái",
+    "cleaned": "uái"
+  },
+  {
+    "input": "huái",
+    "cleaned": "huái"
+  },
+  {
+    "input": "uài",
+    "cleaned": "uài"
+  },
+  {
+    "input": "huài",
+    "cleaned": "huài"
+  },
+  {
+    "input": "uải",
+    "cleaned": "uải"
+  },
+  {
+    "input": "huải",
+    "cleaned": "huải"
+  },
+  {
+    "input": "uãi",
+    "cleaned": "uãi"
+  },
+  {
+    "input": "huãi",
+    "cleaned": "huãi"
+  },
+  {
+    "input": "uại",
+    "cleaned": "uại"
+  },
+  {
+    "input": "huại",
+    "cleaned": "huại"
+  },
+  {
+    "input": "uay",
+    "cleaned": "uay"
+  },
+  {
+    "input": "huay",
+    "cleaned": "huay"
+  },
+  {
+    "input": "uáy",
+    "cleaned": "uáy"
+  },
+  {
+    "input": "huáy",
+    "cleaned": "huáy"
+  },
+  {
+    "input": "uày",
+    "cleaned": "uày"
+  },
+  {
+    "input": "huày",
+    "cleaned": "huày"
+  },
+  {
+    "input": "uảy",
+    "cleaned": "uảy"
+  },
+  {
+    "input": "huảy",
+    "cleaned": "huảy"
+  },
+  {
+    "input": "uãy",
+    "cleaned": "uãy"
+  },
+  {
+    "input": "huãy",
+    "cleaned": "huãy"
+  },
+  {
+    "input": "uạy",
+    "cleaned": "uạy"
+  },
+  {
+    "input": "huạy",
+    "cleaned": "huạy"
+  },
+  {
+    "input": "uây",
+    "cleaned": "uây"
+  },
+  {
+    "input": "huây",
+    "cleaned": "hay"
+  },
+  {
+    "input": "uấy",
+    "cleaned": "uấy"
+  },
+  {
+    "input": "huấy",
+    "cleaned": "huấy"
+  },
+  {
+    "input": "uầy",
+    "cleaned": "uầy"
+  },
+  {
+    "input": "huầy",
+    "cleaned": "huầy"
+  },
+  {
+    "input": "uẩy",
+    "cleaned": "uẩy"
+  },
+  {
+    "input": "huẩy",
+    "cleaned": "huẩy"
+  },
+  {
+    "input": "uẫy",
+    "cleaned": "uẫy"
+  },
+  {
+    "input": "huẫy",
+    "cleaned": "huẫy"
+  },
+  {
+    "input": "uậy",
+    "cleaned": "uậy"
+  },
+  {
+    "input": "huậy",
+    "cleaned": "huậy"
+  },
+  {
+    "input": "bap",
+    "cleaned": "bap"
+  },
+  {
+    "input": "bup",
+    "cleaned": "bup"
+  },
+  {
+    "input": "băp",
+    "cleaned": "băp"
+  },
+  {
+    "input": "bat",
+    "cleaned": "bat"
+  },
+  {
+    "input": "but",
+    "cleaned": "but"
+  },
+  {
+    "input": "băt",
+    "cleaned": "băt"
+  },
+  {
+    "input": "bac",
+    "cleaned": "bac"
+  },
+  {
+    "input": "buc",
+    "cleaned": "buc"
+  },
+  {
+    "input": "băc",
+    "cleaned": "bắc"
+  },
+  {
+    "input": "bam",
+    "cleaned": "bam"
+  },
+  {
+    "input": "bum",
+    "cleaned": "bum"
+  },
+  {
+    "input": "băm",
+    "cleaned": "băm"
+  },
+  {
+    "input": "ban",
+    "cleaned": "ban"
+  },
+  {
+    "input": "bun",
+    "cleaned": "bun"
+  },
+  {
+    "input": "băn",
+    "cleaned": "băn"
+  },
+  {
+    "input": "bang",
+    "cleaned": "bang"
+  },
+  {
+    "input": "bung",
+    "cleaned": "bung"
+  },
+  {
+    "input": "băng",
+    "cleaned": "băng"
+  },
+  {
+    "input": "banh",
+    "cleaned": "banh"
+  },
+  {
+    "input": "bunh",
+    "cleaned": "bunh"
+  },
+  {
+    "input": "bănh",
+    "cleaned": "bănh"
+  },
+  {
+    "input": "bach",
+    "cleaned": "bach"
+  },
+  {
+    "input": "buch",
+    "cleaned": "buch"
+  },
+  {
+    "input": "băch",
+    "cleaned": "băch"
+  },
+  {
+    "input": "bak",
+    "cleaned": "bak"
+  },
+  {
+    "input": "buk",
+    "cleaned": "buk"
+  },
+  {
+    "input": "băk",
+    "cleaned": "băk"
+  },
+  {
+    "input": "tap",
+    "cleaned": "tap"
+  },
+  {
+    "input": "tup",
+    "cleaned": "tup"
+  },
+  {
+    "input": "tăp",
+    "cleaned": "tăp"
+  },
+  {
+    "input": "tat",
+    "cleaned": "tat"
+  },
+  {
+    "input": "tut",
+    "cleaned": "tut"
+  },
+  {
+    "input": "tăt",
+    "cleaned": "tăt"
+  },
+  {
+    "input": "tac",
+    "cleaned": "tac"
+  },
+  {
+    "input": "tuc",
+    "cleaned": "tuc"
+  },
+  {
+    "input": "tăc",
+    "cleaned": "tắc"
+  },
+  {
+    "input": "tam",
+    "cleaned": "tam"
+  },
+  {
+    "input": "tum",
+    "cleaned": "tum"
+  },
+  {
+    "input": "tăm",
+    "cleaned": "tăm"
+  },
+  {
+    "input": "tan",
+    "cleaned": "tan"
+  },
+  {
+    "input": "tun",
+    "cleaned": "tun"
+  },
+  {
+    "input": "tăn",
+    "cleaned": "tăn"
+  },
+  {
+    "input": "tang",
+    "cleaned": "tang"
+  },
+  {
+    "input": "tung",
+    "cleaned": "tung"
+  },
+  {
+    "input": "tăng",
+    "cleaned": "tăng"
+  },
+  {
+    "input": "tanh",
+    "cleaned": "tanh"
+  },
+  {
+    "input": "tunh",
+    "cleaned": "tunh"
+  },
+  {
+    "input": "tănh",
+    "cleaned": "tănh"
+  },
+  {
+    "input": "tach",
+    "cleaned": "tach"
+  },
+  {
+    "input": "tuch",
+    "cleaned": "tuch"
+  },
+  {
+    "input": "tăch",
+    "cleaned": "tăch"
+  },
+  {
+    "input": "tak",
+    "cleaned": "tách"
+  },
+  {
+    "input": "tuk",
+    "cleaned": "tuk"
+  },
+  {
+    "input": "tăk",
+    "cleaned": "tăk"
+  },
+  {
+    "input": "thap",
+    "cleaned": "thap"
+  },
+  {
+    "input": "thup",
+    "cleaned": "thup"
+  },
+  {
+    "input": "thăp",
+    "cleaned": "thăp"
+  },
+  {
+    "input": "that",
+    "cleaned": "that"
+  },
+  {
+    "input": "thut",
+    "cleaned": "thut"
+  },
+  {
+    "input": "thăt",
+    "cleaned": "thăt"
+  },
+  {
+    "input": "thac",
+    "cleaned": "thac"
+  },
+  {
+    "input": "thuc",
+    "cleaned": "thuc"
+  },
+  {
+    "input": "thăc",
+    "cleaned": "thăc"
+  },
+  {
+    "input": "tham",
+    "cleaned": "tham"
+  },
+  {
+    "input": "thum",
+    "cleaned": "thum"
+  },
+  {
+    "input": "thăm",
+    "cleaned": "thăm"
+  },
+  {
+    "input": "than",
+    "cleaned": "than"
+  },
+  {
+    "input": "thun",
+    "cleaned": "thun"
+  },
+  {
+    "input": "thăn",
+    "cleaned": "thăn"
+  },
+  {
+    "input": "thang",
+    "cleaned": "thang"
+  },
+  {
+    "input": "thung",
+    "cleaned": "thung"
+  },
+  {
+    "input": "thăng",
+    "cleaned": "thăng"
+  },
+  {
+    "input": "thanh",
+    "cleaned": "thanh"
+  },
+  {
+    "input": "thunh",
+    "cleaned": "thunh"
+  },
+  {
+    "input": "thănh",
+    "cleaned": "thănh"
+  },
+  {
+    "input": "thach",
+    "cleaned": "thach"
+  },
+  {
+    "input": "thuch",
+    "cleaned": "thuch"
+  },
+  {
+    "input": "thăch",
+    "cleaned": "thăch"
+  },
+  {
+    "input": "thak",
+    "cleaned": "then"
+  },
+  {
+    "input": "thuk",
+    "cleaned": "thuk"
+  },
+  {
+    "input": "thăk",
+    "cleaned": "thắc"
+  },
+  {
+    "input": "đap",
+    "cleaned": "đap"
+  },
+  {
+    "input": "đup",
+    "cleaned": "đup"
+  },
+  {
+    "input": "đăp",
+    "cleaned": "đăp"
+  },
+  {
+    "input": "đat",
+    "cleaned": "đat"
+  },
+  {
+    "input": "đut",
+    "cleaned": "đut"
+  },
+  {
+    "input": "đăt",
+    "cleaned": "đắc"
+  },
+  {
+    "input": "đac",
+    "cleaned": "đac"
+  },
+  {
+    "input": "đuc",
+    "cleaned": "đuc"
+  },
+  {
+    "input": "đăc",
+    "cleaned": "đắc"
+  },
+  {
+    "input": "đam",
+    "cleaned": "đam"
+  },
+  {
+    "input": "đum",
+    "cleaned": "đum"
+  },
+  {
+    "input": "đăm",
+    "cleaned": "đăm"
+  },
+  {
+    "input": "đan",
+    "cleaned": "đan"
+  },
+  {
+    "input": "đun",
+    "cleaned": "đun"
+  },
+  {
+    "input": "đăn",
+    "cleaned": "đăn"
+  },
+  {
+    "input": "đang",
+    "cleaned": "đang"
+  },
+  {
+    "input": "đung",
+    "cleaned": "đung"
+  },
+  {
+    "input": "đăng",
+    "cleaned": "đăng"
+  },
+  {
+    "input": "đanh",
+    "cleaned": "đanh"
+  },
+  {
+    "input": "đunh",
+    "cleaned": "đunh"
+  },
+  {
+    "input": "đănh",
+    "cleaned": "đănh"
+  },
+  {
+    "input": "đach",
+    "cleaned": "đach"
+  },
+  {
+    "input": "đuch",
+    "cleaned": "đuch"
+  },
+  {
+    "input": "đăch",
+    "cleaned": "đăch"
+  },
+  {
+    "input": "đak",
+    "cleaned": "đak"
+  },
+  {
+    "input": "đuk",
+    "cleaned": "đuk"
+  },
+  {
+    "input": "đăk",
+    "cleaned": "đắc"
+  },
+  {
+    "input": "chap",
+    "cleaned": "chap"
+  },
+  {
+    "input": "chup",
+    "cleaned": "chup"
+  },
+  {
+    "input": "chăp",
+    "cleaned": "chăp"
+  },
+  {
+    "input": "chat",
+    "cleaned": "chat"
+  },
+  {
+    "input": "chut",
+    "cleaned": "chut"
+  },
+  {
+    "input": "chăt",
+    "cleaned": "chăt"
+  },
+  {
+    "input": "chac",
+    "cleaned": "chac"
+  },
+  {
+    "input": "chuc",
+    "cleaned": "chuc"
+  },
+  {
+    "input": "chăc",
+    "cleaned": "chăc"
+  },
+  {
+    "input": "cham",
+    "cleaned": "cham"
+  },
+  {
+    "input": "chum",
+    "cleaned": "chum"
+  },
+  {
+    "input": "chăm",
+    "cleaned": "chăm"
+  },
+  {
+    "input": "chan",
+    "cleaned": "chan"
+  },
+  {
+    "input": "chun",
+    "cleaned": "chun"
+  },
+  {
+    "input": "chăn",
+    "cleaned": "chăn"
+  },
+  {
+    "input": "chang",
+    "cleaned": "chang"
+  },
+  {
+    "input": "chung",
+    "cleaned": "chung"
+  },
+  {
+    "input": "chăng",
+    "cleaned": "chăng"
+  },
+  {
+    "input": "chanh",
+    "cleaned": "chanh"
+  },
+  {
+    "input": "chunh",
+    "cleaned": "chunh"
+  },
+  {
+    "input": "chănh",
+    "cleaned": "chănh"
+  },
+  {
+    "input": "chach",
+    "cleaned": "chach"
+  },
+  {
+    "input": "chuch",
+    "cleaned": "chuch"
+  },
+  {
+    "input": "chăch",
+    "cleaned": "chăch"
+  },
+  {
+    "input": "chak",
+    "cleaned": "chak"
+  },
+  {
+    "input": "chuk",
+    "cleaned": "chuk"
+  },
+  {
+    "input": "chăk",
+    "cleaned": "chăk"
+  },
+  {
+    "input": "khap",
+    "cleaned": "khap"
+  },
+  {
+    "input": "khup",
+    "cleaned": "khup"
+  },
+  {
+    "input": "khăp",
+    "cleaned": "khăp"
+  },
+  {
+    "input": "khat",
+    "cleaned": "khat"
+  },
+  {
+    "input": "khut",
+    "cleaned": "khut"
+  },
+  {
+    "input": "khăt",
+    "cleaned": "khăt"
+  },
+  {
+    "input": "khac",
+    "cleaned": "khac"
+  },
+  {
+    "input": "khuc",
+    "cleaned": "khuc"
+  },
+  {
+    "input": "khăc",
+    "cleaned": "khăc"
+  },
+  {
+    "input": "kham",
+    "cleaned": "kham"
+  },
+  {
+    "input": "khum",
+    "cleaned": "khum"
+  },
+  {
+    "input": "khăm",
+    "cleaned": "khăm"
+  },
+  {
+    "input": "khan",
+    "cleaned": "khan"
+  },
+  {
+    "input": "khun",
+    "cleaned": "cờ hun"
+  },
+  {
+    "input": "khăn",
+    "cleaned": "khăn"
+  },
+  {
+    "input": "khang",
+    "cleaned": "khang"
+  },
+  {
+    "input": "khung",
+    "cleaned": "khung"
+  },
+  {
+    "input": "khăng",
+    "cleaned": "khăng"
+  },
+  {
+    "input": "khanh",
+    "cleaned": "khanh"
+  },
+  {
+    "input": "khunh",
+    "cleaned": "khunh"
+  },
+  {
+    "input": "khănh",
+    "cleaned": "khănh"
+  },
+  {
+    "input": "khach",
+    "cleaned": "khach"
+  },
+  {
+    "input": "khuch",
+    "cleaned": "khuch"
+  },
+  {
+    "input": "khăch",
+    "cleaned": "khăch"
+  },
+  {
+    "input": "khak",
+    "cleaned": "khak"
+  },
+  {
+    "input": "khuk",
+    "cleaned": "khuk"
+  },
+  {
+    "input": "khăk",
+    "cleaned": "khăk"
+  },
+  {
+    "input": "gap",
+    "cleaned": "gap"
+  },
+  {
+    "input": "gup",
+    "cleaned": "gup"
+  },
+  {
+    "input": "găp",
+    "cleaned": "găp"
+  },
+  {
+    "input": "gat",
+    "cleaned": "gat"
+  },
+  {
+    "input": "gut",
+    "cleaned": "gut"
+  },
+  {
+    "input": "găt",
+    "cleaned": "găt"
+  },
+  {
+    "input": "gac",
+    "cleaned": "gac"
+  },
+  {
+    "input": "guc",
+    "cleaned": "guc"
+  },
+  {
+    "input": "găc",
+    "cleaned": "găc"
+  },
+  {
+    "input": "gam",
+    "cleaned": "gam"
+  },
+  {
+    "input": "gum",
+    "cleaned": "gum"
+  },
+  {
+    "input": "găm",
+    "cleaned": "găm"
+  },
+  {
+    "input": "gan",
+    "cleaned": "gan"
+  },
+  {
+    "input": "gun",
+    "cleaned": "gun"
+  },
+  {
+    "input": "găn",
+    "cleaned": "găn"
+  },
+  {
+    "input": "gang",
+    "cleaned": "gang"
+  },
+  {
+    "input": "gung",
+    "cleaned": "gung"
+  },
+  {
+    "input": "găng",
+    "cleaned": "găng"
+  },
+  {
+    "input": "ganh",
+    "cleaned": "ganh"
+  },
+  {
+    "input": "gunh",
+    "cleaned": "gunh"
+  },
+  {
+    "input": "gănh",
+    "cleaned": "gănh"
+  },
+  {
+    "input": "gach",
+    "cleaned": "gach"
+  },
+  {
+    "input": "guch",
+    "cleaned": "guch"
+  },
+  {
+    "input": "găch",
+    "cleaned": "găch"
+  },
+  {
+    "input": "gak",
+    "cleaned": "gak"
+  },
+  {
+    "input": "guk",
+    "cleaned": "guk"
+  },
+  {
+    "input": "găk",
+    "cleaned": "găk"
+  },
+  {
+    "input": "lap",
+    "cleaned": "lap"
+  },
+  {
+    "input": "lup",
+    "cleaned": "lup"
+  },
+  {
+    "input": "lăp",
+    "cleaned": "lắp"
+  },
+  {
+    "input": "lat",
+    "cleaned": "lat"
+  },
+  {
+    "input": "lut",
+    "cleaned": "lut"
+  },
+  {
+    "input": "lăt",
+    "cleaned": "lăt"
+  },
+  {
+    "input": "lac",
+    "cleaned": "lac"
+  },
+  {
+    "input": "luc",
+    "cleaned": "luc"
+  },
+  {
+    "input": "lăc",
+    "cleaned": "lăc"
+  },
+  {
+    "input": "lam",
+    "cleaned": "lam"
+  },
+  {
+    "input": "lum",
+    "cleaned": "lum"
+  },
+  {
+    "input": "lăm",
+    "cleaned": "lăm"
+  },
+  {
+    "input": "lan",
+    "cleaned": "lan"
+  },
+  {
+    "input": "lun",
+    "cleaned": "lun"
+  },
+  {
+    "input": "lăn",
+    "cleaned": "lăn"
+  },
+  {
+    "input": "lang",
+    "cleaned": "lang"
+  },
+  {
+    "input": "lung",
+    "cleaned": "lung"
+  },
+  {
+    "input": "lăng",
+    "cleaned": "lăng"
+  },
+  {
+    "input": "lanh",
+    "cleaned": "lanh"
+  },
+  {
+    "input": "lunh",
+    "cleaned": "lunh"
+  },
+  {
+    "input": "lănh",
+    "cleaned": "lănh"
+  },
+  {
+    "input": "lach",
+    "cleaned": "lach"
+  },
+  {
+    "input": "luch",
+    "cleaned": "luch"
+  },
+  {
+    "input": "lăch",
+    "cleaned": "lăch"
+  },
+  {
+    "input": "lak",
+    "cleaned": "lắc"
+  },
+  {
+    "input": "luk",
+    "cleaned": "luk"
+  },
+  {
+    "input": "lăk",
+    "cleaned": "lắc"
+  },
+  {
+    "input": "map",
+    "cleaned": "map"
+  },
+  {
+    "input": "mup",
+    "cleaned": "mup"
+  },
+  {
+    "input": "măp",
+    "cleaned": "măp"
+  },
+  {
+    "input": "mat",
+    "cleaned": "mat"
+  },
+  {
+    "input": "mut",
+    "cleaned": "mut"
+  },
+  {
+    "input": "măt",
+    "cleaned": "măt"
+  },
+  {
+    "input": "mac",
+    "cleaned": "mac"
+  },
+  {
+    "input": "muc",
+    "cleaned": "muc"
+  },
+  {
+    "input": "măc",
+    "cleaned": "măc"
+  },
+  {
+    "input": "mam",
+    "cleaned": "mam"
+  },
+  {
+    "input": "mum",
+    "cleaned": "mum"
+  },
+  {
+    "input": "măm",
+    "cleaned": "măm"
+  },
+  {
+    "input": "man",
+    "cleaned": "man"
+  },
+  {
+    "input": "mun",
+    "cleaned": "mun"
+  },
+  {
+    "input": "măn",
+    "cleaned": "măn"
+  },
+  {
+    "input": "mang",
+    "cleaned": "mang"
+  },
+  {
+    "input": "mung",
+    "cleaned": "mung"
+  },
+  {
+    "input": "măng",
+    "cleaned": "măng"
+  },
+  {
+    "input": "manh",
+    "cleaned": "manh"
+  },
+  {
+    "input": "munh",
+    "cleaned": "munh"
+  },
+  {
+    "input": "mănh",
+    "cleaned": "mănh"
+  },
+  {
+    "input": "mach",
+    "cleaned": "mach"
+  },
+  {
+    "input": "much",
+    "cleaned": "much"
+  },
+  {
+    "input": "măch",
+    "cleaned": "măch"
+  },
+  {
+    "input": "mak",
+    "cleaned": "mak"
+  },
+  {
+    "input": "muk",
+    "cleaned": "muk"
+  },
+  {
+    "input": "măk",
+    "cleaned": "măk"
+  },
+  {
+    "input": "nap",
+    "cleaned": "nap"
+  },
+  {
+    "input": "nup",
+    "cleaned": "núp"
+  },
+  {
+    "input": "năp",
+    "cleaned": "năp"
+  },
+  {
+    "input": "nat",
+    "cleaned": "nat"
+  },
+  {
+    "input": "nut",
+    "cleaned": "nut"
+  },
+  {
+    "input": "năt",
+    "cleaned": "năt"
+  },
+  {
+    "input": "nac",
+    "cleaned": "nac"
+  },
+  {
+    "input": "nuc",
+    "cleaned": "nuc"
+  },
+  {
+    "input": "năc",
+    "cleaned": "năc"
+  },
+  {
+    "input": "nam",
+    "cleaned": "nam"
+  },
+  {
+    "input": "num",
+    "cleaned": "num"
+  },
+  {
+    "input": "năm",
+    "cleaned": "năm"
+  },
+  {
+    "input": "nan",
+    "cleaned": "nan"
+  },
+  {
+    "input": "nun",
+    "cleaned": "nun"
+  },
+  {
+    "input": "năn",
+    "cleaned": "năn"
+  },
+  {
+    "input": "nang",
+    "cleaned": "nang"
+  },
+  {
+    "input": "nung",
+    "cleaned": "nung"
+  },
+  {
+    "input": "năng",
+    "cleaned": "năng"
+  },
+  {
+    "input": "nanh",
+    "cleaned": "nanh"
+  },
+  {
+    "input": "nunh",
+    "cleaned": "nunh"
+  },
+  {
+    "input": "nănh",
+    "cleaned": "nănh"
+  },
+  {
+    "input": "nach",
+    "cleaned": "nach"
+  },
+  {
+    "input": "nuch",
+    "cleaned": "nuch"
+  },
+  {
+    "input": "năch",
+    "cleaned": "năch"
+  },
+  {
+    "input": "nak",
+    "cleaned": "nak"
+  },
+  {
+    "input": "nuk",
+    "cleaned": "nuk"
+  },
+  {
+    "input": "năk",
+    "cleaned": "năk"
+  },
+  {
+    "input": "nghap",
+    "cleaned": "nghap"
+  },
+  {
+    "input": "nghup",
+    "cleaned": "nghup"
+  },
+  {
+    "input": "nghăp",
+    "cleaned": "nghăp"
+  },
+  {
+    "input": "nghat",
+    "cleaned": "nghat"
+  },
+  {
+    "input": "nghut",
+    "cleaned": "nghut"
+  },
+  {
+    "input": "nghăt",
+    "cleaned": "nghăt"
+  },
+  {
+    "input": "nghac",
+    "cleaned": "nghac"
+  },
+  {
+    "input": "nghuc",
+    "cleaned": "nghuc"
+  },
+  {
+    "input": "nghăc",
+    "cleaned": "nghăc"
+  },
+  {
+    "input": "ngham",
+    "cleaned": "ngham"
+  },
+  {
+    "input": "nghum",
+    "cleaned": "nghum"
+  },
+  {
+    "input": "nghăm",
+    "cleaned": "nghăm"
+  },
+  {
+    "input": "nghan",
+    "cleaned": "nghan"
+  },
+  {
+    "input": "nghun",
+    "cleaned": "nghun"
+  },
+  {
+    "input": "nghăn",
+    "cleaned": "nghăn"
+  },
+  {
+    "input": "nghang",
+    "cleaned": "nghang"
+  },
+  {
+    "input": "nghung",
+    "cleaned": "nghung"
+  },
+  {
+    "input": "nghăng",
+    "cleaned": "nghăng"
+  },
+  {
+    "input": "nghanh",
+    "cleaned": "nghanh"
+  },
+  {
+    "input": "nghunh",
+    "cleaned": "nghunh"
+  },
+  {
+    "input": "nghănh",
+    "cleaned": "nghănh"
+  },
+  {
+    "input": "nghach",
+    "cleaned": "nghach"
+  },
+  {
+    "input": "nghuch",
+    "cleaned": "nghuch"
+  },
+  {
+    "input": "nghăch",
+    "cleaned": "nghăch"
+  },
+  {
+    "input": "nghak",
+    "cleaned": "nghak"
+  },
+  {
+    "input": "nghuk",
+    "cleaned": "nghuk"
+  },
+  {
+    "input": "nghăk",
+    "cleaned": "nghăk"
+  },
+  {
+    "input": "nhap",
+    "cleaned": "nhap"
+  },
+  {
+    "input": "nhup",
+    "cleaned": "nhup"
+  },
+  {
+    "input": "nhăp",
+    "cleaned": "nhăp"
+  },
+  {
+    "input": "nhat",
+    "cleaned": "nhat"
+  },
+  {
+    "input": "nhut",
+    "cleaned": "nhut"
+  },
+  {
+    "input": "nhăt",
+    "cleaned": "nhăt"
+  },
+  {
+    "input": "nhac",
+    "cleaned": "nhac"
+  },
+  {
+    "input": "nhuc",
+    "cleaned": "nhuc"
+  },
+  {
+    "input": "nhăc",
+    "cleaned": "nhăc"
+  },
+  {
+    "input": "nham",
+    "cleaned": "nham"
+  },
+  {
+    "input": "nhum",
+    "cleaned": "nhum"
+  },
+  {
+    "input": "nhăm",
+    "cleaned": "nhăm"
+  },
+  {
+    "input": "nhan",
+    "cleaned": "nhan"
+  },
+  {
+    "input": "nhun",
+    "cleaned": "nhun"
+  },
+  {
+    "input": "nhăn",
+    "cleaned": "nhăn"
+  },
+  {
+    "input": "nhang",
+    "cleaned": "nhang"
+  },
+  {
+    "input": "nhung",
+    "cleaned": "nhung"
+  },
+  {
+    "input": "nhăng",
+    "cleaned": "nhăng"
+  },
+  {
+    "input": "nhanh",
+    "cleaned": "nhanh"
+  },
+  {
+    "input": "nhunh",
+    "cleaned": "nhunh"
+  },
+  {
+    "input": "nhănh",
+    "cleaned": "nhănh"
+  },
+  {
+    "input": "nhach",
+    "cleaned": "nhach"
+  },
+  {
+    "input": "nhuch",
+    "cleaned": "nhuch"
+  },
+  {
+    "input": "nhăch",
+    "cleaned": "nhăch"
+  },
+  {
+    "input": "nhak",
+    "cleaned": "nhak"
+  },
+  {
+    "input": "nhuk",
+    "cleaned": "nhuk"
+  },
+  {
+    "input": "nhăk",
+    "cleaned": "nhăk"
+  },
+  {
+    "input": "ngap",
+    "cleaned": "ngap"
+  },
+  {
+    "input": "ngup",
+    "cleaned": "ngup"
+  },
+  {
+    "input": "ngăp",
+    "cleaned": "ngăp"
+  },
+  {
+    "input": "ngat",
+    "cleaned": "ngat"
+  },
+  {
+    "input": "ngut",
+    "cleaned": "ngut"
+  },
+  {
+    "input": "ngăt",
+    "cleaned": "ngăt"
+  },
+  {
+    "input": "ngac",
+    "cleaned": "ngac"
+  },
+  {
+    "input": "nguc",
+    "cleaned": "nguc"
+  },
+  {
+    "input": "ngăc",
+    "cleaned": "ngăc"
+  },
+  {
+    "input": "ngam",
+    "cleaned": "ngam"
+  },
+  {
+    "input": "ngum",
+    "cleaned": "ngum"
+  },
+  {
+    "input": "ngăm",
+    "cleaned": "ngăm"
+  },
+  {
+    "input": "ngan",
+    "cleaned": "ngan"
+  },
+  {
+    "input": "ngun",
+    "cleaned": "ngun"
+  },
+  {
+    "input": "ngăn",
+    "cleaned": "ngăn"
+  },
+  {
+    "input": "ngang",
+    "cleaned": "ngang"
+  },
+  {
+    "input": "ngung",
+    "cleaned": "ngung"
+  },
+  {
+    "input": "ngăng",
+    "cleaned": "ngăng"
+  },
+  {
+    "input": "nganh",
+    "cleaned": "nganh"
+  },
+  {
+    "input": "ngunh",
+    "cleaned": "ngunh"
+  },
+  {
+    "input": "ngănh",
+    "cleaned": "ngănh"
+  },
+  {
+    "input": "ngach",
+    "cleaned": "ngach"
+  },
+  {
+    "input": "nguch",
+    "cleaned": "nguch"
+  },
+  {
+    "input": "ngăch",
+    "cleaned": "ngăch"
+  },
+  {
+    "input": "ngak",
+    "cleaned": "ngak"
+  },
+  {
+    "input": "nguk",
+    "cleaned": "nguk"
+  },
+  {
+    "input": "ngăk",
+    "cleaned": "ngăk"
+  },
+  {
+    "input": "phap",
+    "cleaned": "phap"
+  },
+  {
+    "input": "phup",
+    "cleaned": "phup"
+  },
+  {
+    "input": "phăp",
+    "cleaned": "phăp"
+  },
+  {
+    "input": "phat",
+    "cleaned": "phat"
+  },
+  {
+    "input": "phut",
+    "cleaned": "phut"
+  },
+  {
+    "input": "phăt",
+    "cleaned": "phăt"
+  },
+  {
+    "input": "phac",
+    "cleaned": "phac"
+  },
+  {
+    "input": "phuc",
+    "cleaned": "phuc"
+  },
+  {
+    "input": "phăc",
+    "cleaned": "phăc"
+  },
+  {
+    "input": "pham",
+    "cleaned": "pham"
+  },
+  {
+    "input": "phum",
+    "cleaned": "phun"
+  },
+  {
+    "input": "phăm",
+    "cleaned": "phăm"
+  },
+  {
+    "input": "phan",
+    "cleaned": "phan"
+  },
+  {
+    "input": "phun",
+    "cleaned": "phun"
+  },
+  {
+    "input": "phăn",
+    "cleaned": "phăn"
+  },
+  {
+    "input": "phang",
+    "cleaned": "phang"
+  },
+  {
+    "input": "phung",
+    "cleaned": "phung"
+  },
+  {
+    "input": "phăng",
+    "cleaned": "phăng"
+  },
+  {
+    "input": "phanh",
+    "cleaned": "phanh"
+  },
+  {
+    "input": "phunh",
+    "cleaned": "phunh"
+  },
+  {
+    "input": "phănh",
+    "cleaned": "phănh"
+  },
+  {
+    "input": "phach",
+    "cleaned": "phach"
+  },
+  {
+    "input": "phuch",
+    "cleaned": "phuch"
+  },
+  {
+    "input": "phăch",
+    "cleaned": "phăch"
+  },
+  {
+    "input": "phak",
+    "cleaned": "phak"
+  },
+  {
+    "input": "phuk",
+    "cleaned": "phuk"
+  },
+  {
+    "input": "phăk",
+    "cleaned": "phăk"
+  },
+  {
+    "input": "vap",
+    "cleaned": "vap"
+  },
+  {
+    "input": "vup",
+    "cleaned": "vup"
+  },
+  {
+    "input": "văp",
+    "cleaned": "văp"
+  },
+  {
+    "input": "vat",
+    "cleaned": "vat"
+  },
+  {
+    "input": "vut",
+    "cleaned": "vut"
+  },
+  {
+    "input": "văt",
+    "cleaned": "văt"
+  },
+  {
+    "input": "vac",
+    "cleaned": "vac"
+  },
+  {
+    "input": "vuc",
+    "cleaned": "vuc"
+  },
+  {
+    "input": "văc",
+    "cleaned": "văc"
+  },
+  {
+    "input": "vam",
+    "cleaned": "vam"
+  },
+  {
+    "input": "vum",
+    "cleaned": "vum"
+  },
+  {
+    "input": "văm",
+    "cleaned": "văm"
+  },
+  {
+    "input": "van",
+    "cleaned": "van"
+  },
+  {
+    "input": "vun",
+    "cleaned": "vun"
+  },
+  {
+    "input": "văn",
+    "cleaned": "văn"
+  },
+  {
+    "input": "vang",
+    "cleaned": "vang"
+  },
+  {
+    "input": "vung",
+    "cleaned": "vung"
+  },
+  {
+    "input": "văng",
+    "cleaned": "văng"
+  },
+  {
+    "input": "vanh",
+    "cleaned": "vanh"
+  },
+  {
+    "input": "vunh",
+    "cleaned": "vunh"
+  },
+  {
+    "input": "vănh",
+    "cleaned": "vănh"
+  },
+  {
+    "input": "vach",
+    "cleaned": "vach"
+  },
+  {
+    "input": "vuch",
+    "cleaned": "vuch"
+  },
+  {
+    "input": "văch",
+    "cleaned": "văch"
+  },
+  {
+    "input": "vak",
+    "cleaned": "vak"
+  },
+  {
+    "input": "vuk",
+    "cleaned": "vuk"
+  },
+  {
+    "input": "văk",
+    "cleaned": "văk"
+  },
+  {
+    "input": "xap",
+    "cleaned": "xap"
+  },
+  {
+    "input": "xup",
+    "cleaned": "xup"
+  },
+  {
+    "input": "xăp",
+    "cleaned": "xăp"
+  },
+  {
+    "input": "xat",
+    "cleaned": "xat"
+  },
+  {
+    "input": "xut",
+    "cleaned": "xut"
+  },
+  {
+    "input": "xăt",
+    "cleaned": "xăt"
+  },
+  {
+    "input": "xac",
+    "cleaned": "xac"
+  },
+  {
+    "input": "xuc",
+    "cleaned": "xuc"
+  },
+  {
+    "input": "xăc",
+    "cleaned": "xăc"
+  },
+  {
+    "input": "xam",
+    "cleaned": "xam"
+  },
+  {
+    "input": "xum",
+    "cleaned": "xum"
+  },
+  {
+    "input": "xăm",
+    "cleaned": "xăm"
+  },
+  {
+    "input": "xan",
+    "cleaned": "xan"
+  },
+  {
+    "input": "xun",
+    "cleaned": "xun"
+  },
+  {
+    "input": "xăn",
+    "cleaned": "xăn"
+  },
+  {
+    "input": "xang",
+    "cleaned": "xang"
+  },
+  {
+    "input": "xung",
+    "cleaned": "xung"
+  },
+  {
+    "input": "xăng",
+    "cleaned": "xăng"
+  },
+  {
+    "input": "xanh",
+    "cleaned": "xanh"
+  },
+  {
+    "input": "xunh",
+    "cleaned": "xunh"
+  },
+  {
+    "input": "xănh",
+    "cleaned": "xănh"
+  },
+  {
+    "input": "xach",
+    "cleaned": "xach"
+  },
+  {
+    "input": "xuch",
+    "cleaned": "xuch"
+  },
+  {
+    "input": "xăch",
+    "cleaned": "xăch"
+  },
+  {
+    "input": "xak",
+    "cleaned": "xak"
+  },
+  {
+    "input": "xuk",
+    "cleaned": "xuk"
+  },
+  {
+    "input": "xăk",
+    "cleaned": "xăk"
+  },
+  {
+    "input": "dap",
+    "cleaned": "dáp"
+  },
+  {
+    "input": "dup",
+    "cleaned": "dup"
+  },
+  {
+    "input": "dăp",
+    "cleaned": "dăp"
+  },
+  {
+    "input": "dat",
+    "cleaned": "dat"
+  },
+  {
+    "input": "dut",
+    "cleaned": "dut"
+  },
+  {
+    "input": "dăt",
+    "cleaned": "dăt"
+  },
+  {
+    "input": "dac",
+    "cleaned": "dac"
+  },
+  {
+    "input": "duc",
+    "cleaned": "duc"
+  },
+  {
+    "input": "dăc",
+    "cleaned": "dăc"
+  },
+  {
+    "input": "dam",
+    "cleaned": "đề ca mét"
+  },
+  {
+    "input": "dum",
+    "cleaned": "dum"
+  },
+  {
+    "input": "dăm",
+    "cleaned": "dăm"
+  },
+  {
+    "input": "dan",
+    "cleaned": "dan"
+  },
+  {
+    "input": "dun",
+    "cleaned": "dun"
+  },
+  {
+    "input": "dăn",
+    "cleaned": "dăn"
+  },
+  {
+    "input": "dang",
+    "cleaned": "dang"
+  },
+  {
+    "input": "dung",
+    "cleaned": "dung"
+  },
+  {
+    "input": "dăng",
+    "cleaned": "dăng"
+  },
+  {
+    "input": "danh",
+    "cleaned": "danh"
+  },
+  {
+    "input": "dunh",
+    "cleaned": "dunh"
+  },
+  {
+    "input": "dănh",
+    "cleaned": "dănh"
+  },
+  {
+    "input": "dach",
+    "cleaned": "dach"
+  },
+  {
+    "input": "duch",
+    "cleaned": "duch"
+  },
+  {
+    "input": "dăch",
+    "cleaned": "dăch"
+  },
+  {
+    "input": "dak",
+    "cleaned": "đắc"
+  },
+  {
+    "input": "duk",
+    "cleaned": "duk"
+  },
+  {
+    "input": "dăk",
+    "cleaned": "dăk"
+  },
+  {
+    "input": "hap",
+    "cleaned": "hap"
+  },
+  {
+    "input": "hup",
+    "cleaned": "hup"
+  },
+  {
+    "input": "hăp",
+    "cleaned": "hăp"
+  },
+  {
+    "input": "hat",
+    "cleaned": "hat"
+  },
+  {
+    "input": "hut",
+    "cleaned": "hút"
+  },
+  {
+    "input": "hăt",
+    "cleaned": "hăt"
+  },
+  {
+    "input": "hac",
+    "cleaned": "hac"
+  },
+  {
+    "input": "huc",
+    "cleaned": "huc"
+  },
+  {
+    "input": "hăc",
+    "cleaned": "hăc"
+  },
+  {
+    "input": "ham",
+    "cleaned": "ham"
+  },
+  {
+    "input": "hum",
+    "cleaned": "hum"
+  },
+  {
+    "input": "hăm",
+    "cleaned": "hăm"
+  },
+  {
+    "input": "han",
+    "cleaned": "han"
+  },
+  {
+    "input": "hun",
+    "cleaned": "hun"
+  },
+  {
+    "input": "hăn",
+    "cleaned": "hăn"
+  },
+  {
+    "input": "hang",
+    "cleaned": "hang"
+  },
+  {
+    "input": "hung",
+    "cleaned": "hung"
+  },
+  {
+    "input": "hăng",
+    "cleaned": "hăng"
+  },
+  {
+    "input": "hanh",
+    "cleaned": "hanh"
+  },
+  {
+    "input": "hunh",
+    "cleaned": "hunh"
+  },
+  {
+    "input": "hănh",
+    "cleaned": "hănh"
+  },
+  {
+    "input": "hach",
+    "cleaned": "hach"
+  },
+  {
+    "input": "huch",
+    "cleaned": "huch"
+  },
+  {
+    "input": "hăch",
+    "cleaned": "hăch"
+  },
+  {
+    "input": "hak",
+    "cleaned": "hak"
+  },
+  {
+    "input": "huk",
+    "cleaned": "huk"
+  },
+  {
+    "input": "hăk",
+    "cleaned": "hăk"
+  },
+  {
+    "input": "pap",
+    "cleaned": "pap"
+  },
+  {
+    "input": "pup",
+    "cleaned": "pup"
+  },
+  {
+    "input": "păp",
+    "cleaned": "păp"
+  },
+  {
+    "input": "pat",
+    "cleaned": "pat"
+  },
+  {
+    "input": "put",
+    "cleaned": "put"
+  },
+  {
+    "input": "păt",
+    "cleaned": "păt"
+  },
+  {
+    "input": "pac",
+    "cleaned": "pac"
+  },
+  {
+    "input": "puc",
+    "cleaned": "puc"
+  },
+  {
+    "input": "păc",
+    "cleaned": "păc"
+  },
+  {
+    "input": "pam",
+    "cleaned": "pam"
+  },
+  {
+    "input": "pum",
+    "cleaned": "pum"
+  },
+  {
+    "input": "păm",
+    "cleaned": "păm"
+  },
+  {
+    "input": "pan",
+    "cleaned": "pan"
+  },
+  {
+    "input": "pun",
+    "cleaned": "pun"
+  },
+  {
+    "input": "păn",
+    "cleaned": "păn"
+  },
+  {
+    "input": "pang",
+    "cleaned": "bang"
+  },
+  {
+    "input": "pung",
+    "cleaned": "pung"
+  },
+  {
+    "input": "păng",
+    "cleaned": "păng"
+  },
+  {
+    "input": "panh",
+    "cleaned": "panh"
+  },
+  {
+    "input": "punh",
+    "cleaned": "punh"
+  },
+  {
+    "input": "pănh",
+    "cleaned": "pănh"
+  },
+  {
+    "input": "pach",
+    "cleaned": "pach"
+  },
+  {
+    "input": "puch",
+    "cleaned": "puch"
+  },
+  {
+    "input": "păch",
+    "cleaned": "păch"
+  },
+  {
+    "input": "pak",
+    "cleaned": "pak"
+  },
+  {
+    "input": "puk",
+    "cleaned": "puk"
+  },
+  {
+    "input": "păk",
+    "cleaned": "păk"
+  },
+  {
+    "input": "quap",
+    "cleaned": "quap"
+  },
+  {
+    "input": "quup",
+    "cleaned": "quup"
+  },
+  {
+    "input": "quăp",
+    "cleaned": "quăp"
+  },
+  {
+    "input": "quat",
+    "cleaned": "quat"
+  },
+  {
+    "input": "quut",
+    "cleaned": "quut"
+  },
+  {
+    "input": "quăt",
+    "cleaned": "quăt"
+  },
+  {
+    "input": "quac",
+    "cleaned": "quac"
+  },
+  {
+    "input": "quuc",
+    "cleaned": "quuc"
+  },
+  {
+    "input": "quăc",
+    "cleaned": "quăc"
+  },
+  {
+    "input": "quam",
+    "cleaned": "quam"
+  },
+  {
+    "input": "quum",
+    "cleaned": "quum"
+  },
+  {
+    "input": "quăm",
+    "cleaned": "quăm"
+  },
+  {
+    "input": "quan",
+    "cleaned": "quan"
+  },
+  {
+    "input": "quun",
+    "cleaned": "quun"
+  },
+  {
+    "input": "quăn",
+    "cleaned": "quăn"
+  },
+  {
+    "input": "quung",
+    "cleaned": "quung"
+  },
+  {
+    "input": "quăng",
+    "cleaned": "quăng"
+  },
+  {
+    "input": "quanh",
+    "cleaned": "quanh"
+  },
+  {
+    "input": "quunh",
+    "cleaned": "quunh"
+  },
+  {
+    "input": "quănh",
+    "cleaned": "quănh"
+  },
+  {
+    "input": "quach",
+    "cleaned": "quach"
+  },
+  {
+    "input": "quuch",
+    "cleaned": "quuch"
+  },
+  {
+    "input": "quăch",
+    "cleaned": "quăch"
+  },
+  {
+    "input": "quak",
+    "cleaned": "quak"
+  },
+  {
+    "input": "quuk",
+    "cleaned": "quuk"
+  },
+  {
+    "input": "quăk",
+    "cleaned": "quăk"
+  },
+  {
+    "input": "giap",
+    "cleaned": "giap"
+  },
+  {
+    "input": "giup",
+    "cleaned": "giup"
+  },
+  {
+    "input": "giăp",
+    "cleaned": "giăp"
+  },
+  {
+    "input": "giat",
+    "cleaned": "giat"
+  },
+  {
+    "input": "giut",
+    "cleaned": "giut"
+  },
+  {
+    "input": "giăt",
+    "cleaned": "giăt"
+  },
+  {
+    "input": "giac",
+    "cleaned": "giac"
+  },
+  {
+    "input": "giuc",
+    "cleaned": "giuc"
+  },
+  {
+    "input": "giăc",
+    "cleaned": "giăc"
+  },
+  {
+    "input": "giam",
+    "cleaned": "giam"
+  },
+  {
+    "input": "gium",
+    "cleaned": "gium"
+  },
+  {
+    "input": "giăm",
+    "cleaned": "giăm"
+  },
+  {
+    "input": "gian",
+    "cleaned": "gian"
+  },
+  {
+    "input": "giun",
+    "cleaned": "giun"
+  },
+  {
+    "input": "giăn",
+    "cleaned": "giăn"
+  },
+  {
+    "input": "giang",
+    "cleaned": "giang"
+  },
+  {
+    "input": "giung",
+    "cleaned": "giung"
+  },
+  {
+    "input": "giăng",
+    "cleaned": "giăng"
+  },
+  {
+    "input": "gianh",
+    "cleaned": "gianh"
+  },
+  {
+    "input": "giunh",
+    "cleaned": "giunh"
+  },
+  {
+    "input": "giănh",
+    "cleaned": "giănh"
+  },
+  {
+    "input": "giach",
+    "cleaned": "giach"
+  },
+  {
+    "input": "giuch",
+    "cleaned": "giuch"
+  },
+  {
+    "input": "giăch",
+    "cleaned": "giăch"
+  },
+  {
+    "input": "giak",
+    "cleaned": "giak"
+  },
+  {
+    "input": "giuk",
+    "cleaned": "giuk"
+  },
+  {
+    "input": "giăk",
+    "cleaned": "giăk"
+  },
+  {
+    "input": "trap",
+    "cleaned": "trap"
+  },
+  {
+    "input": "trup",
+    "cleaned": "trup"
+  },
+  {
+    "input": "trăp",
+    "cleaned": "trăp"
+  },
+  {
+    "input": "trat",
+    "cleaned": "trat"
+  },
+  {
+    "input": "trut",
+    "cleaned": "trut"
+  },
+  {
+    "input": "trăt",
+    "cleaned": "trăt"
+  },
+  {
+    "input": "trac",
+    "cleaned": "trac"
+  },
+  {
+    "input": "truc",
+    "cleaned": "truc"
+  },
+  {
+    "input": "trăc",
+    "cleaned": "trăc"
+  },
+  {
+    "input": "tram",
+    "cleaned": "tram"
+  },
+  {
+    "input": "trum",
+    "cleaned": "trum"
+  },
+  {
+    "input": "trăm",
+    "cleaned": "trăm"
+  },
+  {
+    "input": "tran",
+    "cleaned": "tran"
+  },
+  {
+    "input": "trun",
+    "cleaned": "trun"
+  },
+  {
+    "input": "trăn",
+    "cleaned": "trăn"
+  },
+  {
+    "input": "trang",
+    "cleaned": "trang"
+  },
+  {
+    "input": "trung",
+    "cleaned": "trung"
+  },
+  {
+    "input": "trăng",
+    "cleaned": "trăng"
+  },
+  {
+    "input": "tranh",
+    "cleaned": "tranh"
+  },
+  {
+    "input": "trunh",
+    "cleaned": "trunh"
+  },
+  {
+    "input": "trănh",
+    "cleaned": "trănh"
+  },
+  {
+    "input": "trach",
+    "cleaned": "trach"
+  },
+  {
+    "input": "truch",
+    "cleaned": "truch"
+  },
+  {
+    "input": "trăch",
+    "cleaned": "trăch"
+  },
+  {
+    "input": "trak",
+    "cleaned": "trak"
+  },
+  {
+    "input": "truk",
+    "cleaned": "truk"
+  },
+  {
+    "input": "trăk",
+    "cleaned": "trăk"
+  },
+  {
+    "input": "kap",
+    "cleaned": "kap"
+  },
+  {
+    "input": "kup",
+    "cleaned": "kup"
+  },
+  {
+    "input": "kăp",
+    "cleaned": "kăp"
+  },
+  {
+    "input": "kat",
+    "cleaned": "kat"
+  },
+  {
+    "input": "kut",
+    "cleaned": "cút"
+  },
+  {
+    "input": "kăt",
+    "cleaned": "kăt"
+  },
+  {
+    "input": "kac",
+    "cleaned": "kac"
+  },
+  {
+    "input": "kuc",
+    "cleaned": "kuc"
+  },
+  {
+    "input": "kăc",
+    "cleaned": "kăc"
+  },
+  {
+    "input": "kam",
+    "cleaned": "kam"
+  },
+  {
+    "input": "kum",
+    "cleaned": "kum"
+  },
+  {
+    "input": "kăm",
+    "cleaned": "kăm"
+  },
+  {
+    "input": "kan",
+    "cleaned": "kan"
+  },
+  {
+    "input": "kun",
+    "cleaned": "kun"
+  },
+  {
+    "input": "kăn",
+    "cleaned": "khăn"
+  },
+  {
+    "input": "kang",
+    "cleaned": "kang"
+  },
+  {
+    "input": "kung",
+    "cleaned": "kung"
+  },
+  {
+    "input": "kăng",
+    "cleaned": "kăng"
+  },
+  {
+    "input": "kanh",
+    "cleaned": "kanh"
+  },
+  {
+    "input": "kunh",
+    "cleaned": "kunh"
+  },
+  {
+    "input": "kănh",
+    "cleaned": "kănh"
+  },
+  {
+    "input": "kach",
+    "cleaned": "kach"
+  },
+  {
+    "input": "kuch",
+    "cleaned": "kuch"
+  },
+  {
+    "input": "kăch",
+    "cleaned": "kăch"
+  },
+  {
+    "input": "kak",
+    "cleaned": "kak"
+  },
+  {
+    "input": "kuk",
+    "cleaned": "kuk"
+  },
+  {
+    "input": "kăk",
+    "cleaned": "kăk"
+  },
+  {
+    "input": "cap",
+    "cleaned": "cap"
+  },
+  {
+    "input": "cup",
+    "cleaned": "cup"
+  },
+  {
+    "input": "căp",
+    "cleaned": "căp"
+  },
+  {
+    "input": "cat",
+    "cleaned": "cat"
+  },
+  {
+    "input": "cut",
+    "cleaned": "cut"
+  },
+  {
+    "input": "căt",
+    "cleaned": "căt"
+  },
+  {
+    "input": "cac",
+    "cleaned": "cac"
+  },
+  {
+    "input": "cuc",
+    "cleaned": "cuc"
+  },
+  {
+    "input": "căc",
+    "cleaned": "căc"
+  },
+  {
+    "input": "cam",
+    "cleaned": "cam"
+  },
+  {
+    "input": "cum",
+    "cleaned": "cum"
+  },
+  {
+    "input": "căm",
+    "cleaned": "căm"
+  },
+  {
+    "input": "can",
+    "cleaned": "can"
+  },
+  {
+    "input": "cun",
+    "cleaned": "cun"
+  },
+  {
+    "input": "căn",
+    "cleaned": "căn"
+  },
+  {
+    "input": "cang",
+    "cleaned": "cang"
+  },
+  {
+    "input": "cung",
+    "cleaned": "cung"
+  },
+  {
+    "input": "căng",
+    "cleaned": "căng"
+  },
+  {
+    "input": "canh",
+    "cleaned": "canh"
+  },
+  {
+    "input": "cunh",
+    "cleaned": "cunh"
+  },
+  {
+    "input": "cănh",
+    "cleaned": "cănh"
+  },
+  {
+    "input": "cach",
+    "cleaned": "cach"
+  },
+  {
+    "input": "cuch",
+    "cleaned": "cuch"
+  },
+  {
+    "input": "căch",
+    "cleaned": "căch"
+  },
+  {
+    "input": "cak",
+    "cleaned": "cách"
+  },
+  {
+    "input": "cuk",
+    "cleaned": "cuk"
+  },
+  {
+    "input": "căk",
+    "cleaned": "căk"
+  },
+  {
+    "input": "ghap",
+    "cleaned": "ghap"
+  },
+  {
+    "input": "ghup",
+    "cleaned": "ghup"
+  },
+  {
+    "input": "ghăp",
+    "cleaned": "ghăp"
+  },
+  {
+    "input": "ghat",
+    "cleaned": "ghat"
+  },
+  {
+    "input": "ghut",
+    "cleaned": "ghut"
+  },
+  {
+    "input": "ghăt",
+    "cleaned": "ghăt"
+  },
+  {
+    "input": "ghac",
+    "cleaned": "ghac"
+  },
+  {
+    "input": "ghuc",
+    "cleaned": "ghuc"
+  },
+  {
+    "input": "ghăc",
+    "cleaned": "ghăc"
+  },
+  {
+    "input": "gham",
+    "cleaned": "gham"
+  },
+  {
+    "input": "ghum",
+    "cleaned": "ghum"
+  },
+  {
+    "input": "ghăm",
+    "cleaned": "ghăm"
+  },
+  {
+    "input": "ghan",
+    "cleaned": "ghan"
+  },
+  {
+    "input": "ghun",
+    "cleaned": "ghun"
+  },
+  {
+    "input": "ghăn",
+    "cleaned": "ghăn"
+  },
+  {
+    "input": "ghang",
+    "cleaned": "ghang"
+  },
+  {
+    "input": "ghung",
+    "cleaned": "ghung"
+  },
+  {
+    "input": "ghăng",
+    "cleaned": "ghăng"
+  },
+  {
+    "input": "ghanh",
+    "cleaned": "ghanh"
+  },
+  {
+    "input": "ghunh",
+    "cleaned": "ghunh"
+  },
+  {
+    "input": "ghănh",
+    "cleaned": "ghănh"
+  },
+  {
+    "input": "ghach",
+    "cleaned": "ghach"
+  },
+  {
+    "input": "ghuch",
+    "cleaned": "ghuch"
+  },
+  {
+    "input": "ghăch",
+    "cleaned": "ghăch"
+  },
+  {
+    "input": "ghak",
+    "cleaned": "ghak"
+  },
+  {
+    "input": "ghuk",
+    "cleaned": "ghuk"
+  },
+  {
+    "input": "ghăk",
+    "cleaned": "ghăk"
+  },
+  {
+    "input": "rap",
+    "cleaned": "rap"
+  },
+  {
+    "input": "rup",
+    "cleaned": "rup"
+  },
+  {
+    "input": "răp",
+    "cleaned": "răp"
+  },
+  {
+    "input": "rat",
+    "cleaned": "rat"
+  },
+  {
+    "input": "rut",
+    "cleaned": "rut"
+  },
+  {
+    "input": "răt",
+    "cleaned": "răt"
+  },
+  {
+    "input": "rac",
+    "cleaned": "rac"
+  },
+  {
+    "input": "ruc",
+    "cleaned": "ruc"
+  },
+  {
+    "input": "răc",
+    "cleaned": "răc"
+  },
+  {
+    "input": "ram",
+    "cleaned": "ram"
+  },
+  {
+    "input": "rum",
+    "cleaned": "rum"
+  },
+  {
+    "input": "răm",
+    "cleaned": "răm"
+  },
+  {
+    "input": "ran",
+    "cleaned": "ran"
+  },
+  {
+    "input": "run",
+    "cleaned": "run"
+  },
+  {
+    "input": "răn",
+    "cleaned": "răn"
+  },
+  {
+    "input": "rang",
+    "cleaned": "rang"
+  },
+  {
+    "input": "rung",
+    "cleaned": "rung"
+  },
+  {
+    "input": "răng",
+    "cleaned": "răng"
+  },
+  {
+    "input": "ranh",
+    "cleaned": "ranh"
+  },
+  {
+    "input": "runh",
+    "cleaned": "runh"
+  },
+  {
+    "input": "rănh",
+    "cleaned": "rănh"
+  },
+  {
+    "input": "rach",
+    "cleaned": "rach"
+  },
+  {
+    "input": "ruch",
+    "cleaned": "ruch"
+  },
+  {
+    "input": "răch",
+    "cleaned": "răch"
+  },
+  {
+    "input": "rak",
+    "cleaned": "rak"
+  },
+  {
+    "input": "ruk",
+    "cleaned": "ruk"
+  },
+  {
+    "input": "răk",
+    "cleaned": "răk"
+  },
+  {
+    "input": "sap",
+    "cleaned": "sap"
+  },
+  {
+    "input": "sup",
+    "cleaned": "sup"
+  },
+  {
+    "input": "săp",
+    "cleaned": "săp"
+  },
+  {
+    "input": "sat",
+    "cleaned": "sat"
+  },
+  {
+    "input": "sut",
+    "cleaned": "sut"
+  },
+  {
+    "input": "săt",
+    "cleaned": "săt"
+  },
+  {
+    "input": "sac",
+    "cleaned": "sac"
+  },
+  {
+    "input": "suc",
+    "cleaned": "suc"
+  },
+  {
+    "input": "săc",
+    "cleaned": "săc"
+  },
+  {
+    "input": "sam",
+    "cleaned": "sam"
+  },
+  {
+    "input": "sum",
+    "cleaned": "sum"
+  },
+  {
+    "input": "săm",
+    "cleaned": "săm"
+  },
+  {
+    "input": "san",
+    "cleaned": "san"
+  },
+  {
+    "input": "sun",
+    "cleaned": "sun"
+  },
+  {
+    "input": "săn",
+    "cleaned": "săn"
+  },
+  {
+    "input": "sang",
+    "cleaned": "sang"
+  },
+  {
+    "input": "sung",
+    "cleaned": "sung"
+  },
+  {
+    "input": "săng",
+    "cleaned": "săng"
+  },
+  {
+    "input": "sanh",
+    "cleaned": "sanh"
+  },
+  {
+    "input": "sunh",
+    "cleaned": "sunh"
+  },
+  {
+    "input": "sănh",
+    "cleaned": "sănh"
+  },
+  {
+    "input": "sach",
+    "cleaned": "sach"
+  },
+  {
+    "input": "such",
+    "cleaned": "such"
+  },
+  {
+    "input": "săch",
+    "cleaned": "săch"
+  },
+  {
+    "input": "sak",
+    "cleaned": "sak"
+  },
+  {
+    "input": "suk",
+    "cleaned": "suk"
+  },
+  {
+    "input": "săk",
+    "cleaned": "săk"
+  },
+  {
+    "input": "fap",
+    "cleaned": "fap"
+  },
+  {
+    "input": "fup",
+    "cleaned": "fup"
+  },
+  {
+    "input": "făp",
+    "cleaned": "făp"
+  },
+  {
+    "input": "fat",
+    "cleaned": "fat"
+  },
+  {
+    "input": "fut",
+    "cleaned": "fut"
+  },
+  {
+    "input": "făt",
+    "cleaned": "făt"
+  },
+  {
+    "input": "fac",
+    "cleaned": "fac"
+  },
+  {
+    "input": "fuc",
+    "cleaned": "fuc"
+  },
+  {
+    "input": "făc",
+    "cleaned": "făc"
+  },
+  {
+    "input": "fam",
+    "cleaned": "fam"
+  },
+  {
+    "input": "fum",
+    "cleaned": "fum"
+  },
+  {
+    "input": "făm",
+    "cleaned": "făm"
+  },
+  {
+    "input": "fan",
+    "cleaned": "fan"
+  },
+  {
+    "input": "fun",
+    "cleaned": "fun"
+  },
+  {
+    "input": "făn",
+    "cleaned": "făn"
+  },
+  {
+    "input": "fang",
+    "cleaned": "fang"
+  },
+  {
+    "input": "fung",
+    "cleaned": "fung"
+  },
+  {
+    "input": "făng",
+    "cleaned": "făng"
+  },
+  {
+    "input": "fanh",
+    "cleaned": "fanh"
+  },
+  {
+    "input": "funh",
+    "cleaned": "funh"
+  },
+  {
+    "input": "fănh",
+    "cleaned": "fănh"
+  },
+  {
+    "input": "fach",
+    "cleaned": "fach"
+  },
+  {
+    "input": "fuch",
+    "cleaned": "fuch"
+  },
+  {
+    "input": "făch",
+    "cleaned": "făch"
+  },
+  {
+    "input": "fak",
+    "cleaned": "fak"
+  },
+  {
+    "input": "fuk",
+    "cleaned": "fuk"
+  },
+  {
+    "input": "făk",
+    "cleaned": "făk"
+  },
+  {
+    "input": "jap",
+    "cleaned": "jap"
+  },
+  {
+    "input": "jup",
+    "cleaned": "jup"
+  },
+  {
+    "input": "jăp",
+    "cleaned": "jăp"
+  },
+  {
+    "input": "jat",
+    "cleaned": "jat"
+  },
+  {
+    "input": "jut",
+    "cleaned": "jut"
+  },
+  {
+    "input": "jăt",
+    "cleaned": "jăt"
+  },
+  {
+    "input": "jac",
+    "cleaned": "jac"
+  },
+  {
+    "input": "juc",
+    "cleaned": "juc"
+  },
+  {
+    "input": "jăc",
+    "cleaned": "jăc"
+  },
+  {
+    "input": "jam",
+    "cleaned": "jam"
+  },
+  {
+    "input": "jum",
+    "cleaned": "jum"
+  },
+  {
+    "input": "jăm",
+    "cleaned": "jăm"
+  },
+  {
+    "input": "jan",
+    "cleaned": "gian"
+  },
+  {
+    "input": "jun",
+    "cleaned": "jun"
+  },
+  {
+    "input": "jăn",
+    "cleaned": "jăn"
+  },
+  {
+    "input": "jang",
+    "cleaned": "jang"
+  },
+  {
+    "input": "jung",
+    "cleaned": "jung"
+  },
+  {
+    "input": "jăng",
+    "cleaned": "jăng"
+  },
+  {
+    "input": "janh",
+    "cleaned": "janh"
+  },
+  {
+    "input": "junh",
+    "cleaned": "junh"
+  },
+  {
+    "input": "jănh",
+    "cleaned": "jănh"
+  },
+  {
+    "input": "jach",
+    "cleaned": "jach"
+  },
+  {
+    "input": "juch",
+    "cleaned": "juch"
+  },
+  {
+    "input": "jăch",
+    "cleaned": "jăch"
+  },
+  {
+    "input": "jak",
+    "cleaned": "jak"
+  },
+  {
+    "input": "juk",
+    "cleaned": "juk"
+  },
+  {
+    "input": "jăk",
+    "cleaned": "jăk"
+  },
+  {
+    "input": "wap",
+    "cleaned": "wap"
+  },
+  {
+    "input": "wup",
+    "cleaned": "wup"
+  },
+  {
+    "input": "wăp",
+    "cleaned": "wăp"
+  },
+  {
+    "input": "wat",
+    "cleaned": "wat"
+  },
+  {
+    "input": "wut",
+    "cleaned": "wut"
+  },
+  {
+    "input": "wăt",
+    "cleaned": "wăt"
+  },
+  {
+    "input": "wac",
+    "cleaned": "wac"
+  },
+  {
+    "input": "wuc",
+    "cleaned": "wuc"
+  },
+  {
+    "input": "wăc",
+    "cleaned": "wăc"
+  },
+  {
+    "input": "wam",
+    "cleaned": "wam"
+  },
+  {
+    "input": "wum",
+    "cleaned": "wum"
+  },
+  {
+    "input": "wăm",
+    "cleaned": "wăm"
+  },
+  {
+    "input": "wan",
+    "cleaned": "wan"
+  },
+  {
+    "input": "wun",
+    "cleaned": "wun"
+  },
+  {
+    "input": "wăn",
+    "cleaned": "wăn"
+  },
+  {
+    "input": "wang",
+    "cleaned": "wang"
+  },
+  {
+    "input": "wung",
+    "cleaned": "wung"
+  },
+  {
+    "input": "wăng",
+    "cleaned": "wăng"
+  },
+  {
+    "input": "wanh",
+    "cleaned": "wanh"
+  },
+  {
+    "input": "wunh",
+    "cleaned": "wunh"
+  },
+  {
+    "input": "wănh",
+    "cleaned": "wănh"
+  },
+  {
+    "input": "wach",
+    "cleaned": "wach"
+  },
+  {
+    "input": "wuch",
+    "cleaned": "wuch"
+  },
+  {
+    "input": "wăch",
+    "cleaned": "wăch"
+  },
+  {
+    "input": "wak",
+    "cleaned": "wak"
+  },
+  {
+    "input": "wuk",
+    "cleaned": "wuk"
+  },
+  {
+    "input": "wăk",
+    "cleaned": "wăk"
+  },
+  {
+    "input": "zap",
+    "cleaned": "zap"
+  },
+  {
+    "input": "zup",
+    "cleaned": "zup"
+  },
+  {
+    "input": "zăp",
+    "cleaned": "zăp"
+  },
+  {
+    "input": "zat",
+    "cleaned": "zat"
+  },
+  {
+    "input": "zut",
+    "cleaned": "zut"
+  },
+  {
+    "input": "zăt",
+    "cleaned": "zăt"
+  },
+  {
+    "input": "zac",
+    "cleaned": "zac"
+  },
+  {
+    "input": "zuc",
+    "cleaned": "zuc"
+  },
+  {
+    "input": "zăc",
+    "cleaned": "zăc"
+  },
+  {
+    "input": "zam",
+    "cleaned": "zam"
+  },
+  {
+    "input": "zum",
+    "cleaned": "zum"
+  },
+  {
+    "input": "zăm",
+    "cleaned": "zăm"
+  },
+  {
+    "input": "zan",
+    "cleaned": "zan"
+  },
+  {
+    "input": "zun",
+    "cleaned": "zun"
+  },
+  {
+    "input": "zăn",
+    "cleaned": "zăn"
+  },
+  {
+    "input": "zang",
+    "cleaned": "zang"
+  },
+  {
+    "input": "zung",
+    "cleaned": "zung"
+  },
+  {
+    "input": "zăng",
+    "cleaned": "zăng"
+  },
+  {
+    "input": "zanh",
+    "cleaned": "gianh"
+  },
+  {
+    "input": "zunh",
+    "cleaned": "zunh"
+  },
+  {
+    "input": "zănh",
+    "cleaned": "zănh"
+  },
+  {
+    "input": "zach",
+    "cleaned": "zach"
+  },
+  {
+    "input": "zuch",
+    "cleaned": "zuch"
+  },
+  {
+    "input": "zăch",
+    "cleaned": "zăch"
+  },
+  {
+    "input": "zak",
+    "cleaned": "zak"
+  },
+  {
+    "input": "zuk",
+    "cleaned": "zuk"
+  },
+  {
+    "input": "zăk",
+    "cleaned": "zăk"
+  },
+  {
+    "input": "má",
+    "cleaned": "má"
+  },
+  {
+    "input": "mà",
+    "cleaned": "mà"
+  },
+  {
+    "input": "mả",
+    "cleaned": "mả"
+  },
+  {
+    "input": "mã",
+    "cleaned": "mã"
+  },
+  {
+    "input": "mạ",
+    "cleaned": "mạ"
+  },
+  {
+    "input": "mấ",
+    "cleaned": "mấ"
+  },
+  {
+    "input": "mầ",
+    "cleaned": "mầ"
+  },
+  {
+    "input": "mẩ",
+    "cleaned": "mẩ"
+  },
+  {
+    "input": "mẫ",
+    "cleaned": "mẫ"
+  },
+  {
+    "input": "mậ",
+    "cleaned": "mậ"
+  },
+  {
+    "input": "mắ",
+    "cleaned": "mắ"
+  },
+  {
+    "input": "mằ",
+    "cleaned": "mằ"
+  },
+  {
+    "input": "mẳ",
+    "cleaned": "mẳ"
+  },
+  {
+    "input": "mẵ",
+    "cleaned": "mẵ"
+  },
+  {
+    "input": "mặ",
+    "cleaned": "mặ"
+  },
+  {
+    "input": "mé",
+    "cleaned": "mé"
+  },
+  {
+    "input": "mè",
+    "cleaned": "mè"
+  },
+  {
+    "input": "mẻ",
+    "cleaned": "mẻ"
+  },
+  {
+    "input": "mẽ",
+    "cleaned": "mẽ"
+  },
+  {
+    "input": "mẹ",
+    "cleaned": "mẹ"
+  },
+  {
+    "input": "mế",
+    "cleaned": "mế"
+  },
+  {
+    "input": "mề",
+    "cleaned": "mề"
+  },
+  {
+    "input": "mể",
+    "cleaned": "mể"
+  },
+  {
+    "input": "mễ",
+    "cleaned": "mễ"
+  },
+  {
+    "input": "mệ",
+    "cleaned": "mệ"
+  },
+  {
+    "input": "mí",
+    "cleaned": "mí"
+  },
+  {
+    "input": "mì",
+    "cleaned": "mì"
+  },
+  {
+    "input": "mỉ",
+    "cleaned": "mỉ"
+  },
+  {
+    "input": "mĩ",
+    "cleaned": "mĩ"
+  },
+  {
+    "input": "mị",
+    "cleaned": "mị"
+  },
+  {
+    "input": "mó",
+    "cleaned": "mó"
+  },
+  {
+    "input": "mò",
+    "cleaned": "mò"
+  },
+  {
+    "input": "mỏ",
+    "cleaned": "mỏ"
+  },
+  {
+    "input": "mõ",
+    "cleaned": "mõ"
+  },
+  {
+    "input": "mọ",
+    "cleaned": "mọ"
+  },
+  {
+    "input": "mố",
+    "cleaned": "mố"
+  },
+  {
+    "input": "mồ",
+    "cleaned": "mồ"
+  },
+  {
+    "input": "mổ",
+    "cleaned": "mổ"
+  },
+  {
+    "input": "mỗ",
+    "cleaned": "mỗ"
+  },
+  {
+    "input": "mộ",
+    "cleaned": "mộ"
+  },
+  {
+    "input": "mớ",
+    "cleaned": "mớ"
+  },
+  {
+    "input": "mờ",
+    "cleaned": "mờ"
+  },
+  {
+    "input": "mở",
+    "cleaned": "mở"
+  },
+  {
+    "input": "mỡ",
+    "cleaned": "mỡ"
+  },
+  {
+    "input": "mợ",
+    "cleaned": "mợ"
+  },
+  {
+    "input": "mú",
+    "cleaned": "mú"
+  },
+  {
+    "input": "mù",
+    "cleaned": "mù"
+  },
+  {
+    "input": "mủ",
+    "cleaned": "mủ"
+  },
+  {
+    "input": "mũ",
+    "cleaned": "mũ"
+  },
+  {
+    "input": "mụ",
+    "cleaned": "mụ"
+  },
+  {
+    "input": "mứ",
+    "cleaned": "mứ"
+  },
+  {
+    "input": "mừ",
+    "cleaned": "mừ"
+  },
+  {
+    "input": "mử",
+    "cleaned": "mử"
+  },
+  {
+    "input": "mữ",
+    "cleaned": "mữ"
+  },
+  {
+    "input": "mự",
+    "cleaned": "mự"
+  },
+  {
+    "input": "mý",
+    "cleaned": "mý"
+  },
+  {
+    "input": "mỳ",
+    "cleaned": "mỳ"
+  },
+  {
+    "input": "mỷ",
+    "cleaned": "mỷ"
+  },
+  {
+    "input": "mỹ",
+    "cleaned": "mỹ"
+  },
+  {
+    "input": "mỵ",
+    "cleaned": "mỵ"
+  },
+  {
+    "input": "gi",
+    "cleaned": "gi"
+  },
+  {
+    "input": "gin",
+    "cleaned": "gin"
+  },
+  {
+    "input": "gí",
+    "cleaned": "gí"
+  },
+  {
+    "input": "gín",
+    "cleaned": "gín"
+  },
+  {
+    "input": "gì",
+    "cleaned": "gì"
+  },
+  {
+    "input": "gìn",
+    "cleaned": "gìn"
+  },
+  {
+    "input": "gĩ",
+    "cleaned": "gĩ"
+  },
+  {
+    "input": "gĩn",
+    "cleaned": "gĩn"
+  },
+  {
+    "input": "gị",
+    "cleaned": "gị"
+  },
+  {
+    "input": "gịn",
+    "cleaned": "gịn"
+  },
+  {
+    "input": "quy",
+    "cleaned": "quy"
+  },
+  {
+    "input": "quyn",
+    "cleaned": "quyn"
+  },
+  {
+    "input": "qúy",
+    "cleaned": "qúy"
+  },
+  {
+    "input": "qúyn",
+    "cleaned": "qúyn"
+  },
+  {
+    "input": "qùy",
+    "cleaned": "qùy"
+  },
+  {
+    "input": "qùyn",
+    "cleaned": "qùyn"
+  },
+  {
+    "input": "qủy",
+    "cleaned": "qủy"
+  },
+  {
+    "input": "qủyn",
+    "cleaned": "qủyn"
+  },
+  {
+    "input": "qũy",
+    "cleaned": "qũy"
+  },
+  {
+    "input": "qũyn",
+    "cleaned": "qũyn"
+  },
+  {
+    "input": "qụy",
+    "cleaned": "qụy"
+  },
+  {
+    "input": "qụyn",
+    "cleaned": "qụyn"
+  },
+  {
+    "input": "5p",
+    "cleaned": "năm phút"
+  },
+  {
+    "input": "5s",
+    "cleaned": "năm giây"
+  },
+  {
+    "input": "5TB",
+    "cleaned": "năm tê ra bai"
+  },
+  {
+    "input": "5GB",
+    "cleaned": "năm gi ga bai"
+  },
+  {
+    "input": "5MB",
+    "cleaned": "năm mê ga bai"
+  },
+  {
+    "input": "5KB",
+    "cleaned": "năm ki lô bai"
+  },
+  {
+    "input": "5Kb",
+    "cleaned": "năm ki lô bai"
+  },
+  {
+    "input": "5b",
+    "cleaned": "năm bai"
+  },
+  {
+    "input": "5GHz",
+    "cleaned": "năm gi ga héc"
+  },
+  {
+    "input": "5MHz",
+    "cleaned": "năm mê ga héc"
+  },
+  {
+    "input": "5mHz",
+    "cleaned": "năm mi li héc"
+  },
+  {
+    "input": "5kHz",
+    "cleaned": "năm ki lô héc"
+  },
+  {
+    "input": "5nHz",
+    "cleaned": "năm na nô héc"
+  },
+  {
+    "input": "5hz",
+    "cleaned": "năm héc"
+  },
+  {
+    "input": "5Hz",
+    "cleaned": "năm héc"
+  },
+  {
+    "input": "5km2",
+    "cleaned": "năm ki lô mét vuông"
+  },
+  {
+    "input": "5m3",
+    "cleaned": "năm mét khối"
+  },
+  {
+    "input": "5km3",
+    "cleaned": "năm ki lô mét khối"
+  },
+  {
+    "input": "5nm",
+    "cleaned": "năm na nô mét"
+  },
+  {
+    "input": "5mm",
+    "cleaned": "năm mi li mét"
+  },
+  {
+    "input": "5cm",
+    "cleaned": "năm xen ti mét"
+  },
+  {
+    "input": "5dm",
+    "cleaned": "năm đề xi mét"
+  },
+  {
+    "input": "5dam",
+    "cleaned": "năm đề ca mét"
+  },
+  {
+    "input": "5hm",
+    "cleaned": "năm héc tô mét"
+  },
+  {
+    "input": "5kg",
+    "cleaned": "năm ki lô gam"
+  },
+  {
+    "input": "5hg",
+    "cleaned": "năm héc tô gam"
+  },
+  {
+    "input": "5dag",
+    "cleaned": "năm đề ca gam"
+  },
+  {
+    "input": "5mg",
+    "cleaned": "năm mi li gam"
+  },
+  {
+    "input": "5ml",
+    "cleaned": "năm mi li lít"
+  },
+  {
+    "input": "5l",
+    "cleaned": "năm lít"
+  },
+  {
+    "input": "5L",
+    "cleaned": "năm lít"
+  },
+  {
+    "input": "5g",
+    "cleaned": "năm gam"
+  },
+  {
+    "input": "5m",
+    "cleaned": "năm mét"
+  },
+  {
+    "input": "5in",
+    "cleaned": "năm inch"
+  },
+  {
+    "input": "5h",
+    "cleaned": "năm giờ"
+  },
+  {
+    "input": "5ha",
+    "cleaned": "năm héc ta"
+  },
+  {
+    "input": "chữ c",
+    "cleaned": "chữ xê"
+  },
+  {
+    "input": "chữ d",
+    "cleaned": "chữ dê"
+  },
+  {
+    "input": "chữ đ",
+    "cleaned": "chữ đồng"
+  },
+  {
+    "input": "chữ f",
+    "cleaned": "chữ ép"
+  },
+  {
+    "input": "chữ g",
+    "cleaned": "chữ gờ"
+  },
+  {
+    "input": "chữ h",
+    "cleaned": "chữ hát"
+  },
+  {
+    "input": "chữ i",
+    "cleaned": "chữ ai"
+  },
+  {
+    "input": "chữ j",
+    "cleaned": "chữ chây"
+  },
+  {
+    "input": "chữ k",
+    "cleaned": "chữ không"
+  },
+  {
+    "input": "chữ l",
+    "cleaned": "chữ lờ"
+  },
+  {
+    "input": "chữ m",
+    "cleaned": "chữ em mờ"
+  },
+  {
+    "input": "chữ n",
+    "cleaned": "chữ en nờ"
+  },
+  {
+    "input": "chữ o",
+    "cleaned": "chữ ô"
+  },
+  {
+    "input": "chữ p",
+    "cleaned": "chữ pê"
+  },
+  {
+    "input": "chữ q",
+    "cleaned": "chữ kiu"
+  },
+  {
+    "input": "chữ r",
+    "cleaned": "chữ rờ"
+  },
+  {
+    "input": "chữ s",
+    "cleaned": "chữ ét"
+  },
+  {
+    "input": "chữ t",
+    "cleaned": "chữ ti"
+  },
+  {
+    "input": "chữ v",
+    "cleaned": "chữ vi"
+  },
+  {
+    "input": "chữ w",
+    "cleaned": "chữ vê kép"
+  },
+  {
+    "input": "chữ x",
+    "cleaned": "chữ ít"
+  },
+  {
+    "input": "chữ z",
+    "cleaned": "chữ dét"
+  }
+]

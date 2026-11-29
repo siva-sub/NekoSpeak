@@ -1,0 +1,114 @@
+[
+  {
+    "word": "hello",
+    "tag": "NN",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "həlˈO"
+  },
+  {
+    "word": "world",
+    "tag": "NN",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "wˈɜɹld"
+  },
+  {
+    "word": "the",
+    "tag": "DT",
+    "future_vowel": true,
+    "future_to": false,
+    "expected": "ði"
+  },
+  {
+    "word": "the",
+    "tag": "DT",
+    "future_vowel": false,
+    "future_to": false,
+    "expected": "ðə"
+  },
+  {
+    "word": "to",
+    "tag": "TO",
+    "future_vowel": true,
+    "future_to": false,
+    "expected": "tʊ"
+  },
+  {
+    "word": "to",
+    "tag": "TO",
+    "future_vowel": false,
+    "future_to": false,
+    "expected": "tə"
+  },
+  {
+    "word": "in",
+    "tag": "IN",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "ˈɪn"
+  },
+  {
+    "word": "used",
+    "tag": "VBD",
+    "future_vowel": false,
+    "future_to": true,
+    "expected": "jˈust"
+  },
+  {
+    "word": "used",
+    "tag": "VBD",
+    "future_vowel": false,
+    "future_to": false,
+    "expected": "jˈuzd"
+  },
+  {
+    "word": "a",
+    "tag": "DT",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "ɐ"
+  },
+  {
+    "word": "A",
+    "tag": "NNP",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "ˈA"
+  },
+  {
+    "word": "am",
+    "tag": "VBP",
+    "future_vowel": false,
+    "future_to": false,
+    "expected": "ɐm"
+  },
+  {
+    "word": "an",
+    "tag": "DT",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "ɐn"
+  },
+  {
+    "word": "by",
+    "tag": "RB",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "bˈI"
+  },
+  {
+    "word": "%",
+    "tag": "SYM",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "pəɹsˈɛnt"
+  },
+  {
+    "word": "vs",
+    "tag": "IN",
+    "future_vowel": null,
+    "future_to": false,
+    "expected": "vˈɜɹsəs"
+  }
+]

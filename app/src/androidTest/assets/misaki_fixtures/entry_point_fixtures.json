@@ -1,0 +1,35 @@
+{
+  "source": "misaki@fba1236595f2d2bf21d414ba6e57d25256afada3; EspeakG2P and ZHG2P(version=None)",
+  "cases": [
+    {
+      "language": "hi",
+      "text": "नमस्ते",
+      "phonemes": "nəmˈʌsteː"
+    },
+    {
+      "language": "ar",
+      "text": "مرحبا",
+      "phonemes": "mrħbˈaː"
+    },
+    {
+      "language": "ru",
+      "text": "привет",
+      "phonemes": "prʲivʲˈet"
+    },
+    {
+      "language": "el",
+      "text": "γεια",
+      "phonemes": "jˈa"
+    },
+    {
+      "language": "es",
+      "text": "hola",
+      "phonemes": "ˈola"
+    },
+    {
+      "language": "zh",
+      "text": "世界",
+      "phonemes": "ʂɨ↘ʨje↘"
+    }
+  ]
+}
