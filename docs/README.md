@@ -1,6 +1,6 @@
 # NekoSpeak guides
 
-These guides describe the 1.5.7 development branch. For an installable APK, check [GitHub Releases](https://github.com/siva-sub/NekoSpeak/releases). Before replacing an older installation, read the [upgrade and signing notes](upgrade-verification.md).
+These guides describe [NekoSpeak 1.5.7 for ARM64 Android](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.7). Before replacing an older installation, read the [upgrade and signing notes](upgrade-verification.md).
 
 | I want to… | Guide |
 |---|---|

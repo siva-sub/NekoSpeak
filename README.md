@@ -6,7 +6,9 @@
 
 Read a selection, a book or a document aloud through Android’s text-to-speech service. Speech is generated on the device. The starter voices work offline; additional models and voices require a one-time download. No account or cloud synthesis service is required.
 
-**Install:** choose an APK from [GitHub Releases](https://github.com/siva-sub/NekoSpeak/releases). Use `arm64-v8a` for a modern ARM64 phone; choose the universal APK if you are unsure. The stable v1.4.2 and the GitHub v1.5.0 prerelease use different signing certificates. **Do not uninstall to force an update**: this can erase models and clones. See [which upgrades Android accepts](docs/upgrade-verification.md). **This guide describes the 1.5.7 development branch, not a 1.5.7 GitHub release.**
+**Install:** [Download NekoSpeak 1.5.7 for ARM64 Android](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-arm64.apk) · [Release notes and SHA-256](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.7). This release provides an `arm64-v8a` APK for 64-bit ARM devices; there is no universal or 32-bit APK for this version.
+
+**Updating?** The APK uses the stable v1.4.2 signing certificate. The GitHub v1.5.0 prerelease used a different key. **Do not uninstall to force an update**: doing so can erase downloaded models and local voices. See [upgrade compatibility](docs/upgrade-verification.md).
 
 ## 🎯 Motivation
 
@@ -49,7 +51,7 @@ A single selection such as `Upcoming Events (நாட்காட்டி)` ca
 
 **Basic offline voice** is a fallback, not another neural bank. Pronunciation components such as Libtashkeel and Misaki BART are not voices. The app no longer offers OmniVoice or MOSS Nano. See the [Mithi, Indic, Reverb and Phonon notes](docs/refactor/models/indic-mithi-reverb.md) and [Supertonic model details](docs/refactor/models/supertonic-3-reader.md) for downloads, limitations and licenses.
 
-**Use your own voice:** Open **Voices → Create or import a voice**. Choose **Pocket** for English recording, **Reverb** for multilingual recording with a transcript, or **Phonon → Create from a recording** to [encode a voice on the phone](docs/phonon-on-phone.md) with the optional experimental encoder. Existing Gradium voice-file import is still available. [Step-by-step instructions](docs/model-voice-cloning.md). In the **1.5.7 source**, Phonon can record or import up to two minutes; shorter samples still work. The handset tests used a short reference, and the two-minute limit was verified separately in automated tests.
+**Use your own voice:** Open **Voices → Create or import a voice**. Choose **Pocket** for English recording, **Reverb** for multilingual recording with a transcript, or **Phonon → Create from a recording** to [encode a voice on the phone](docs/phonon-on-phone.md) with the optional experimental encoder. Existing Gradium voice-file import is still available. [Step-by-step instructions](docs/model-voice-cloning.md). In **1.5.7**, Phonon can record or import up to two minutes; shorter samples still work. The handset tests used a short reference, and the two-minute limit was verified separately in automated tests.
 
 [Voice and model settings](docs/model-settings.md) · [All guides and test reports](docs/README.md).
 
