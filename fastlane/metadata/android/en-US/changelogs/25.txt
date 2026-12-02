@@ -1,0 +1,1 @@
+Removed the unreliable Phonon recording encoder. Existing saved voices are kept, and Phonon English still accepts compatible Gradium voice files. Unavailable previews now report an error instead of playing another voice. You can delete saved private voices individually.
