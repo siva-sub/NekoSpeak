@@ -6,12 +6,16 @@ plugins {
     id("jacoco")
 }
 
+val fdroidBuild = providers.gradleProperty("fdroidBuild").orNull == "true"
+
 android {
+    if (fdroidBuild) ndkVersion = "28.2.13676358"
     namespace = "com.nekospeak.tts"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
 
     defaultConfig {
         applicationId = "com.nekospeak.tts"
+        if (fdroidBuild) ndk.abiFilters += "arm64-v8a"
         minSdk = 26
         targetSdk = 35
         versionCode = 25
@@ -26,7 +30,7 @@ android {
 
     splits {
         abi {
-            isEnable = true
+            isEnable = !fdroidBuild
             reset()
             include("armeabi-v7a", "arm64-v8a")
             isUniversalApk = true // Also generate a universal APK
@@ -37,7 +41,7 @@ android {
     sourceSets["main"].jniLibs.setSrcDirs(emptyList<String>())
 
     signingConfigs {
-        create("release") {
+        if (!fdroidBuild) create("release") {
             val privateProperties = Properties().apply {
                 rootProject.file(".gradle/nekospeak-signing.properties").takeIf { it.isFile }
                     ?.inputStream()?.use { load(it) }
@@ -67,7 +71,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            if (signingConfigs.getByName("release").storeFile?.isFile == true) {
+            if (!fdroidBuild && signingConfigs.getByName("release").storeFile?.isFile == true) {
                 signingConfig = signingConfigs.getByName("release")
             }
         }

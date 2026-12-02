@@ -2,6 +2,17 @@ cmake_minimum_required(VERSION 3.22.1)
 
 project("nekospeak")
 
+# The packaging build provides a separate tree populated only by source builds.
+set(NEKO_JNI_INPUT "${CMAKE_CURRENT_SOURCE_DIR}/../jniLibs" CACHE PATH "Native engine input directory")
+
+if (NEKO_REQUIRE_SOURCE_INPUTS)
+    foreach(name ttsespeak openjtalk ptts_ffi phonon_jni reverb_render)
+        if (NOT EXISTS "${NEKO_JNI_INPUT}/${ANDROID_ABI}/lib${name}.so")
+            message(FATAL_ERROR "Missing F-Droid native build output: ${ANDROID_ABI}/lib${name}.so")
+        endif()
+    endforeach()
+endif()
+
 # Log library
 find_library(
         log-lib
@@ -30,7 +41,7 @@ target_link_libraries(
 # Preferred: Link at build time. We need to Import libttsespeak.so (which contains espeak-ng)
 add_library(libespeak-ng SHARED IMPORTED)
 set_target_properties(libespeak-ng PROPERTIES IMPORTED_LOCATION
-    ${CMAKE_SOURCE_DIR}/../jniLibs/${ANDROID_ABI}/libttsespeak.so)
+    "${NEKO_JNI_INPUT}/${ANDROID_ABI}/libttsespeak.so")
 
 target_link_libraries(
         nekospeak
@@ -49,7 +60,7 @@ if (ANDROID_ABI STREQUAL "arm64-v8a" OR ANDROID_ABI STREQUAL "x86_64")
     # Import pre-compiled Open JTalk library
     add_library(libopenjtalk SHARED IMPORTED)
     set_target_properties(libopenjtalk PROPERTIES
-        IMPORTED_LOCATION ${CMAKE_SOURCE_DIR}/../jniLibs/${ANDROID_ABI}/libopenjtalk.so
+        IMPORTED_LOCATION "${NEKO_JNI_INPUT}/${ANDROID_ABI}/libopenjtalk.so"
     )
 
     # Build JNI wrapper as shared library

@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(nekospeak_espeak C CXX)
+# Both source trees must be populated before the offline build.
+if(NOT IS_DIRECTORY "${ESPEAK_SOURCE}/src/libespeak-ng" OR NOT EXISTS "${SONIC_SOURCE}/sonic.c")
+    message(FATAL_ERROR "Provide pinned ESPEAK_SOURCE and SONIC_SOURCE trees")
+endif()
+set(FETCHCONTENT_SOURCE_DIR_SONIC-GIT "${SONIC_SOURCE}" CACHE PATH "" FORCE)
+set(FETCHCONTENT_FULLY_DISCONNECTED ON CACHE BOOL "" FORCE)
+set(BUILD_SHARED_LIBS ON CACHE BOOL "" FORCE)
+set(USE_LIBPCAUDIO OFF CACHE BOOL "" FORCE)
+set(USE_MBROLA OFF CACHE BOOL "" FORCE)
+add_subdirectory("${ESPEAK_SOURCE}" espeak-build)
+set_target_properties(espeak-ng PROPERTIES OUTPUT_NAME ttsespeak LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/out")

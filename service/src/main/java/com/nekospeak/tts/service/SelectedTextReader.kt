@@ -1,23 +1,13 @@
 package com.nekospeak.tts.service
 
 import android.content.Context
-import com.google.android.gms.tasks.Tasks
-import com.google.mlkit.nl.languageid.LanguageIdentification
-import com.google.mlkit.nl.languageid.LanguageIdentificationOptions
 import com.nekospeak.tts.data.*
-import java.util.concurrent.TimeUnit
 
 /** No text, model, language or preference is sent to a server or written to user settings. */
 internal class SelectedTextReader(private val context: Context) {
-    private val identifier = lazy {
-        LanguageIdentification.getClient(
-            LanguageIdentificationOptions.Builder().setConfidenceThreshold(0.35f).build(),
-        )
-    }
+    private val identifier = BundledLanguageIdentifier()
 
-    fun close() {
-        if (identifier.isInitialized()) identifier.value.close()
-    }
+    fun close() = identifier.close()
 
     private fun evidence(text: String): Pair<String?, Float> {
         val limit = if (text.length > 1000 && text[999].isHighSurrogate()) 999 else 1000
@@ -58,24 +48,18 @@ internal class SelectedTextReader(private val context: Context) {
             val family = closeFamilies.firstOrNull { tag in it }
             if (score < 0.65f || SelectionScript.normalize(tag) !in scripts || family != null)
                 runCatching {
-                    val best =
-                        Tasks.await(
-                                identifier.value.identifyPossibleLanguages(sample),
-                                2500,
-                                TimeUnit.MILLISECONDS,
-                            )
-                            .maxByOrNull { it.confidence }
+                    val best = identifier.predict(sample)
                     if (
                         best != null &&
-                            SelectionScript.normalize(best.languageTag) in scripts &&
-                            (best.confidence >= score ||
+                            SelectionScript.normalize(best.first) in scripts &&
+                            (best.second >= score ||
                                 SelectionScript.normalize(tag) !in scripts ||
                                 (family != null &&
-                                    best.languageTag in family &&
-                                    best.confidence >= 0.65f))
+                                    best.first in family &&
+                                    best.second >= 0.65f))
                     ) {
-                        tag = best.languageTag
-                        score = best.confidence
+                        tag = best.first
+                        score = best.second
                     }
                 }
                     .onFailure {

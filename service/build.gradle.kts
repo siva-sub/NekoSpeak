@@ -2,7 +2,10 @@ plugins {
     id("com.android.library")
 }
 
+val fdroidBuild = providers.gradleProperty("fdroidBuild").orNull == "true"
+
 android {
+    sourceSets["main"].java.srcDir(if (fdroidBuild) "src/fdroid/java" else "src/withMlKit/java")
     namespace = "com.nekospeak.tts.service"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig { minSdk = 26 }
@@ -14,6 +17,8 @@ android {
     buildFeatures { buildConfig = true }
 }
 
+if (!fdroidBuild) apply(from = "src/withMlKit/dependency.gradle.kts")
+
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
 
 dependencies {
@@ -22,7 +27,6 @@ dependencies {
     implementation(project(":audio"))
     implementation(project(":native"))
     implementation(project(":engines"))
-    implementation("com.google.mlkit:language-id:17.0.6") // bundled on-device model, including offline first use
     implementation(project(":runtime-onnx"))
     implementation(libs.androidx.core)
     implementation(libs.coroutines.android)
