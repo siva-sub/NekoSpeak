@@ -1,0 +1,3 @@
+NekoSpeak reads text aloud in apps that use the system text-to-speech engine. Select it as your preferred engine to listen to a book in a compatible reader or hear selected text.
+
+Bundled voices work without a download. Choose a voice, adjust the speech rate, or set different voices for different reading languages. Optional voices and languages are available to download. Speech is generated on your device; no account is required.
