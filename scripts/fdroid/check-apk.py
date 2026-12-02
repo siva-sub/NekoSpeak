@@ -13,6 +13,9 @@ with ZipFile(sys.argv[1]) as apk:
     missing = {f"lib/arm64-v8a/lib{name}.so" for name in required} - binaries
     if missing:
         sys.exit(f"Missing native libraries: {sorted(missing)}")
+    for dictionary in ("assets/espeak-ng-data/en_dict", "assets/espeak-ng-data/phondata", "assets/open_jtalk_dic/sys.dic"):
+        if dictionary not in names or apk.getinfo(dictionary).file_size == 0:
+            sys.exit(f"Missing generated dictionary: {dictionary}")
     if any(name.startswith("assets/mlkit-") for name in names):
         sys.exit("Unexpected ML Kit model assets")
     print(f"{Path(sys.argv[1]).name}: ARM64, all seven project libraries present")

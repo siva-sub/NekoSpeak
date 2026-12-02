@@ -5,7 +5,7 @@ plugins {
 val fdroidBuild = providers.gradleProperty("fdroidBuild").orNull == "true"
 
 android {
-    sourceSets["main"].java.srcDir(if (fdroidBuild) "src/fdroid/java" else "src/withMlKit/java")
+    sourceSets["main"].kotlin.srcDir(if (fdroidBuild) "src/fdroid/java" else "src/withMlKit/java")
     namespace = "com.nekospeak.tts.service"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig { minSdk = 26 }

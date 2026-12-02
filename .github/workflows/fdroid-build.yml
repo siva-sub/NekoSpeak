@@ -24,10 +24,11 @@ jobs:
           rustup target add aarch64-linux-android
       - name: Build native sources with the upstream prebuilts and ML Kit removed
         run: |
-          git rm -rq -- app/src/main/jniLibs service/src/withMlKit
+          git rm -rq -- app/src/main/jniLibs app/src/main/assets/espeak-ng-data app/src/main/assets/open_jtalk_dic service/src/withMlKit
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358" PATH="$ANDROID_HOME/cmake/3.22.1/bin:$PATH"
           scripts/fdroid/native-fetch.sh
           scripts/fdroid/native-build.sh
+          scripts/fdroid/speech-data.sh
       - name: Build an unsigned ARM64 APK
         run: ./gradlew -PfdroidBuild=true :app:assembleRelease
       - name: Inspect package identity and native contents

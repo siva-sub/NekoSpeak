@@ -39,6 +39,7 @@ android {
 
     // :native builds the JNI bridges and packages the existing prebuilt binaries.
     sourceSets["main"].jniLibs.setSrcDirs(emptyList<String>())
+    if (fdroidBuild) sourceSets["main"].assets.srcDir(rootProject.file("build/fdroid/assets"))
 
     signingConfigs {
         if (!fdroidBuild) create("release") {
