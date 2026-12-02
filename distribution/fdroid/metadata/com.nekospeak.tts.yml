@@ -1,0 +1,53 @@
+AntiFeatures:
+  NonFreeAssets:
+    en-US: Optional speech models have noncommercial or other use restrictions.
+Categories:
+  - Text to Speech
+License: MIT
+SourceCode: https://github.com/siva-sub/NekoSpeak/tree/fix/all-github-issues
+IssueTracker: https://github.com/siva-sub/NekoSpeak/issues
+Changelog: https://github.com/siva-sub/NekoSpeak/releases
+
+AutoName: NekoSpeak
+
+RepoType: git
+Repo: https://github.com/siva-sub/NekoSpeak.git
+
+Builds:
+  - versionName: 1.5.8
+    versionCode: 25
+    disable: Do not submit until the source and APK scans, redistribution audit
+      and clean F-Droid build have passed.
+    commit: 36cf6410685c126525bc4d1a4d427fe3dc360bb5
+    subdir: app
+    gradle:
+      - yes
+    rm:
+      - app/src/main/jniLibs
+      - service/src/withMlKit
+      - app/src/main/assets/espeak-ng-data
+      - app/src/main/assets/open_jtalk_dic
+      - package.json
+      - app/src/androidTest/assets/misaki_fixtures/corpus-survey.json.gz
+    gradleprops:
+      - fdroidBuild=true
+    build: |-
+      cd ..
+      scripts/fdroid/native-build.sh
+      scripts/fdroid/speech-data.sh
+    ndk: r28c
+
+MaintainerNotes: |-
+  Local working draft for https://gitlab.com/fdroid/rfp/-/work_items/4923.
+  MIT describes the upstream app code. Review linked libraries and model/data
+  terms for the combined package before choosing its distribution license.
+  The build steps expect FDROID_SOURCE_DIR, ANDROID_NDK_HOME, CMake/Ninja on
+  PATH and a prepopulated locked Cargo registry. Do not enable the recipe until
+  the source preparation is reproducible on F-Droid’s own buildserver.
+  Supply pinned native and dictionary build inputs and use managed Rust/NDK
+  toolchains in the final recipe. Do not use a GitHub APK or bypass the scanner.
+
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: 1.5.8
+CurrentVersionCode: 25

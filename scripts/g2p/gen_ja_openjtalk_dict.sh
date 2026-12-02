@@ -46,8 +46,8 @@ command -v g++ >/dev/null || { echo "error: g++ not found" >&2; exit 1; }
 
 echo "==> building host mecab-dict-index from $OJ_DIR (CMakeLists.host.txt)"
 mkdir -p "$WORK/index-src"
-ln -sf "$OJ_DIR/CMakeLists.host.txt" "$WORK/index-src/CMakeLists.txt"
-ln -sf "$OJ_DIR/src" "$WORK/index-src/src"
+ln -sfn "$OJ_DIR/CMakeLists.host.txt" "$WORK/index-src/CMakeLists.txt"
+ln -sfn "$OJ_DIR/src" "$WORK/index-src/src"
 cmake -S "$WORK/index-src" -B "$WORK/index-build" -DCMAKE_BUILD_TYPE=Release >/dev/null
 cmake --build "$WORK/index-build" -j"${JOBS:-4}" >/dev/null
 INDEX="$WORK/index-build/mecab-dict-index"
