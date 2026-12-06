@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <intent><action android:name="android.intent.action.PROCESS_TEXT" /><data android:mimeType="text/plain" /></intent>
+    </queries>
+    <application android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name="com.nekospeak.tts.ui.SelectableReaderFixture" android:exported="true" android:permission="android.permission.DUMP" />
+    </application>
+</manifest>

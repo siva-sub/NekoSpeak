@@ -1,0 +1,6 @@
+[
+  {"text":"Hello.","language":"en-us","voice":"af_heart","voice_index":0,"phonemes":"həlˈO.","samples":27000,"input_ids":[0,50,83,54,156,31,4,0]},
+  {"text":"Hello.","language":"en-gb","voice":"bf_isabella","voice_index":1,"phonemes":"həlˈQ.","samples":22200,"input_ids":[0,50,83,54,156,33,4,0]},
+  {"text":"Stop.","language":"en-us","voice":"af_heart","voice_index":0,"phonemes":"stˈɑp.","samples":27000,"input_ids":[0,61,62,156,69,58,4,0]},
+  {"text":"Bonjour.","language":"fr-fr","voice":"ff_siwis","voice_index":6,"phonemes":"bɔ̃ʒˈuʁ.","samples":33000,"input_ids":[0,44,76,17,147,156,63,128,4,0]}
+]

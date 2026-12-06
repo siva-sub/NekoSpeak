@@ -1,0 +1,350 @@
+{
+  "misaki_revision": "fba1236595f2d2bf21d414ba6e57d25256afada3",
+  "cases": [
+    {
+      "lang": "en-us",
+      "text": "I read the book yesterday.",
+      "phones": "ˌI ɹˈɛd ðə bˈʊk jˈɛstəɹdˌA."
+    },
+    {
+      "lang": "en-us",
+      "text": "He will read it again.",
+      "phones": "hˌi wɪl ɹˈid ɪt əɡˈɛn."
+    },
+    {
+      "lang": "en-us",
+      "text": "The wind will wind the clock.",
+      "phones": "ðə wˈɪnd wɪl wˈInd ðə klˈɑk."
+    },
+    {
+      "lang": "en-us",
+      "text": "I object to that object.",
+      "phones": "ˌI əbʤˈɛkt tə ðˈæt ˈɑbʤəkt."
+    },
+    {
+      "lang": "en-us",
+      "text": "Please record the record.",
+      "phones": "plˈiz ɹəkˈɔɹd ðə ɹˈɛkəɹd."
+    },
+    {
+      "lang": "en-us",
+      "text": "She refused to refuse the offer.",
+      "phones": "ʃˌi ɹəfjˈuzd tə ɹəfjˈuz ði ˈɔfəɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "They use the use of it.",
+      "phones": "ðˌA jˈuz ðə jˈus ʌv ɪt."
+    },
+    {
+      "lang": "en-us",
+      "text": "A minute detail in a minute.",
+      "phones": "ɐ mInˈut dətˈAl ɪn ɐ mˈɪnət."
+    },
+    {
+      "lang": "en-us",
+      "text": "I live in London.",
+      "phones": "ˌI lˈɪv ɪn lˈʌndən."
+    },
+    {
+      "lang": "en-us",
+      "text": "A bass guitar and a bass fish.",
+      "phones": "ɐ bˈæs ɡətˈɑɹ ænd ɐ bˈæs fˈɪʃ."
+    },
+    {
+      "lang": "en-us",
+      "text": "The dove dove into the water.",
+      "phones": "ðə dˈʌv dˈOv ˈɪntu ðə wˈɔTəɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "We must polish the Polish furniture.",
+      "phones": "wˌi mˈʌst pˈɑlɪʃ ðə pˈOlɪʃ fˈɜɹnəʧəɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "He could lead if he would get the lead out.",
+      "phones": "hˌi kʊd lˈid ɪf hi wʊd ɡɛt ðə lˈid ˈWt."
+    },
+    {
+      "lang": "en-us",
+      "text": "The farm was used to produce produce.",
+      "phones": "ðə fˈɑɹm wʌz jˈuzd tə pɹədˈus pɹˈOdˌus."
+    },
+    {
+      "lang": "en-us",
+      "text": "The dump was so full it had to refuse more refuse.",
+      "phones": "ðə dˈʌmp wʌz sˌO fˈʊl ɪt hæd tə ɹəfjˈuz mˈɔɹ ɹˈɛfjˌus."
+    },
+    {
+      "lang": "en-us",
+      "text": "The soldier decided to desert his dessert in the desert.",
+      "phones": "ðə sˈOlʤəɹ dəsˈIdᵻd tə dəzˈɜɹt hɪz dəzˈɜɹt ɪn ðə dˈɛzəɹt."
+    },
+    {
+      "lang": "en-us",
+      "text": "There was a row among the oarsmen about how to row.",
+      "phones": "ðˌɛɹ wʌz ɐ ɹˈO əmˈʌŋ ði ˈɔɹzmɛn əbˈWt hˌW tə ɹˈO."
+    },
+    {
+      "lang": "en-us",
+      "text": "They were too close to the door to close it.",
+      "phones": "ðˌA wɜɹ tˈu klˈOs tə ðə dˈɔɹ tə klˈOz ɪt."
+    },
+    {
+      "lang": "en-us",
+      "text": "The buck does funny things when the does are present.",
+      "phones": "ðə bˈʌk dˈʌz fˈʌni θˈɪŋz wˌɛn ðə dˈʌz ɑɹ pɹˈɛzᵊnt."
+    },
+    {
+      "lang": "en-us",
+      "text": "To help with planting, the farmer taught his sow to sow.",
+      "phones": "tə hˈɛlp wɪð plˈæntɪŋ, ðə fˈɑɹməɹ tˈɔt hɪz sˈW tə sˈO."
+    },
+    {
+      "lang": "en-us",
+      "text": "The wind was too strong to wind the sail.",
+      "phones": "ðə wˈɪnd wʌz tˈu stɹˈɔŋ tə wˈInd ðə sˈAl."
+    },
+    {
+      "lang": "en-us",
+      "text": "Upon seeing the tear in the painting I shed a tear.",
+      "phones": "əpˈɑn sˈiɪŋ ðə tˈɪɹ ɪn ðə pˈAntɪŋ ˌI ʃˈɛd ɐ tˈɪɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "I had to subject the subject to a series of tests.",
+      "phones": "ˌI hæd tə səbʤˈɛkt ðə sˈʌbʤɛkt tə ɐ sˈɪɹiz ʌv tˈɛsts."
+    },
+    {
+      "lang": "en-us",
+      "text": "How can I intimate this to my most intimate friend?",
+      "phones": "hˌW kæn ˌI ˈɪntəmˌAt ðɪs tə mI mˈOst ˈɪntəmət fɹˈɛnd?"
+    },
+    {
+      "lang": "en-us",
+      "text": "She sells seashells by the seashore.",
+      "phones": "ʃˌi sˈɛlz sˈiʃˌɛlz bI ðə sˈiʃˌɔɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "phones": "ðə kwˈɪk bɹˈWn fˈɑks ʤˈʌmps ˈOvəɹ ðə lˈAzi dˈɔɡ."
+    },
+    {
+      "lang": "en-us",
+      "text": "I used to read books.",
+      "phones": "ˌI jˈust tə ɹˈid bˈʊks."
+    },
+    {
+      "lang": "en-us",
+      "text": "We are used to it.",
+      "phones": "wˌi ɑɹ jˈuzd tʊ ɪt."
+    },
+    {
+      "lang": "en-us",
+      "text": "They have been running for an hour.",
+      "phones": "ðˌA hæv bɪn ɹˈʌnɪŋ fɔɹ ɐn ˈWəɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "It costs $5.50 today.",
+      "phones": "ˌɪt kˈɔsts fˈIv dˈɑləɹz ænd fˈɪfti sˈɛnts tədˈA."
+    },
+    {
+      "lang": "en-us",
+      "text": "The price is 3.5% higher.",
+      "phones": "ðə pɹˈIs ɪz θɹˈi pYnt fˈIv pəɹsˈɛnt hˈIəɹ."
+    },
+    {
+      "lang": "en-us",
+      "text": "Hello, world!",
+      "phones": "həlˈO, wˈɜɹld!"
+    },
+    {
+      "lang": "zh",
+      "text": "银行",
+      "phones": "i↗nxa↗ŋ"
+    },
+    {
+      "lang": "zh",
+      "text": "行列",
+      "phones": "xa↗ŋlje↘"
+    },
+    {
+      "lang": "zh",
+      "text": "行长",
+      "phones": "xa↗ŋꭧa↓ŋ"
+    },
+    {
+      "lang": "zh",
+      "text": "我去银行取钱。",
+      "phones": "wo↓ ʨʰy↘ i↗nxa↗ŋ ʨʰy↓ ʨʰjɛ↗n."
+    },
+    {
+      "lang": "zh",
+      "text": "他是一九八零年出生的。",
+      "phones": "tʰa→ ʂɨ↘ i→ʨjou↓pa→ li↗ŋnjɛ↗n ꭧʰu→ʂə→ŋ tɤ."
+    },
+    {
+      "lang": "zh",
+      "text": "今天天气很好。",
+      "phones": "ʨi→ntʰjɛ→ntʰjɛ→nʨʰi↘ xə↓n xau↓."
+    },
+    {
+      "lang": "vi",
+      "text": "xin chào",
+      "phones": "sin1 caw2"
+    },
+    {
+      "lang": "vi",
+      "text": "Tôi tên là Nguyễn Văn A.",
+      "phones": "toj1 ten1 la2 ŋwʷiən3 văn1 ɤ̆j1"
+    },
+    {
+      "lang": "vi",
+      "text": "Việt Nam",
+      "phones": "viət6 nam1"
+    },
+    {
+      "lang": "vi",
+      "text": "nghiêng người",
+      "phones": "ŋiəŋ1 ŋɯəj2"
+    },
+    {
+      "lang": "vi",
+      "text": "quyển sách",
+      "phones": "kwiɛn4 ʂatʃ5"
+    },
+    {
+      "lang": "vi",
+      "text": "giường",
+      "phones": "jɯəŋ2"
+    },
+    {
+      "lang": "vi",
+      "text": "trường học",
+      "phones": "ʈɯəŋ2 hɔk͡p6"
+    },
+    {
+      "lang": "vi",
+      "text": "khuyến mãi",
+      "phones": "xwʷiən5 maj3"
+    },
+    {
+      "lang": "vi",
+      "text": "đường phố",
+      "phones": "dɯəŋ2 fo5"
+    },
+    {
+      "lang": "vi",
+      "text": "thuyền",
+      "phones": "tʰwʷiən2"
+    },
+    {
+      "lang": "vi",
+      "text": "khuya",
+      "phones": "xwʷiə1"
+    },
+    {
+      "lang": "vi",
+      "text": "tuyết",
+      "phones": "twʷiət5"
+    },
+    {
+      "lang": "he",
+      "text": "שָׁלוֹם",
+      "phones": "ʃalˈom"
+    },
+    {
+      "lang": "he",
+      "text": "עֶ֫רֶב",
+      "phones": "ʔˈeʁev"
+    },
+    {
+      "lang": "he",
+      "text": "יָאִיר",
+      "phones": "jaʔˈiʁ"
+    },
+    {
+      "lang": "he",
+      "text": "הַשֵּׁם",
+      "phones": "haʃˈem"
+    },
+    {
+      "lang": "he",
+      "text": "אָשֵׁ֫ם",
+      "phones": "ʔaʃˈem"
+    },
+    {
+      "lang": "he",
+      "text": "הַמָּלֵא",
+      "phones": "hamalˈe"
+    },
+    {
+      "lang": "he",
+      "text": "שְׁמוּרִים",
+      "phones": "ʃmuʁˈim"
+    },
+    {
+      "lang": "he",
+      "text": "כׇּל",
+      "phones": "kˈol"
+    },
+    {
+      "lang": "ja",
+      "text": "おやすみ",
+      "phones": "ojasɨmʲi"
+    },
+    {
+      "lang": "ja",
+      "text": "すみません",
+      "phones": "sɨmʲimaseɴ"
+    },
+    {
+      "lang": "ja",
+      "text": "ごめんなさい",
+      "phones": "ɡomennasai"
+    },
+    {
+      "lang": "ja",
+      "text": "はじめまして",
+      "phones": "haʥimemaɕite"
+    },
+    {
+      "lang": "ja",
+      "text": "よろしく",
+      "phones": "joɾoɕikɯ"
+    },
+    {
+      "lang": "ja",
+      "text": "おねがい",
+      "phones": "oneɡai"
+    },
+    {
+      "lang": "ja",
+      "text": "ください",
+      "phones": "kɯdasai"
+    },
+    {
+      "lang": "ja",
+      "text": "です",
+      "phones": "desɨ"
+    },
+    {
+      "lang": "ja",
+      "text": "こんにちは",
+      "phones": "koɲɲiʨiβa"
+    },
+    {
+      "lang": "ja",
+      "text": "ありがとう",
+      "phones": "aɾʲiɡatoː"
+    },
+    {
+      "lang": "ja",
+      "text": "がっこう",
+      "phones": "ɡaʔkoː"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {"category":"char_convert","input":"電腦軟體","expected":"电脑软件"},
+  {"category":"char_convert_mixed","input":"臺灣在2024年","expected":"台湾在二零二四年"},
+  {"category":"constants_fullwidth_letters","input":"ＡＢＣ","expected":"ABC"},
+  {"category":"constants_fullwidth_digits","input":"１２３","expected":"幺二三"},
+
+  {"category":"chronology_date_ymd_dash","input":"2024-01-31","expected":"二零二四年一月三十一日"},
+  {"category":"chronology_date_ymd_slash","input":"2024/01/31","expected":"二零二四年一月三十一日"},
+  {"category":"chronology_date_cn","input":"24年2月3日","expected":"二四年二月三日"},
+  {"category":"chronology_time_hhmm","input":"12:30","expected":"十二点半"},
+  {"category":"chronology_time_hhmmss","input":"08:03:05","expected":"八点零三分零五秒"},
+  {"category":"chronology_time_range","input":"8:30-12:30","expected":"八点半至十二点半"},
+
+  {"category":"num_fraction","input":"1/2","expected":"二分之一"},
+  {"category":"num_percentage","input":"3.5%","expected":"百分之三点五"},
+  {"category":"num_negative","input":"-10","expected":"负十"},
+  {"category":"num_range_wave","input":"3~5","expected":"三到五"},
+  {"category":"num_range_dash","input":"10-20","expected":"十到二十"},
+  {"category":"num_default_serial","input":"12345","expected":"幺二三四五"},
+  {"category":"num_decimal","input":"0.25","expected":"零点二五"},
+  {"category":"num_positive_quantifier_plus","input":"3+个","expected":"三多个"},
+  {"category":"num_positive_quantifier_duo","input":"5多个","expected":"五多个"},
+
+  {"category":"phone_mobile","input":"13800138000","expected":"幺三八零零幺三八零零零"},
+  {"category":"phone_mobile_plus86","input":"+8613800138000","expected":"八六幺三八零零幺三八零零零"},
+  {"category":"phone_telephone","input":"010-12345678","expected":"零幺零，幺二三四五六七八"},
+  {"category":"phone_national_400","input":"400-123-4567","expected":"四零零，幺二三，四五六七"},
+
+  {"category":"quantifier_temperature_negative","input":"-3°C","expected":"零下三度"},
+  {"category":"quantifier_temperature_celsius_word","input":"12摄氏度","expected":"十二摄氏度"},
+  {"category":"quantifier_measure_kg","input":"5kg","expected":"五千克"},
+  {"category":"quantifier_measure_m2","input":"10m2","expected":"十平方米"},
+
+  {"category":"post_replace_index","input":"①②③④⑤⑩","expected":"一二三四五十"},
+  {"category":"post_replace_greek_set1","input":"αβγδ","expected":"阿尔法贝塔伽玛德尔塔"},
+  {"category":"post_replace_greek_set2","input":"θλπω","expected":"西塔拉姆达派欧米伽"},
+  {"category":"post_replace_greek_extended","input":"εζηικμνξρστυφχψ","expected":"艾普西龙捷塔依塔艾欧塔喀帕缪拗克西肉西格玛套宇普西龙服艾器普赛"},
+
+  {"category":"punctuation_cleanup","input":"【测试】（样例）#1","expected":"测试一"}
+]

@@ -1,0 +1,4 @@
+Phonon CPU library — Gradium and contributors. MIT OR Apache-2.0. Third-party notices accompany this library.
+Source: https://github.com/gradium-ai/xn-ptts/tree/ece09255bee59e877e42ee50884a38ece8867738
+Model: Gradium phonon-40m-en, original checkpoint, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+Weights are not bundled. Optional download: unchanged files from https://huggingface.co/ldenoue/phonon-40m-en/tree/d6bddbc82c1674cc3fdf81f164fd239687f0e54d, verified against Gradium’s original https://huggingface.co/gradium/phonon-40m-en/tree/bc7e8ae7e543a7a3e4604753e42fbda76ddf0781. For noncommercial use only. No endorsement or warranty.

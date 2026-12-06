@@ -2,26 +2,26 @@ package com.nekospeak.tts.ui.components
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.KeyboardArrowDown
-
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.nekospeak.tts.data.DownloadState
 import com.nekospeak.tts.ui.viewmodel.Voice
-import java.util.Locale
 
 @Composable
 fun VoiceCard(
@@ -30,120 +30,86 @@ fun VoiceCard(
     onVoiceSelected: () -> Unit,
     onDownload: () -> Unit,
     onDelete: (() -> Unit)? = null,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
-    val isDownloaded = voice.downloadState == com.nekospeak.tts.data.DownloadState.Downloaded
-    val isDownloading = voice.downloadState == com.nekospeak.tts.data.DownloadState.Downloading
-    val canDelete = voice.isCloned && onDelete != null
-    
+    val isDownloaded = voice.downloadState == DownloadState.Downloaded
+    val isDownloading = voice.downloadState == DownloadState.Downloading
+    val engineLabel =
+        when {
+            voice.isCloned -> "Cloned"
+            voice.modelType == "pocket_v1" -> "Pocket"
+            voice.modelType == "kokoro_v1.0" -> "Kokoro"
+            voice.modelType == "paradee_v1.3_en" -> "Paradee"
+            voice.modelType == "kitten2_nano_en" -> "Kitten 2 Nano"
+            voice.modelType == "kitten2_mini_en" -> "Kitten 2 Mini"
+            voice.modelType == "phonon_40m_en" -> "Phonon"
+                voice.modelType == "reverb_q8" -> "Reverb"
+                voice.modelType.startsWith("mithi_") -> "Mithi"
+                voice.modelType.startsWith("indic_tiny_") -> "Indic Tiny"
+            voice.modelType == "kitten_nano" -> "Kitten"
+            voice.modelType.startsWith("piper") -> "Piper"
+            else -> ""
+        }
+    val details =
+        listOf(engineLabel, voice.gender, voice.language, voice.region)
+            .filter { it.isNotBlank() }
+            .distinct()
+            .joinToString(" · ")
+
     Card(
-        modifier = modifier
-            .fillMaxWidth()
-            .clickable { onVoiceSelected() },
-        colors = CardDefaults.cardColors(
-            containerColor = if (isSelected) 
-                MaterialTheme.colorScheme.primaryContainer 
-            else 
-                MaterialTheme.colorScheme.surface
-        ),
+        modifier = modifier.fillMaxWidth().semantics { selected = isSelected }.clickable(onClick = onVoiceSelected),
+        colors =
+            CardDefaults.cardColors(
+                containerColor =
+                    when {
+                        isSelected -> MaterialTheme.colorScheme.primaryContainer
+                        voice.isCloned -> MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.3f)
+                        else -> MaterialTheme.colorScheme.surface
+                    },
+            ),
         shape = RoundedCornerShape(16.dp),
-        border = if (isSelected) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null
+        border = if (isSelected) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
     ) {
-        Column(modifier = Modifier.padding(16.dp)) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                // Voice Icon / Initials
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Box(
-                    modifier = Modifier
-                        .size(48.dp)
-                        .clip(CircleShape)
-                        .background(
-                            if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.secondaryContainer
-                        ),
-                    contentAlignment = Alignment.Center
+                    modifier = Modifier.size(40.dp).clip(CircleShape).background(MaterialTheme.colorScheme.secondaryContainer),
+                    contentAlignment = Alignment.Center,
                 ) {
-                    Text(
-                        text = voice.name.first().toString(),
-                        style = MaterialTheme.typography.titleLarge,
-                        color = if (isSelected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSecondaryContainer,
-                        fontWeight = FontWeight.Bold
-                    )
+                    Icon(Icons.Default.Person, contentDescription = null, tint = MaterialTheme.colorScheme.onSecondaryContainer)
                 }
-                
-                Spacer(modifier = Modifier.width(16.dp))
-                
-                // Voice Details
-                Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = voice.name,
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.Bold
-                    )
-                    Spacer(modifier = Modifier.height(2.dp))
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        // Flag or Region Tag
-                        SuggestionChip(
-                            onClick = { },
-                            label = { Text(voice.region) },
-                            colors = SuggestionChipDefaults.suggestionChipColors(
-                                containerColor = MaterialTheme.colorScheme.surfaceVariant
-                            ),
-                            modifier = Modifier.height(24.dp)
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text(
-                            text = if (voice.gender == "Unknown" || voice.gender.isEmpty()) voice.language else "${voice.gender} • ${voice.language}",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
+                Text(
+                    voice.name,
+                    modifier = Modifier.weight(1f),
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                if (!isDownloaded && !isDownloading) {
+                    IconButton(onClick = onDownload) {
+                        Icon(Icons.Default.KeyboardArrowDown, "Download Voice", tint = MaterialTheme.colorScheme.primary)
                     }
                 }
-                
-                
-                // Download Action (show for Piper voices with metadata or celebrity voices without downloads)
-                if (!isDownloaded && !isDownloading) {
-                     IconButton(onClick = onDownload) {
-                         Icon(
-                             imageVector = androidx.compose.material.icons.Icons.Default.KeyboardArrowDown,
-                             contentDescription = "Download Voice",
-                             tint = MaterialTheme.colorScheme.primary
-                         )
-                     }
-                }
-                
-                // Delete button for cloned voices
-                if (canDelete) {
-                    IconButton(onClick = { onDelete?.invoke() }) {
-                        Icon(
-                            imageVector = androidx.compose.material.icons.Icons.Default.Close,
-                            contentDescription = "Delete Voice",
-                            tint = MaterialTheme.colorScheme.error
-                        )
+                if (voice.isCloned && onDelete != null) {
+                    IconButton(onClick = onDelete) {
+                        Icon(Icons.Default.Delete, "Delete ${voice.name}", tint = MaterialTheme.colorScheme.error)
                     }
                 }
             }
-            
+            // Metadata gets the FULL card width and may wrap at large font scales.
+            // These are labels, not no-op chips competing with the download action.
+            Text(details, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            voice.metadata?.let { info ->
+                Text("${info.quality} · ${info.speakerCount} speaker(s)" + if (info.speakerCount > 1) " · uses speaker 0" else "", style = MaterialTheme.typography.bodySmall)
+                val links = androidx.compose.ui.platform.LocalUriHandler.current
+                info.modelCardUrl?.let { url -> androidx.compose.material3.TextButton(onClick = { links.openUri(url) }) { Text("Voice source & license") } }
+            }
             if (isDownloading) {
-                Spacer(modifier = Modifier.height(12.dp))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        "Downloading...", 
-                        style = MaterialTheme.typography.labelSmall, 
-                        color = MaterialTheme.colorScheme.primary
-                    )
-                    Spacer(modifier = Modifier.width(8.dp))
-                    Text(
-                        "${(voice.downloadProgress * 100).toInt()}%", 
-                        style = MaterialTheme.typography.labelSmall
-                    )
-                }
-                Spacer(modifier = Modifier.height(4.dp))
+                Text("Downloading ${(voice.downloadProgress * 100).toInt()}%", style = MaterialTheme.typography.labelSmall)
                 LinearProgressIndicator(
                     progress = { voice.downloadProgress },
-                    modifier = Modifier.fillMaxWidth().height(4.dp),
-                    color = MaterialTheme.colorScheme.primary,
-                    trackColor = MaterialTheme.colorScheme.surfaceVariant,
+                    modifier = Modifier.fillMaxWidth(),
                 )
             }
         }

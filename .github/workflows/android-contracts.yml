@@ -1,0 +1,25 @@
+name: Android contracts
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  host-and-debug:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - name: Install compile platform for Compose
+        run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Verify module boundaries, speech contracts and debug packaging
+        run: >-
+          ./gradlew :core:test :audio:test :g2p:test :native:testDebugUnitTest
+          :data:testDebugUnitTest :engines:testDebugUnitTest :service:testDebugUnitTest
+          :app:testDebugUnitTest :app:assembleDebug :app:assembleDebugAndroidTest
+          -x :app:testCoverageReport

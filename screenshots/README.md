@@ -1,8 +1,8 @@
 # NekoSpeak on Android
 
-[Back to NekoSpeak](../README.md) · [Model and voice settings](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/model-settings.md)
+[Back to NekoSpeak](../README.md) · [Model and voice settings](../docs/model-settings.md)
 
-Tap a screenshot to enlarge it. Some images show earlier builds. For current Phonon options, see the [voice library](https://github.com/siva-sub/NekoSpeak/blob/fix/all-github-issues/docs/phonon-voice-library.md).
+Tap a screenshot to enlarge it. Some images show earlier builds. For current Phonon options, see the [voice library](../docs/phonon-voice-library.md).
 
 | 1 · Onboarding: pick a reading language | 2 · Choose a speaker |
 |---|---|

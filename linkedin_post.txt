@@ -1,0 +1,27 @@
+You can't lead teams building AI if you've never shipped AI yourself.
+
+I'm a Product Owner. But I believe paper knowledge isn't enough. At some point, you have to get your hands dirty.
+
+So I spent 6 months building NekoSpeak 🐱 - a fully offline, neural Text-to-Speech engine for Android.
+
+No cloud. No data leaks. No "robotic GPS voice." Just human-sounding speech, running 100% on your phone.
+
+Why TTS?
+
+I watched Ahren Belisle, a non-verbal comedian, deliver punchlines using a TTS app. The audience was roaring. And I realized: for people who rely on it, TTS isn't a feature. It's their voice.
+
+The existing options were broken:
+☁️ Cloud TTS = Great quality, but you leak your privacy.
+🤖 Local TTS = Private, but you sound like a robot from 1995.
+
+I wanted to understand the trade-offs between model size, latency, and user experience firsthand. So I built the bridge.
+
+6 months. 3 failed architectures. 3 neural engines (Pocket-TTS, Piper, Kokoro) unified into one app.
+
+I'm looking for my next role in Product Management (Fintech / AI / RegTech).
+
+If you want a PM who can bridge strategy and system architecture - let's chat.
+
+👇 Link to APK and Source Code in comments.
+
+#ProductManagement #AI #MachineLearning #AndroidDev #Kotlin #OnDeviceAI #EdgeAI #OpenSource #TTS #TextToSpeech #Accessibility #Fintech #RegTech #OpenToWork #ProductOwner #NeuralNetworks #ONNX #MobileAI #PrivacyByDesign #DeepLearning

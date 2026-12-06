@@ -1,0 +1,8 @@
+[
+  {"module":"abbreviation","input":"v/v kế hoạch","expected":"về việc kế hoạch"},
+  {"module":"acronym","input":"TP.HCM","expected":"thành phố hồ chí minh"},
+  {"module":"date","input":"12/04/2024","expected":"ngày mười hai tháng bốn năm hai nghìn hai mươi bốn"},
+  {"module":"measurement","input":"20kg","expected":"hai mươi ki lô gam"},
+  {"module":"currency","input":"100$","expected":"một trăm đô la"},
+  {"module":"number","input":"3x4","expected":"ba nhân bốn"}
+]

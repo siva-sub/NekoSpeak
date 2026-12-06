@@ -1,0 +1,86 @@
+cmake_minimum_required(VERSION 3.22.1)
+cmake_policy(SET CMP0077 NEW)
+
+project(mecab_dict_index_host C CXX)
+
+set(OPEN_JTALK_VERSION 1.10)
+set(CMAKE_C_STANDARD 99)
+set(CMAKE_CXX_STANDARD 11)
+
+set(SRC_DIR ${CMAKE_CURRENT_SOURCE_DIR}/src)
+
+# Generate config.h for host
+file(WRITE ${CMAKE_BINARY_DIR}/mecab/config.h
+"#ifndef MECAB_CONFIG_H
+#define MECAB_CONFIG_H
+#define HAVE_CTYPE_H 1
+#define HAVE_DIRENT_H 1
+#define HAVE_FCNTL_H 1
+#define HAVE_INTTYPES_H 1
+#define HAVE_MEMORY_H 1
+#define HAVE_STDINT_H 1
+#define HAVE_STDLIB_H 1
+#define HAVE_STRINGS_H 1
+#define HAVE_STRING_H 1
+#define HAVE_SYS_MMAN_H 1
+#define HAVE_SYS_STAT_H 1
+#define HAVE_SYS_TYPES_H 1
+#define HAVE_UNISTD_H 1
+#define HAVE_GETENV 1
+#define HAVE_MMAP 1
+#define HAVE_OPENDIR 1
+#define HAVE_STRSTR 1
+#define DIC_VERSION 102
+#define MECAB_DEFAULT_RC \"dummy\"
+#define CHARSET_UTF_8 1
+#define PACKAGE \"open_jtalk\"
+#define VERSION \"${OPEN_JTALK_VERSION}\"
+#endif
+")
+
+include_directories(
+    ${SRC_DIR}/mecab/src
+    ${CMAKE_BINARY_DIR}/mecab
+)
+
+# Build dictionary index tool
+add_executable(mecab-dict-index
+    ${SRC_DIR}/mecab/src/mecab-dict-index.cpp
+    ${SRC_DIR}/mecab/src/dictionary_compiler.cpp
+    ${SRC_DIR}/mecab/src/dictionary_generator.cpp
+    ${SRC_DIR}/mecab/src/dictionary_rewriter.cpp
+    ${SRC_DIR}/mecab/src/dictionary.cpp
+    ${SRC_DIR}/mecab/src/char_property.cpp
+    ${SRC_DIR}/mecab/src/connector.cpp
+    ${SRC_DIR}/mecab/src/context_id.cpp
+    ${SRC_DIR}/mecab/src/feature_index.cpp
+    ${SRC_DIR}/mecab/src/iconv_utils.cpp
+    ${SRC_DIR}/mecab/src/libmecab.cpp
+    ${SRC_DIR}/mecab/src/nbest_generator.cpp
+    ${SRC_DIR}/mecab/src/param.cpp
+    ${SRC_DIR}/mecab/src/string_buffer.cpp
+    ${SRC_DIR}/mecab/src/tagger.cpp
+    ${SRC_DIR}/mecab/src/tokenizer.cpp
+    ${SRC_DIR}/mecab/src/utils.cpp
+    ${SRC_DIR}/mecab/src/viterbi.cpp
+    ${SRC_DIR}/mecab/src/writer.cpp
+    ${SRC_DIR}/mecab/src/lbfgs.cpp
+    ${SRC_DIR}/mecab/src/learner.cpp
+    ${SRC_DIR}/mecab/src/learner_tagger.cpp
+    ${SRC_DIR}/mecab/src/eval.cpp
+)
+
+target_compile_definitions(mecab-dict-index PRIVATE
+    HAVE_CONFIG_H
+    DIC_VERSION=102
+    MECAB_DEFAULT_RC=\"dummy\"
+    MECAB_WITHOUT_SHARE_DIC
+    PACKAGE=\"open_jtalk\"
+    VERSION=\"${OPEN_JTALK_VERSION}\"
+    CHARSET_UTF_8
+    MECAB_UTF8_USE_ONLY
+)
+
+if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
+    target_compile_options(mecab-dict-index PRIVATE -Wno-deprecated-register)
+endif()

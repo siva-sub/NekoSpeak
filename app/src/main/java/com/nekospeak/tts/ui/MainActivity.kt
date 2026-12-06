@@ -34,7 +34,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun ThemedApp() {
     val context = LocalContext.current
-    val prefs = remember { PrefsManager(context) }
+    val prefs = remember { PrefsManager.forApp(context) }
     
     // Collect reactivity
     val counter by prefs.themeCounter.collectAsState(initial = 0)

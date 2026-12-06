@@ -1,0 +1,16 @@
+language,voice,repeat,engine_init_ms,time_to_first_pcm_ms,total_ms,samples,sample_rate,rtf
+de,phmulti:de-de:2A2fFf8SkDEJ8nzx,0,949.3,792.7,792.8,59520,24000,0.3197
+de,phmulti:de-de:2A2fFf8SkDEJ8nzx,1,949.3,828.8,829.0,59520,24000,0.3343
+de,phmulti:de-de:2A2fFf8SkDEJ8nzx,2,949.3,827.6,827.8,59520,24000,0.3338
+en,phmulti:en-us:NbpkqMVS3CJeq2j8,0,949.3,960.2,960.3,67200,24000,0.3430
+en,phmulti:en-us:NbpkqMVS3CJeq2j8,1,949.3,917.7,917.9,67200,24000,0.3278
+en,phmulti:en-us:NbpkqMVS3CJeq2j8,2,949.3,949.1,949.3,67200,24000,0.3390
+es,phmulti:es-es:t-_TS1e-0GzDAX02,0,949.3,858.6,858.8,71040,24000,0.2901
+es,phmulti:es-es:t-_TS1e-0GzDAX02,1,949.3,933.8,933.9,71040,24000,0.3155
+es,phmulti:es-es:t-_TS1e-0GzDAX02,2,949.3,862.6,862.7,71040,24000,0.2915
+fr,phmulti:fr-fr:FXxJ9mANRq6BCTX5,0,949.3,727.7,727.8,59520,24000,0.2935
+fr,phmulti:fr-fr:FXxJ9mANRq6BCTX5,1,949.3,729.2,729.3,59520,24000,0.2941
+fr,phmulti:fr-fr:FXxJ9mANRq6BCTX5,2,949.3,734.6,734.8,59520,24000,0.2963
+pt,phmulti:pt-br:KgC2Nqnjj48NUiyV,0,949.3,857.5,857.6,71040,24000,0.2897
+pt,phmulti:pt-br:KgC2Nqnjj48NUiyV,1,949.3,776.9,777.1,71040,24000,0.2625
+pt,phmulti:pt-br:KgC2Nqnjj48NUiyV,2,949.3,842.8,842.9,71040,24000,0.2848

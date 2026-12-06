@@ -75,7 +75,7 @@ object SupportReportManager {
             ?: mutableListOf()
 
         while (fresh.size > MAX_REPORT_COUNT) {
-            val oldest = fresh.removeLast()
+            val oldest = fresh.removeAt(fresh.lastIndex)
             oldest.delete()
         }
 
@@ -83,7 +83,7 @@ object SupportReportManager {
         if (totalBytes > MAX_TOTAL_BYTES) {
             val oldestFirst = fresh.sortedBy { it.lastModified() }.toMutableList()
             while (totalBytes > MAX_TOTAL_BYTES && oldestFirst.isNotEmpty()) {
-                val file = oldestFirst.removeFirst()
+                val file = oldestFirst.removeAt(0)
                 totalBytes -= file.length()
                 file.delete()
             }
@@ -104,7 +104,7 @@ object SupportReportManager {
 
     fun collectMetadata(context: Context): Map<String, String> {
         val activityManager = context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
-        val prefs = PrefsManager(context)
+        val prefs = PrefsManager.forApp(context)
 
         return linkedMapOf(
             "generated_at" to isoTimestamp(),
@@ -127,7 +127,7 @@ object SupportReportManager {
     }
 
     private fun collectPrefsSnapshot(context: Context): Map<String, String> {
-        val prefs = PrefsManager(context)
+        val prefs = PrefsManager.forApp(context)
         return linkedMapOf(
             "current_model" to prefs.currentModel,
             "current_voice" to prefs.currentVoice,

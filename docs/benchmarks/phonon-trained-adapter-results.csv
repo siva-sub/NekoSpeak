@@ -1,0 +1,81 @@
+source,mode,sentence,winner,cosine,margin,asr,errors,words
+Zoey,ridge-full,0,Zoey,0.6908602714538574,0.12417250871658325,the old red bicycle is leaning against a wall.,0,9
+Zoey,ridge-full,1,Zoey,0.7025994658470154,0.13834744691848755,At noon the baker brought fresh bread to the station.,0,10
+Zoey,ridge-moments,0,Zoey,0.5565593242645264,0.10907024145126343,the old red bicycle is leaning against a wall.,0,9
+Zoey,ridge-moments,1,Zoey,0.6012793779373169,0.13338392972946167,"At noon, the baker brought fresh bread to the station.",0,10
+Zoey,nearest-training-preset,0,Freya,0.6018906831741333,-0.001934647560119629,The old red bicycle is leaning against a wall.,0,9
+Zoey,nearest-training-preset,1,Zoey,0.6548225283622742,0.12064534425735474,"At noon, the baker brought fresh bread to the station.",0,10
+Zoey,mean-no-reference,0,Easton,0.3838304877281189,-0.0383145809173584,the old red bicycle is leaning against a wall.,0,9
+Zoey,mean-no-reference,1,Easton,0.291526198387146,-0.07854723930358887,add known the Baker Brute Fridge bread to the station.,4,10
+Zoey,official-positive,0,Zoey,0.7057772278785706,0.2874031066894531,the old red bicycle is leaning against a wall.,0,9
+Zoey,official-positive,1,Zoey,0.6945021152496338,0.24204203486442566,At noon the baker brought fresh bread to the station.,0,10
+Juniper,ridge-full,0,Juniper,0.6914995312690735,0.26269999146461487,the old red bicycle is leaning against a wall.,0,9
+Juniper,ridge-full,1,Juniper,0.683406412601471,0.1483590006828308,"At noon, the baker brought fresh bread to the station.",0,10
+Juniper,ridge-moments,0,Juniper,0.5895329713821411,0.10948926210403442,the old red bicycle is leaning against a wall.,0,9
+Juniper,ridge-moments,1,Juniper,0.5908480882644653,0.0740882158279419,"At noon, the baker brought fresh bread to the station.",0,10
+Juniper,nearest-training-preset,0,Juniper,0.5794929265975952,0.18845120072364807,The old red bicycle is leaning against a wall.,0,9
+Juniper,nearest-training-preset,1,Juniper,0.6212712526321411,0.10205590724945068,At noon the baker brought fresh bread to the station.,0,10
+Juniper,mean-no-reference,0,Easton,0.27832257747650146,-0.14382249116897583,the old red bicycle is leaning against a wall.,0,9
+Juniper,mean-no-reference,1,Easton,0.22706902027130127,-0.1430044174194336,add known the Baker Brute Fridge bread to the station.,4,10
+Juniper,official-positive,0,Juniper,0.7632253170013428,0.4059739112854004,the old red bicycle is leaning against a wall.,0,9
+Juniper,official-positive,1,Juniper,0.7946116924285889,0.37726083397865295,"At noon, the baker brought fresh bread to the station.",0,10
+Easton,ridge-full,0,Micah,0.6755338907241821,-0.010100603103637695,the old red bicycle is leaning against a wall.,0,9
+Easton,ridge-full,1,Easton,0.7834283113479614,0.07975554466247559,"At noon, the baker brought fresh bread to the station.",0,10
+Easton,ridge-moments,0,Easton,0.5802302360534668,0.05259740352630615,the old red bicycle is leaning against a wall.,0,9
+Easton,ridge-moments,1,Easton,0.709589958190918,0.17224538326263428,At noon the baker brought fresh bread to the station.,0,10
+Easton,nearest-training-preset,0,Micah,0.6186926364898682,-0.07360774278640747,the old red bicycle is leaning against a wall.,0,9
+Easton,nearest-training-preset,1,Micah,0.6210918426513672,-0.10292208194732666,"At noon, the baker brought fresh bread to the station.",0,10
+Easton,mean-no-reference,0,Easton,0.4221450686454773,0.0383145809173584,the old red bicycle is leaning against a wall.,0,9
+Easton,mean-no-reference,1,Easton,0.37007343769073486,0.07854723930358887,add known the Baker Brute Fridge bread to the station.,4,10
+Easton,official-positive,0,Easton,0.822089672088623,0.08463358879089355,the old red bicycle is leaning against a wall.,0,9
+Easton,official-positive,1,Easton,0.8578003644943237,0.21835243701934814,"At noon, the baker brought fresh bread to the station.",0,10
+Micah,ridge-full,0,Micah,0.7711887955665588,0.13359230756759644,the old red bicycle is leaning against a wall.,0,9
+Micah,ridge-full,1,Micah,0.7254741191864014,0.07006305456161499,At noon the baker brought fresh bread to the station.,0,10
+Micah,ridge-moments,0,Easton,0.591469943523407,-0.0418967604637146,the old red bicycle is leaning against a wall.,0,9
+Micah,ridge-moments,1,Easton,0.6101998090744019,-0.0934898853302002,At noon the baker brought fresh bread to the station.,0,10
+Micah,nearest-training-preset,0,Easton,0.43586400151252747,-0.021111220121383667,the old red bicycle is leaning against a wall.,0,9
+Micah,nearest-training-preset,1,Easton,0.47930261492729187,-0.079796701669693,At noon the baker brought fresh bread to the station.,0,10
+Micah,mean-no-reference,0,Easton,0.37502357363700867,-0.04712149500846863,the old red bicycle is leaning against a wall.,0,9
+Micah,mean-no-reference,1,Easton,0.2899249494075775,-0.08014848828315735,add known the Baker Brute Fridge bread to the station.,4,10
+Micah,official-positive,0,Micah,0.8084409236907959,0.2703247666358948,the old red bicycle is leaning against a wall.,0,9
+Micah,official-positive,1,Micah,0.8575607538223267,0.26139378547668457,"At noon, the baker brought fresh bread to the station.",0,10
+Maeve,ridge-full,0,Maeve,0.6257960796356201,0.13861984014511108,the old red bicycle is leaning against a wall.,0,9
+Maeve,ridge-full,1,Maeve,0.6349968314170837,0.059884607791900635,At noon the baker brought fresh bread to the station.,0,10
+Maeve,ridge-moments,0,Maeve,0.616755485534668,0.15348121523857117,the old red bicycle is leaning against a wall.,0,9
+Maeve,ridge-moments,1,Maeve,0.6232835054397583,0.17294806241989136,At noon the baker brought fresh bread to the station.,0,10
+Maeve,nearest-training-preset,0,Maeve,0.656815767288208,0.0806613564491272,the old red bicycle is leaning against a wall.,0,9
+Maeve,nearest-training-preset,1,Maeve,0.7115842700004578,0.06890708208084106,At noon the baker brought fresh bread to the station.,0,10
+Maeve,mean-no-reference,0,Easton,0.2744247317314148,-0.1477203369140625,the old red bicycle is leaning against a wall.,0,9
+Maeve,mean-no-reference,1,Easton,0.24454239010810852,-0.12553104758262634,add known the Baker Brute Fridge bread to the station.,4,10
+Maeve,official-positive,0,Maeve,0.760875940322876,0.24546682834625244,the old red bicycle is leaning against a wall.,0,9
+Maeve,official-positive,1,Maeve,0.8085514903068542,0.2798025608062744,At noon the baker brought fresh bread to the station.,0,10
+Freya,ridge-full,0,Maeve,0.6320798397064209,-0.0018682479858398438,the old red bicycle is leaning against a wall.,0,9
+Freya,ridge-full,1,Freya,0.6644086241722107,0.10176408290863037,At noon the baker brought fresh bread to the station.,0,10
+Freya,ridge-moments,0,Maeve,0.5142698884010315,-0.05956202745437622,the old red bicycle is leaning against a wall.,0,9
+Freya,ridge-moments,1,Maeve,0.5185489654541016,-0.10119402408599854,At noon the baker brought fresh bread to the station.,0,10
+Freya,nearest-training-preset,0,Maeve,0.5882799625396729,-0.021513521671295166,the old red bicycle is leaning against a wall.,0,9
+Freya,nearest-training-preset,1,Juniper,0.4662858843803406,-0.10098034143447876,At noon the baker brought fresh bread to the station.,0,10
+Freya,mean-no-reference,0,Easton,0.13149598240852356,-0.29064908623695374,the old red bicycle is leaning against a wall.,0,9
+Freya,mean-no-reference,1,Easton,0.26123547554016113,-0.10883796215057373,add known the Baker Brute Fridge bread to the station.,4,10
+Freya,official-positive,0,Freya,0.6376490592956543,0.18819043040275574,the old red bicycle is leaning against a wall.,0,9
+Freya,official-positive,1,Freya,0.782978892326355,0.2714388966560364,At noon the baker brought fresh bread to the station.,0,10
+Alfie,ridge-full,0,Alfie,0.6554998159408569,0.2070567011833191,The old red bicycle is leaning against a wall.,0,9
+Alfie,ridge-full,1,Alfie,0.5781267881393433,0.15452125668525696,"At noon, the baker brought fresh bread to the station.",0,10
+Alfie,ridge-moments,0,Alfie,0.571414589881897,0.17712992429733276,The old red bicycle is leaning against a wall.,0,9
+Alfie,ridge-moments,1,Alfie,0.6673672795295715,0.24704480171203613,At noon the baker brought fresh bread to the station.,0,10
+Alfie,nearest-training-preset,0,Hugh,0.5059148073196411,-0.017409861087799072,the old red bicycle is leaning against a wall.,0,9
+Alfie,nearest-training-preset,1,Hugh,0.5013289451599121,-0.025673985481262207,At noon the baker brought fresh bread to the station.,0,10
+Alfie,mean-no-reference,0,Easton,0.3386154770851135,-0.08352959156036377,the old red bicycle is leaning against a wall.,0,9
+Alfie,mean-no-reference,1,Easton,0.24498698115348816,-0.1250864565372467,add known the Baker Brute Fridge bread to the station.,4,10
+Alfie,official-positive,0,Alfie,0.7249655723571777,0.2837631106376648,the old red bicycle is leaning against a wall.,0,9
+Alfie,official-positive,1,Alfie,0.7707433104515076,0.33139652013778687,at Neen the Baker brought fresh bread to the station.,1,10
+Hugh,ridge-full,0,Hugh,0.6637943983078003,0.13932138681411743,the old red bicycle is leaning against a wall.,0,9
+Hugh,ridge-full,1,Hugh,0.7044976949691772,0.2093207836151123,At noon the baker brought fresh bread to the station.,0,10
+Hugh,ridge-moments,0,Alfie,0.5133857131004333,-0.09922772645950317,The old red bicycle is leaning against a wall.,0,9
+Hugh,ridge-moments,1,Alfie,0.5403957366943359,-0.07350277900695801,At noon the baker brought fresh bread to the station.,0,10
+Hugh,nearest-training-preset,0,Hugh,0.5640676617622375,0.2122613787651062,the old red bicycle is leaning against a wall.,0,9
+Hugh,nearest-training-preset,1,Hugh,0.5311908721923828,0.1798498034477234,At noon the baker brought fresh bread to the station.,0,10
+Hugh,mean-no-reference,0,Easton,0.30902189016342163,-0.11312317848205566,the old red bicycle is leaning against a wall.,0,9
+Hugh,mean-no-reference,1,Easton,0.20284469425678253,-0.16722874343395233,add known the Baker Brute Fridge bread to the station.,4,10
+Hugh,official-positive,0,Hugh,0.8452863097190857,0.40203696489334106,the old red bicycle is leaning against a wall.,0,9
+Hugh,official-positive,1,Hugh,0.8384788036346436,0.3650246262550354,At noon the baker brought fresh bread to the station.,0,10

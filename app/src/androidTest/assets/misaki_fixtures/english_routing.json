@@ -1,0 +1,173 @@
+{
+  "misaki_revision": "fba1236595f2d2bf21d414ba6e57d25256afada3",
+  "cases": [
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "NekoSpeak",
+      "phonemes": "nˈikO spˈik"
+    },
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "nekospeak",
+      "phonemes": "nˈikOspˌik"
+    },
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "Neko Speak",
+      "phonemes": "nˈikO spˈik"
+    },
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "Hello, I am NekoSpeak.",
+      "phonemes": "həlˈO, ˌI ɐm nˈikO spˈik."
+    },
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "I read the book yesterday.",
+      "phonemes": "ˌI ɹˈɛd ðə bˈʊk jˈɛstəɹdˌA."
+    },
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "I will read the book tomorrow.",
+      "phonemes": "ˌI wɪl ɹˈid ðə bˈʊk təmˈɑɹO."
+    },
+    {
+      "language": "en-us",
+      "fallback": "espeak",
+      "text": "The wind will wind the clock.",
+      "phonemes": "ðə wˈɪnd wɪl wˈInd ðə klˈɑk."
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "NekoSpeak",
+      "phonemes": "nˌɛkəspˈik"
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "nekospeak",
+      "phonemes": "nˈɛkəspˌik"
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "Neko Speak",
+      "phonemes": "nˈɛkO spˈik"
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "Hello, I am NekoSpeak.",
+      "phonemes": "həlˈO, ˌI ɐm nˌɛkəspˈik."
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "I read the book yesterday.",
+      "phonemes": "ˌI ɹˈɛd ðə bˈʊk jˈɛstəɹdˌA."
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "I will read the book tomorrow.",
+      "phonemes": "ˌI wɪl ɹˈid ðə bˈʊk təmˈɑɹO."
+    },
+    {
+      "language": "en-us",
+      "fallback": "bart",
+      "text": "The wind will wind the clock.",
+      "phonemes": "ðə wˈɪnd wɪl wˈInd ðə klˈɑk."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "NekoSpeak",
+      "phonemes": "nˈiːkQ spˈiːk"
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "nekospeak",
+      "phonemes": "nˈiːkQspˌiːk"
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "Neko Speak",
+      "phonemes": "nˈiːkQ spˈiːk"
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "Hello, I am NekoSpeak.",
+      "phonemes": "həlˈQ, ˌI ɐm nˈiːkQ spˈiːk."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "I read the book yesterday.",
+      "phonemes": "ˌI ɹˈɛd ðə bˈʊk jˈɛstədA."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "I will read the book tomorrow.",
+      "phonemes": "ˌI wɪl ɹˈiːd ðə bˈʊk tʊmˈɒɹQ."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "espeak",
+      "text": "The wind will wind the clock.",
+      "phonemes": "ðə wˈɪnd wɪl wˈInd ðə klˈɒk."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "NekoSpeak",
+      "phonemes": "nˈɛkQspiːk"
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "nekospeak",
+      "phonemes": "nˈɛkQspiːk"
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "Neko Speak",
+      "phonemes": "nˈiːkQ spˈiːk"
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "Hello, I am NekoSpeak.",
+      "phonemes": "həlˈQ, ˌI ɐm nˈɛkQspiːk."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "I read the book yesterday.",
+      "phonemes": "ˌI ɹˈɛd ðə bˈʊk jˈɛstədA."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "I will read the book tomorrow.",
+      "phonemes": "ˌI wɪl ɹˈiːd ðə bˈʊk tʊmˈɒɹQ."
+    },
+    {
+      "language": "en-gb",
+      "fallback": "bart",
+      "text": "The wind will wind the clock.",
+      "phonemes": "ðə wˈɪnd wɪl wˈInd ðə klˈɒk."
+    }
+  ]
+}

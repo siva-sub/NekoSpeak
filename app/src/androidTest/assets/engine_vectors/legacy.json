@@ -1,0 +1,19 @@
+[
+  {"case":"unset","stored":null,"explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":null},
+  {"case":"stored-kokoro","stored":"kokoro_v1.0","explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":"kokoro_v1.0"},
+  {"case":"pocket","stored":"pocket_v1","explicit":null,"selected":"pocket_v1","engine":"PocketTtsEngine","voice":"alba","accepts":true,"after":"pocket_v1"},
+  {"case":"explicit-piper","stored":"pocket_v1","explicit":"piper_en_US-lessac-medium","selected":"piper_en_US-lessac-medium","engine":"PiperEngine","engineVoice":"en_US-lessac-medium","voice":"en_US-lessac-medium","accepts":true,"after":"pocket_v1"},
+  {"case":"removed","stored":"OMNIVOICE_old","explicit":null,"selected":"OMNIVOICE_old","engine":"KokoroEngine","voice":"af_heart","accepts":false,"after":"kokoro_v1.0"},
+  {"case":"explicit-unknown","stored":"pocket_v1","explicit":"unknown_v9","selected":"unknown_v9","engine":"KokoroEngine","voice":"af_heart","accepts":false,"after":"pocket_v1"},
+  {"case":"stored-unknown","stored":"unknown_v9","explicit":null,"selected":"unknown_v9","engine":"KokoroEngine","voice":"af_heart","accepts":false,"after":"unknown_v9"},
+  {"case":"explicit-kitten","stored":"kokoro_v1.0","explicit":"kitten_nano","selected":"kitten_nano","engine":"KokoroEngine","voice":"expr-voice-2-f","accepts":true,"after":"kokoro_v1.0"},
+  {"case":"bare-piper","stored":"kokoro_v1.0","explicit":"piper","selected":"piper","engine":"PiperEngine","engineVoice":"piper","voice":"piper","accepts":false,"after":"kokoro_v1.0"},
+  {"case":"piperX","stored":"kokoro_v1.0","explicit":"piperX","selected":"piperX","engine":"PiperEngine","engineVoice":"piperX","voice":"piperX","accepts":false,"after":"kokoro_v1.0"},
+  {"case":"supertonic","stored":"supertonic","explicit":null,"selected":"supertonic","engine":"SupertonicEngine","voice":"supertonic_M1","accepts":true,"after":"supertonic"},
+  {"case":"moss","stored":"moss_nano","explicit":null,"selected":"moss_nano","engine":"MossNanoEngine","voice":"default","accepts":true,"after":"moss_nano"},
+  {"case":"alias-misaki","stored":"misaki","explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":"misaki"},
+  {"case":"alias-bart","stored":"misaki_bart","explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":"misaki_bart"},
+  {"case":"alias-espeak","stored":"espeak","explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":"espeak"},
+  {"case":"alias-espeak-ng","stored":"espeak-ng","explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":"espeak-ng"},
+  {"case":"alias-libtashkeel","stored":"libtashkeel","explicit":null,"selected":"kokoro_v1.0","engine":"KokoroEngine","voice":"af_heart","accepts":true,"after":"libtashkeel"}
+]

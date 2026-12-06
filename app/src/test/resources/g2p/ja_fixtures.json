@@ -1,0 +1,1045 @@
+{
+ "source": "executed misaki.cutlet.Cutlet() @ fba12365 (Kokoro ja.JAG2P() default)",
+ "derivable": [
+  {
+   "text": "おやすみ",
+   "phonemes": "ojasɨmʲi"
+  },
+  {
+   "text": "すみません",
+   "phonemes": "sɨmʲimaseɴ"
+  },
+  {
+   "text": "ごめんなさい",
+   "phonemes": "ɡomennasai"
+  },
+  {
+   "text": "はじめまして",
+   "phonemes": "haʥimemaɕite"
+  },
+  {
+   "text": "よろしく",
+   "phonemes": "joɾoɕikɯ"
+  },
+  {
+   "text": "おねがい",
+   "phonemes": "oneɡai"
+  },
+  {
+   "text": "ください",
+   "phonemes": "kɯdasai"
+  },
+  {
+   "text": "です",
+   "phonemes": "desɨ"
+  },
+  {
+   "text": "ます",
+   "phonemes": "masɨ"
+  },
+  {
+   "text": "ました",
+   "phonemes": "maɕita"
+  },
+  {
+   "text": "ません",
+   "phonemes": "maseɴ"
+  },
+  {
+   "text": "でした",
+   "phonemes": "deɕi ta"
+  },
+  {
+   "text": "ですね",
+   "phonemes": "desɨ ne"
+  },
+  {
+   "text": "たべる",
+   "phonemes": "tabeɾɯ"
+  },
+  {
+   "text": "のむ",
+   "phonemes": "nomɯ"
+  },
+  {
+   "text": "みる",
+   "phonemes": "mʲiɾɯ"
+  },
+  {
+   "text": "きく",
+   "phonemes": "kʲikɯ"
+  },
+  {
+   "text": "はなす",
+   "phonemes": "hanasɨ"
+  },
+  {
+   "text": "よむ",
+   "phonemes": "jomɯ"
+  },
+  {
+   "text": "かく",
+   "phonemes": "kakɯ"
+  },
+  {
+   "text": "いく",
+   "phonemes": "ikɯ"
+  },
+  {
+   "text": "くる",
+   "phonemes": "kɯɾɯ"
+  },
+  {
+   "text": "する",
+   "phonemes": "sɨɾɯ"
+  },
+  {
+   "text": "なる",
+   "phonemes": "naɾɯ"
+  },
+  {
+   "text": "ある",
+   "phonemes": "aɾɯ"
+  },
+  {
+   "text": "いる",
+   "phonemes": "iɾɯ"
+  },
+  {
+   "text": "できる",
+   "phonemes": "dekʲiɾɯ"
+  },
+  {
+   "text": "わかる",
+   "phonemes": "βakaɾɯ"
+  },
+  {
+   "text": "つかう",
+   "phonemes": "ʦɨkaɯ"
+  },
+  {
+   "text": "つくる",
+   "phonemes": "ʦɨkɯɾɯ"
+  },
+  {
+   "text": "まつ",
+   "phonemes": "maʦɨ"
+  },
+  {
+   "text": "もつ",
+   "phonemes": "moʦɨ"
+  },
+  {
+   "text": "とる",
+   "phonemes": "toɾɯ"
+  },
+  {
+   "text": "おきる",
+   "phonemes": "okʲiɾɯ"
+  },
+  {
+   "text": "ねる",
+   "phonemes": "neɾɯ"
+  },
+  {
+   "text": "あそぶ",
+   "phonemes": "asobɯ"
+  },
+  {
+   "text": "はしる",
+   "phonemes": "haɕiɾɯ"
+  },
+  {
+   "text": "およぐ",
+   "phonemes": "ojoɡɯ"
+  },
+  {
+   "text": "うたう",
+   "phonemes": "ɯtaɯ"
+  },
+  {
+   "text": "わらう",
+   "phonemes": "βaɾaɯ"
+  },
+  {
+   "text": "みず",
+   "phonemes": "mʲizɨ"
+  },
+  {
+   "text": "ごはん",
+   "phonemes": "ɡohaɴ"
+  },
+  {
+   "text": "さかな",
+   "phonemes": "sakana"
+  },
+  {
+   "text": "やさい",
+   "phonemes": "jasai"
+  },
+  {
+   "text": "くだもの",
+   "phonemes": "kɯdamono"
+  },
+  {
+   "text": "おかね",
+   "phonemes": "okane"
+  },
+  {
+   "text": "でんわ",
+   "phonemes": "deɴβa"
+  },
+  {
+   "text": "てがみ",
+   "phonemes": "teɡamʲi"
+  },
+  {
+   "text": "ほん",
+   "phonemes": "hoɴ"
+  },
+  {
+   "text": "つくえ",
+   "phonemes": "ʦɨkɯe"
+  },
+  {
+   "text": "いす",
+   "phonemes": "isɨ"
+  },
+  {
+   "text": "かぎ",
+   "phonemes": "kaɡʲi"
+  },
+  {
+   "text": "かばん",
+   "phonemes": "kabaɴ"
+  },
+  {
+   "text": "くつ",
+   "phonemes": "kɯʦɨ"
+  },
+  {
+   "text": "ふく",
+   "phonemes": "ɸɯkɯ"
+  },
+  {
+   "text": "かさ",
+   "phonemes": "kasa"
+  },
+  {
+   "text": "とけい",
+   "phonemes": "toke i"
+  },
+  {
+   "text": "みち",
+   "phonemes": "mʲiʨi"
+  },
+  {
+   "text": "まち",
+   "phonemes": "maʨi"
+  },
+  {
+   "text": "むら",
+   "phonemes": "mɯɾa"
+  },
+  {
+   "text": "やま",
+   "phonemes": "jama"
+  },
+  {
+   "text": "かわ",
+   "phonemes": "kaβa"
+  },
+  {
+   "text": "うみ",
+   "phonemes": "ɯmʲi"
+  },
+  {
+   "text": "そら",
+   "phonemes": "soɾa"
+  },
+  {
+   "text": "ほし",
+   "phonemes": "hoɕi"
+  },
+  {
+   "text": "つき",
+   "phonemes": "ʦɨkʲi"
+  },
+  {
+   "text": "あめ",
+   "phonemes": "ame"
+  },
+  {
+   "text": "かぜ",
+   "phonemes": "kaʣe"
+  },
+  {
+   "text": "ゆき",
+   "phonemes": "jɯkʲi"
+  },
+  {
+   "text": "はな",
+   "phonemes": "hana"
+  },
+  {
+   "text": "くさ",
+   "phonemes": "kɯsa"
+  },
+  {
+   "text": "とり",
+   "phonemes": "toɾʲi"
+  },
+  {
+   "text": "いぬ",
+   "phonemes": "inɯ"
+  },
+  {
+   "text": "うま",
+   "phonemes": "ɯma"
+  },
+  {
+   "text": "うし",
+   "phonemes": "ɯɕi"
+  },
+  {
+   "text": "ぶた",
+   "phonemes": "bɯta"
+  },
+  {
+   "text": "さる",
+   "phonemes": "saɾɯ"
+  },
+  {
+   "text": "くま",
+   "phonemes": "kɯma"
+  },
+  {
+   "text": "うさぎ",
+   "phonemes": "ɯsaɡʲi"
+  },
+  {
+   "text": "せかい",
+   "phonemes": "sekai"
+  },
+  {
+   "text": "にほん",
+   "phonemes": "ɲihoɴ"
+  },
+  {
+   "text": "かぞく",
+   "phonemes": "kaʣokɯ"
+  },
+  {
+   "text": "じてんしゃ",
+   "phonemes": "ʥiteɴɕa"
+  },
+  {
+   "text": "くるま",
+   "phonemes": "kɯɾɯma"
+  },
+  {
+   "text": "おてら",
+   "phonemes": "oteɾa"
+  },
+  {
+   "text": "じんじゃ",
+   "phonemes": "ʥiɲʥa"
+  },
+  {
+   "text": "まつり",
+   "phonemes": "maʦɨɾʲi"
+  },
+  {
+   "text": "はなび",
+   "phonemes": "hanabʲi"
+  },
+  {
+   "text": "たべもの",
+   "phonemes": "tabemono"
+  },
+  {
+   "text": "のみもの",
+   "phonemes": "nomʲimono"
+  },
+  {
+   "text": "しんもつ",
+   "phonemes": "ɕimmoʦɨ"
+  },
+  {
+   "text": "くんみん",
+   "phonemes": "kɯmmʲiɴ"
+  },
+  {
+   "text": "さんぷく",
+   "phonemes": "sampɯkɯ"
+  },
+  {
+   "text": "さんばん",
+   "phonemes": "sambaɴ"
+  },
+  {
+   "text": "ぶんべん",
+   "phonemes": "bɯmbeɴ"
+  },
+  {
+   "text": "えんぴつ",
+   "phonemes": "empʲiʦɨ"
+  },
+  {
+   "text": "ちゃんこく",
+   "phonemes": "ʨaŋkokɯ"
+  },
+  {
+   "text": "かんがえぬ",
+   "phonemes": "kaŋɡaenɯ"
+  },
+  {
+   "text": "かんきゃく",
+   "phonemes": "kaŋkʲakɯ"
+  },
+  {
+   "text": "へんじ",
+   "phonemes": "heɲʥi"
+  },
+  {
+   "text": "めんちん",
+   "phonemes": "meɲʨiɴ"
+  },
+  {
+   "text": "けんじ",
+   "phonemes": "keɲʥi"
+  },
+  {
+   "text": "かろんじぬ",
+   "phonemes": "kaɾoɲʥinɯ"
+  },
+  {
+   "text": "おらんだ",
+   "phonemes": "oɾanda"
+  },
+  {
+   "text": "あんない",
+   "phonemes": "annai"
+  },
+  {
+   "text": "じゅんぜ",
+   "phonemes": "ʥɨɴʣe"
+  },
+  {
+   "text": "うんら",
+   "phonemes": "ɯnɾa"
+  },
+  {
+   "text": "つみこんで",
+   "phonemes": "ʦɨmʲikonde"
+  },
+  {
+   "text": "みかん",
+   "phonemes": "mʲikaɴ"
+  },
+  {
+   "text": "ぺん",
+   "phonemes": "peɴ"
+  },
+  {
+   "text": "さぶん",
+   "phonemes": "sabɯɴ"
+  },
+  {
+   "text": "むせん",
+   "phonemes": "mɯseɴ"
+  },
+  {
+   "text": "わうごん",
+   "phonemes": "βaɯɡoɴ"
+  },
+  {
+   "text": "あっさり",
+   "phonemes": "aʔsaɾʲi"
+  },
+  {
+   "text": "きって",
+   "phonemes": "kʲiʔte"
+  },
+  {
+   "text": "ほっぺ",
+   "phonemes": "hoʔpe"
+  },
+  {
+   "text": "みっけれ",
+   "phonemes": "mʲiʔkeɾe"
+  },
+  {
+   "text": "ひっぱり",
+   "phonemes": "çiʔpaɾʲi"
+  },
+  {
+   "text": "いつわった",
+   "phonemes": "iʦɨβaʔta"
+  },
+  {
+   "text": "りゃくだつ",
+   "phonemes": "ɾʲakɯdaʦɨ"
+  },
+  {
+   "text": "てきしょ",
+   "phonemes": "tekʲiɕo"
+  },
+  {
+   "text": "こしょ",
+   "phonemes": "koɕo"
+  },
+  {
+   "text": "コーヒー",
+   "phonemes": "koːçiː"
+  },
+  {
+   "text": "ケーキ",
+   "phonemes": "keːkʲi"
+  },
+  {
+   "text": "カタカナ",
+   "phonemes": "katakana"
+  },
+  {
+   "text": "コンピューター",
+   "phonemes": "kompʲɨːtaː"
+  },
+  {
+   "text": "テレビ",
+   "phonemes": "teɾebʲi"
+  },
+  {
+   "text": "カメラ",
+   "phonemes": "kameɾa"
+  },
+  {
+   "text": "パソコン",
+   "phonemes": "pasokoɴ"
+  },
+  {
+   "text": "インターネット",
+   "phonemes": "intaːneʔto"
+  },
+  {
+   "text": "ゲーム",
+   "phonemes": "ɡeːmɯ"
+  },
+  {
+   "text": "アニメ",
+   "phonemes": "aɲime"
+  },
+  {
+   "text": "ニュース",
+   "phonemes": "ɲɨːsɨ"
+  },
+  {
+   "text": "サッカー",
+   "phonemes": "saʔkaː"
+  },
+  {
+   "text": "ピアノ",
+   "phonemes": "pʲiano"
+  },
+  {
+   "text": "ギター",
+   "phonemes": "ɡʲitaː"
+  },
+  {
+   "text": "レストラン",
+   "phonemes": "ɾesɨtoɾaɴ"
+  },
+  {
+   "text": "メニュー",
+   "phonemes": "meɲɨː"
+  },
+  {
+   "text": "フォーク",
+   "phonemes": "ɸoːkɯ"
+  },
+  {
+   "text": "バナナ",
+   "phonemes": "banana"
+  },
+  {
+   "text": "リンゴ",
+   "phonemes": "ɾʲiŋɡo"
+  },
+  {
+   "text": "オレンジ",
+   "phonemes": "oɾeɲʥi"
+  },
+  {
+   "text": "レモン",
+   "phonemes": "ɾemoɴ"
+  },
+  {
+   "text": "トマト",
+   "phonemes": "tomato"
+  },
+  {
+   "text": "キャベツ",
+   "phonemes": "kʲabeʦɨ"
+  },
+  {
+   "text": "サラダ",
+   "phonemes": "saɾada"
+  },
+  {
+   "text": "パン",
+   "phonemes": "paɴ"
+  },
+  {
+   "text": "チョコレート",
+   "phonemes": "ʨokoɾeːto"
+  },
+  {
+   "text": "ヨーグルト",
+   "phonemes": "joːɡɯɾɯto"
+  },
+  {
+   "text": "ジュース",
+   "phonemes": "ʥɨːsɨ"
+  },
+  {
+   "text": "ビール",
+   "phonemes": "bʲiːɾɯ"
+  },
+  {
+   "text": "ワイン",
+   "phonemes": "βaiɴ"
+  },
+  {
+   "text": "ミルク",
+   "phonemes": "mʲiɾɯkɯ"
+  },
+  {
+   "text": "ハンバーガー",
+   "phonemes": "hambaːɡaː"
+  },
+  {
+   "text": "ピザ",
+   "phonemes": "pʲiʣa"
+  },
+  {
+   "text": "パスタ",
+   "phonemes": "pasɨta"
+  },
+  {
+   "text": "スプーン",
+   "phonemes": "sɨpɯːɴ"
+  },
+  {
+   "text": "ナイフ",
+   "phonemes": "naiɸɯ"
+  },
+  {
+   "text": "キッテ",
+   "phonemes": "kʲiʔte"
+  },
+  {
+   "text": "シンブン",
+   "phonemes": "ɕimbɯɴ"
+  },
+  {
+   "text": "カンタン",
+   "phonemes": "kantaɴ"
+  },
+  {
+   "text": "ガッコー",
+   "phonemes": "ɡaʔkoː"
+  },
+  {
+   "text": "チケット",
+   "phonemes": "ʨikeʔto"
+  },
+  {
+   "text": "ペット",
+   "phonemes": "peʔto"
+  },
+  {
+   "text": "ベッド",
+   "phonemes": "beʔdo"
+  },
+  {
+   "text": "カップ",
+   "phonemes": "kaʔpɯ"
+  },
+  {
+   "text": "ロボット",
+   "phonemes": "ɾoboʔto"
+  },
+  {
+   "text": "バッグ",
+   "phonemes": "baʔɡɯ"
+  },
+  {
+   "text": "カッコ",
+   "phonemes": "kaʔko"
+  },
+  {
+   "text": "デンワ",
+   "phonemes": "deɴβa"
+  },
+  {
+   "text": "ジテンシャ",
+   "phonemes": "ʥiteɴɕa"
+  },
+  {
+   "text": "ｺｰﾋｰ",
+   "phonemes": "koːçiː"
+  },
+  {
+   "text": "ﾊﾝﾊﾞｰｶﾞｰ",
+   "phonemes": "hambaːɡaː"
+  },
+  {
+   "text": "ﾃｽﾄ",
+   "phonemes": "tesɨto"
+  },
+  {
+   "text": "ｺﾝﾋﾟｭｰﾀｰ",
+   "phonemes": "kompʲɨːtaː"
+  },
+  {
+   "text": "Hello",
+   "phonemes": "Hello"
+  },
+  {
+   "text": "hello world",
+   "phonemes": "hello world"
+  },
+  {
+   "text": "ABC",
+   "phonemes": "ABC"
+  },
+  {
+   "text": "ok",
+   "phonemes": "ok"
+  },
+  {
+   "text": "OK!",
+   "phonemes": "OK!"
+  },
+  {
+   "text": "don't",
+   "phonemes": "don ' t"
+  },
+  {
+   "text": "Test",
+   "phonemes": "Test"
+  },
+  {
+   "text": "A1",
+   "phonemes": "A iʨi"
+  },
+  {
+   "text": "テスト。",
+   "phonemes": "tesɨto"
+  },
+  {
+   "text": "テスト！",
+   "phonemes": "tesɨto!"
+  },
+  {
+   "text": "テスト？",
+   "phonemes": "tesɨto?"
+  },
+  {
+   "text": "（テスト）",
+   "phonemes": "«tesɨto»"
+  },
+  {
+   "text": "「テスト」",
+   "phonemes": "tesɨto"
+  },
+  {
+   "text": "テスト・テスト",
+   "phonemes": "tesɨto tesɨto"
+  },
+  {
+   "text": "、。！？",
+   "phonemes": "!?"
+  },
+  {
+   "text": "（）、。",
+   "phonemes": "«»"
+  },
+  {
+   "text": "あ、い。",
+   "phonemes": "a i"
+  },
+  {
+   "text": "カタカナひらがな",
+   "phonemes": "katakana çiɾaɡana"
+  },
+  {
+   "text": "0",
+   "phonemes": "ʣeɾo"
+  },
+  {
+   "text": "1",
+   "phonemes": "iʨi"
+  },
+  {
+   "text": "2",
+   "phonemes": "ɲi"
+  },
+  {
+   "text": "3",
+   "phonemes": "saɴ"
+  },
+  {
+   "text": "4",
+   "phonemes": "joɴ"
+  },
+  {
+   "text": "5",
+   "phonemes": "ɡo"
+  },
+  {
+   "text": "6",
+   "phonemes": "ɾokɯ"
+  },
+  {
+   "text": "8",
+   "phonemes": "haʨi"
+  }
+ ],
+ "knownDivergent": [
+  {
+   "text": "世界",
+   "phonemes": "sekai",
+   "reason": "MeCab kanji reading (せかい) needs the unidic dictionary"
+  },
+  {
+   "text": "こんにちは",
+   "phonemes": "koɲɲiʨiβa",
+   "reason": "MeCab interjection reading コンニチワ (は -> わ)"
+  },
+  {
+   "text": "ありがとう",
+   "phonemes": "aɾʲiɡatoː",
+   "reason": "MeCab lexical long vowel ありがとー"
+  },
+  {
+   "text": "がっこう",
+   "phonemes": "ɡaʔkoː",
+   "reason": "MeCab lexical long vowel がっこー"
+  },
+  {
+   "text": "せんせい",
+   "phonemes": "seɴseː",
+   "reason": "MeCab lexical long vowel せんせー"
+  },
+  {
+   "text": "とうきょう",
+   "phonemes": "toːkʲoː",
+   "reason": "MeCab lexical long vowel + kanji reading"
+  },
+  {
+   "text": "ねこ",
+   "phonemes": "ne ko",
+   "reason": "MeCab morpheme split ね/こ"
+  },
+  {
+   "text": "ともだち",
+   "phonemes": "tomodaʨi",
+   "reason": "MeCab morpheme split とも/だち"
+  },
+  {
+   "text": "でんしゃ",
+   "phonemes": "deɴɕa",
+   "reason": "MeCab morpheme split + long vowel"
+  },
+  {
+   "text": "7",
+   "phonemes": "na na",
+   "reason": "MeCab reads なな as な/な"
+  },
+  {
+   "text": "9",
+   "phonemes": "kʲɨː",
+   "reason": "MeCab lexical long vowel きゅー"
+  },
+  {
+   "text": "123",
+   "phonemes": "çakɯ ɲiʥɨːsaɴ",
+   "reason": "MeCab morpheme split + long vowels of the num2kana reading"
+  }
+ ],
+ "num2kana": [
+  {
+   "digits": "0",
+   "hiragana": "ゼロ"
+  },
+  {
+   "digits": "1",
+   "hiragana": "いち"
+  },
+  {
+   "digits": "2",
+   "hiragana": "に"
+  },
+  {
+   "digits": "3",
+   "hiragana": "さん"
+  },
+  {
+   "digits": "4",
+   "hiragana": "よん"
+  },
+  {
+   "digits": "5",
+   "hiragana": "ご"
+  },
+  {
+   "digits": "6",
+   "hiragana": "ろく"
+  },
+  {
+   "digits": "7",
+   "hiragana": "なな"
+  },
+  {
+   "digits": "8",
+   "hiragana": "はち"
+  },
+  {
+   "digits": "9",
+   "hiragana": "きゅう"
+  },
+  {
+   "digits": "10",
+   "hiragana": "じゅう"
+  },
+  {
+   "digits": "11",
+   "hiragana": "じゅういち"
+  },
+  {
+   "digits": "12",
+   "hiragana": "じゅうに"
+  },
+  {
+   "digits": "15",
+   "hiragana": "じゅうご"
+  },
+  {
+   "digits": "20",
+   "hiragana": "にじゅう"
+  },
+  {
+   "digits": "21",
+   "hiragana": "にじゅういち"
+  },
+  {
+   "digits": "30",
+   "hiragana": "さんじゅう"
+  },
+  {
+   "digits": "90",
+   "hiragana": "きゅうじゅう"
+  },
+  {
+   "digits": "100",
+   "hiragana": "ひゃく"
+  },
+  {
+   "digits": "101",
+   "hiragana": "ひゃくいち"
+  },
+  {
+   "digits": "110",
+   "hiragana": "ひゃくじゅう"
+  },
+  {
+   "digits": "123",
+   "hiragana": "ひゃくにじゅうさん"
+  },
+  {
+   "digits": "300",
+   "hiragana": "さんびゃく"
+  },
+  {
+   "digits": "600",
+   "hiragana": "ろっぴゃく"
+  },
+  {
+   "digits": "800",
+   "hiragana": "はっぴゃく"
+  },
+  {
+   "digits": "999",
+   "hiragana": "きゅうひゃくきゅうじゅうきゅう"
+  },
+  {
+   "digits": "1000",
+   "hiragana": "せん"
+  },
+  {
+   "digits": "1001",
+   "hiragana": "せんいち"
+  },
+  {
+   "digits": "1234",
+   "hiragana": "せんにひゃくさんじゅうよん"
+  },
+  {
+   "digits": "2000",
+   "hiragana": "にせん"
+  },
+  {
+   "digits": "3000",
+   "hiragana": "さんぜん"
+  },
+  {
+   "digits": "8000",
+   "hiragana": "はっせん"
+  },
+  {
+   "digits": "9999",
+   "hiragana": "きゅうせんきゅうひゃくきゅうじゅうきゅう"
+  },
+  {
+   "digits": "10000",
+   "hiragana": "いちまん"
+  },
+  {
+   "digits": "12345",
+   "hiragana": "いちまんにせんさんびゃくよんじゅうご"
+  },
+  {
+   "digits": "100000",
+   "hiragana": "じゅうまん"
+  },
+  {
+   "digits": "1000000",
+   "hiragana": "ひゃくまん"
+  },
+  {
+   "digits": "10000000",
+   "hiragana": "いっせんまん"
+  },
+  {
+   "digits": "100000000",
+   "hiragana": "いちおく"
+  },
+  {
+   "digits": "123456789",
+   "hiragana": "いちおくにせんさんびゃくよんじゅうごまんろくせんななひゃくはちじゅうきゅう"
+  },
+  {
+   "digits": "999999999",
+   "hiragana": "きゅうおくきゅうせんきゅうひゃくきゅうじゅうきゅうまんきゅうせんきゅうひゃくきゅうじゅうきゅう"
+  },
+  {
+   "digits": "3.14",
+   "hiragana": "さんてんいちよん"
+  },
+  {
+   "digits": "100.5",
+   "hiragana": "ひゃくてんご"
+  }
+ ]
+}

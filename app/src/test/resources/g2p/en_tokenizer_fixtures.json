@@ -1,0 +1,4802 @@
+[
+ {
+  "text": "don't",
+  "tags": [
+   [
+    "do",
+    "",
+    "VBP"
+   ],
+   [
+    "n't",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "dˈOnt"
+ },
+ {
+  "text": "can't",
+  "tags": [
+   [
+    "ca",
+    "",
+    "MD"
+   ],
+   [
+    "n't",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "kˈænt"
+ },
+ {
+  "text": "I'm",
+  "tags": [
+   [
+    "I",
+    "",
+    "PRP"
+   ],
+   [
+    "'m",
+    "",
+    "VBP"
+   ]
+  ],
+  "phonemes": "ˌIm"
+ },
+ {
+  "text": "we've",
+  "tags": [
+   [
+    "we",
+    "",
+    "PRP"
+   ],
+   [
+    "'ve",
+    "",
+    "VBP"
+   ]
+  ],
+  "phonemes": "wiv"
+ },
+ {
+  "text": "they'll",
+  "tags": [
+   [
+    "they",
+    "",
+    "PRP"
+   ],
+   [
+    "'ll",
+    "",
+    "MD"
+   ]
+  ],
+  "phonemes": "ðAl"
+ },
+ {
+  "text": "won't",
+  "tags": [
+   [
+    "wo",
+    "",
+    "MD"
+   ],
+   [
+    "n't",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "wˈOnt"
+ },
+ {
+  "text": "gonna",
+  "tags": [
+   [
+    "gon",
+    "",
+    "VBG"
+   ],
+   [
+    "na",
+    "",
+    "TO"
+   ]
+  ],
+  "phonemes": "ɡˈʌnə"
+ },
+ {
+  "text": "wanna",
+  "tags": [
+   [
+    "wanna",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "wˈɑnə"
+ },
+ {
+  "text": "gimme",
+  "tags": [
+   [
+    "gimme",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ɡˈɪmi"
+ },
+ {
+  "text": "o'clock",
+  "tags": [
+   [
+    "o'clock",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "əklˈɑk"
+ },
+ {
+  "text": "'tis",
+  "tags": [
+   [
+    "'",
+    "",
+    "``"
+   ],
+   [
+    "tis",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "“tˈiz"
+ },
+ {
+  "text": "cannot",
+  "tags": [
+   [
+    "can",
+    "",
+    "MD"
+   ],
+   [
+    "not",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "kənˈɑt"
+ },
+ {
+  "text": "ain't",
+  "tags": [
+   [
+    "ai",
+    "",
+    "VBP"
+   ],
+   [
+    "n't",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "ˈAnt"
+ },
+ {
+  "text": "y'all",
+  "tags": [
+   [
+    "y'",
+    "",
+    "PRP"
+   ],
+   [
+    "all",
+    "",
+    "PRP"
+   ]
+  ],
+  "phonemes": "jˈɔl"
+ },
+ {
+  "text": "shouldn't've",
+  "tags": [
+   [
+    "should",
+    "",
+    "MD"
+   ],
+   [
+    "n't",
+    "",
+    "RB"
+   ],
+   [
+    "'ve",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "rock'n'roll",
+  "tags": [
+   [
+    "rock'n'roll",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "I don't think we've seen them, they'll be back.",
+  "tags": [
+   [
+    "I",
+    " ",
+    "PRP"
+   ],
+   [
+    "do",
+    "",
+    "VBP"
+   ],
+   [
+    "n't",
+    " ",
+    "RB"
+   ],
+   [
+    "think",
+    " ",
+    "VB"
+   ],
+   [
+    "we",
+    "",
+    "PRP"
+   ],
+   [
+    "'ve",
+    " ",
+    "VBP"
+   ],
+   [
+    "seen",
+    " ",
+    "VBN"
+   ],
+   [
+    "them",
+    "",
+    "PRP"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "they",
+    "",
+    "PRP"
+   ],
+   [
+    "'ll",
+    " ",
+    "MD"
+   ],
+   [
+    "be",
+    " ",
+    "VB"
+   ],
+   [
+    "back",
+    "",
+    "RB"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˌI dˈOnt θˈɪŋk wiv sˈin ðˌɛm, ðAl bi bˈæk."
+ },
+ {
+  "text": "Don't worry, can't stop, won't stop.",
+  "tags": [
+   [
+    "Do",
+    "",
+    "VBP"
+   ],
+   [
+    "n't",
+    " ",
+    "RB"
+   ],
+   [
+    "worry",
+    "",
+    "VB"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "ca",
+    "",
+    "MD"
+   ],
+   [
+    "n't",
+    " ",
+    "RB"
+   ],
+   [
+    "stop",
+    "",
+    "VB"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "wo",
+    "",
+    "MD"
+   ],
+   [
+    "n't",
+    " ",
+    "RB"
+   ],
+   [
+    "stop",
+    "",
+    "VB"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "dˈOnt wˈɜɹi, kˈænt stˈɑp, wOnt stˈɑp."
+ },
+ {
+  "text": "I'm sure we've all gotta go.",
+  "tags": [
+   [
+    "I",
+    "",
+    "PRP"
+   ],
+   [
+    "'m",
+    " ",
+    "VBP"
+   ],
+   [
+    "sure",
+    " ",
+    "JJ"
+   ],
+   [
+    "we",
+    "",
+    "PRP"
+   ],
+   [
+    "'ve",
+    " ",
+    "VBP"
+   ],
+   [
+    "all",
+    " ",
+    "DT"
+   ],
+   [
+    "got",
+    "",
+    "VBN"
+   ],
+   [
+    "ta",
+    " ",
+    "TO"
+   ],
+   [
+    "go",
+    "",
+    "VB"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˌIm ʃˈʊɹ wiv ˈɔl ɡˈɑTə ɡˌO."
+ },
+ {
+  "text": "Gonna gimme a hand?",
+  "tags": [
+   [
+    "Gon",
+    "",
+    "NN"
+   ],
+   [
+    "na",
+    " ",
+    "TO"
+   ],
+   [
+    "gimme",
+    " ",
+    "VB"
+   ],
+   [
+    "a",
+    " ",
+    "DT"
+   ],
+   [
+    "hand",
+    "",
+    "NN"
+   ],
+   [
+    "?",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ɡˈʌnə ɡˈɪmi ɐ hˈænd?"
+ },
+ {
+  "text": "the dog's bone",
+  "tags": [
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "dog",
+    "",
+    "NN"
+   ],
+   [
+    "'s",
+    " ",
+    "POS"
+   ],
+   [
+    "bone",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ðə dˈɔɡz bˈOn"
+ },
+ {
+  "text": "the dogs' bones",
+  "tags": [
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "dogs",
+    "",
+    "NNS"
+   ],
+   [
+    "'",
+    " ",
+    "POS"
+   ],
+   [
+    "bones",
+    "",
+    "NNS"
+   ]
+  ],
+  "phonemes": "ðə dˈɔɡz bˈOnz"
+ },
+ {
+  "text": "James' book",
+  "tags": [
+   [
+    "James",
+    "",
+    "NNP"
+   ],
+   [
+    "'",
+    " ",
+    "POS"
+   ],
+   [
+    "book",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ʤˈAmz bˈʊk"
+ },
+ {
+  "text": "James's book",
+  "tags": [
+   [
+    "James",
+    "",
+    "NNP"
+   ],
+   [
+    "'s",
+    " ",
+    "POS"
+   ],
+   [
+    "book",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ʤˈAmzᵻz bˈʊk"
+ },
+ {
+  "text": "it's the cat's pajamas.",
+  "tags": [
+   [
+    "it",
+    "",
+    "PRP"
+   ],
+   [
+    "'s",
+    " ",
+    "VBZ"
+   ],
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "cat",
+    "",
+    "NN"
+   ],
+   [
+    "'s",
+    " ",
+    "POS"
+   ],
+   [
+    "pajamas",
+    "",
+    "NNS"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ɪts ðə kˈæts pəʤˈɑməz."
+ },
+ {
+  "text": "well-known",
+  "tags": [
+   [
+    "well",
+    "",
+    "RB"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "known",
+    "",
+    "VBN"
+   ]
+  ],
+  "phonemes": "wˌɛlnˈOn"
+ },
+ {
+  "text": "state-of-the-art",
+  "tags": [
+   [
+    "state",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "of",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "the",
+    "",
+    "DT"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "art",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "stˈAtʌvðiˈɑɹt"
+ },
+ {
+  "text": "mother-in-law",
+  "tags": [
+   [
+    "mother",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "in",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "law",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "mˈʌðəɹənlˌɔ"
+ },
+ {
+  "text": "re-enter",
+  "tags": [
+   [
+    "re",
+    "",
+    "VB"
+   ],
+   [
+    "-",
+    "",
+    "VB"
+   ],
+   [
+    "enter",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": "ɹiˈɛntəɹ"
+ },
+ {
+  "text": "co-operate",
+  "tags": [
+   [
+    "co",
+    "",
+    "VB"
+   ],
+   [
+    "-",
+    "",
+    "VB"
+   ],
+   [
+    "operate",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": "kˌOˈɑpəɹˌAt"
+ },
+ {
+  "text": "a-b-c",
+  "tags": [
+   [
+    "a",
+    "",
+    "LS"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "c",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˌAbˈisˈi"
+ },
+ {
+  "text": "twenty-one",
+  "tags": [
+   [
+    "twenty",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "one",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "twˌɛntiwˈʌn"
+ },
+ {
+  "text": "up-to-date well-known state-of-the-art",
+  "tags": [
+   [
+    "up",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "to",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "date",
+    " ",
+    "NN"
+   ],
+   [
+    "well",
+    "",
+    "RB"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "known",
+    " ",
+    "VBN"
+   ],
+   [
+    "state",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "of",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "the",
+    "",
+    "DT"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "art",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˌʌptədˈAt wˌɛlnˈOn stˈAtʌvðiˈɑɹt"
+ },
+ {
+  "text": "The well-known state-of-the-art system works.",
+  "tags": [
+   [
+    "The",
+    " ",
+    "DT"
+   ],
+   [
+    "well",
+    "",
+    "RB"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "known",
+    " ",
+    "VBN"
+   ],
+   [
+    "state",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "of",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "the",
+    "",
+    "DT"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "art",
+    " ",
+    "NN"
+   ],
+   [
+    "system",
+    " ",
+    "NN"
+   ],
+   [
+    "works",
+    "",
+    "VBZ"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ðə wˌɛlnˈOn stˈAtʌvðiˈɑɹt sˈɪstəm wˈɜɹks."
+ },
+ {
+  "text": "e-mail",
+  "tags": [
+   [
+    "e",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "NN"
+   ],
+   [
+    "mail",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈimˌAl"
+ },
+ {
+  "text": "X-ray",
+  "tags": [
+   [
+    "X",
+    "",
+    "NNS"
+   ],
+   [
+    "-",
+    "",
+    "NN"
+   ],
+   [
+    "ray",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈɛksɹˌA"
+ },
+ {
+  "text": "https://example.com/a-b?q=1",
+  "tags": [
+   [
+    "https://example.com/a-b?q=1",
+    "",
+    "NNS"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "http://example.com",
+  "tags": [
+   [
+    "http://example.com",
+    "",
+    "ADD"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "www.example.com",
+  "tags": [
+   [
+    "www.example.com",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "example.com",
+  "tags": [
+   [
+    "example.com",
+    "",
+    "ADD"
+   ]
+  ],
+  "phonemes": "ɪɡzˈæmpəldˌɑtkˈɑm"
+ },
+ {
+  "text": "https://example.com/a-b?q=1 and www.example.com",
+  "tags": [
+   [
+    "https://example.com/a-b?q=1",
+    " ",
+    "NNP"
+   ],
+   [
+    "and",
+    " ",
+    "CC"
+   ],
+   [
+    "www.example.com",
+    "",
+    "NNS"
+   ]
+  ],
+  "phonemes": " ænd "
+ },
+ {
+  "text": "a.b@example.co.uk",
+  "tags": [
+   [
+    "a.b@example.co.uk",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": "ˌAbˈi æt ɪɡzˈæmpəl sˌiˌOjˌukˈA"
+ },
+ {
+  "text": "test@gmail.com",
+  "tags": [
+   [
+    "test@gmail.com",
+    "",
+    "ADD"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "first.last+tag@sub.example.org",
+  "tags": [
+   [
+    "first.last+tag@sub.example.org",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "fˈɜɹst lˈæst plˈʌs tˈæɡ æt sˈʌb ɪɡzˈæmpəl ˈɔɹɡ"
+ },
+ {
+  "text": "Write to a.b@example.co.uk or https://example.com/a-b?q=1 now.",
+  "tags": [
+   [
+    "Write",
+    " ",
+    "VB"
+   ],
+   [
+    "to",
+    " ",
+    "TO"
+   ],
+   [
+    "a.b@example.co.uk",
+    " ",
+    "VB"
+   ],
+   [
+    "or",
+    " ",
+    "CC"
+   ],
+   [
+    "https://example.com/a-b?q=1",
+    " ",
+    "NNP"
+   ],
+   [
+    "now",
+    "",
+    "RB"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ɹˈIt tʊ ˌAbˈi æt ɪɡzˈæmpəl sˌiˌOjˌukˈA ɔɹ  nˈW."
+ },
+ {
+  "text": "1,000",
+  "tags": [
+   [
+    "1,000",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn θˈWzᵊnd"
+ },
+ {
+  "text": "3.5",
+  "tags": [
+   [
+    "3.5",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "θɹˈi pYnt fˈIv"
+ },
+ {
+  "text": "3.5%",
+  "tags": [
+   [
+    "3.5",
+    "",
+    "CD"
+   ],
+   [
+    "%",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "θɹˈi pYnt fˈIv pəɹsˈɛnt"
+ },
+ {
+  "text": "$5.50",
+  "tags": [
+   [
+    "$",
+    "",
+    "$"
+   ],
+   [
+    "5.50",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "fˈIv dˈɑləɹz ænd fˈɪfti sˈɛnts"
+ },
+ {
+  "text": "2nd",
+  "tags": [
+   [
+    "2nd",
+    "",
+    "JJ"
+   ]
+  ],
+  "phonemes": "sˈɛkənd"
+ },
+ {
+  "text": "1990s",
+  "tags": [
+   [
+    "1990s",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "nˌIntˈin nˈIndiz"
+ },
+ {
+  "text": "1st",
+  "tags": [
+   [
+    "1st",
+    "",
+    "JJ"
+   ]
+  ],
+  "phonemes": "fˈɜɹst"
+ },
+ {
+  "text": "22nd",
+  "tags": [
+   [
+    "22nd",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "twˈɛnti sˈɛkənd"
+ },
+ {
+  "text": "103rd",
+  "tags": [
+   [
+    "103rd",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "wˈʌn hˈʌndɹəd θˈɜɹd"
+ },
+ {
+  "text": "4th",
+  "tags": [
+   [
+    "4th",
+    "",
+    "JJ"
+   ]
+  ],
+  "phonemes": "fˈɔɹθ"
+ },
+ {
+  "text": "1,234,567",
+  "tags": [
+   [
+    "1,234,567",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn mˈɪljᵊn tˈu hˈʌndɹəd θˈɜɹTi fˈɔɹ θˈWzᵊnd fˈIv hˈʌndɹəd sˈɪksti sˈɛvən"
+ },
+ {
+  "text": "3.14159",
+  "tags": [
+   [
+    "3.14159",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "θɹˈi pYnt wˈʌn fˈɔɹ wˈʌn fˈIv nˈIn"
+ },
+ {
+  "text": "$1",
+  "tags": [
+   [
+    "$",
+    "",
+    "$"
+   ],
+   [
+    "1",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn dˈɑləɹ"
+ },
+ {
+  "text": "$1,000",
+  "tags": [
+   [
+    "$",
+    "",
+    "$"
+   ],
+   [
+    "1,000",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn θˈWzᵊnd dˈɑləɹz"
+ },
+ {
+  "text": "£10",
+  "tags": [
+   [
+    "£",
+    "",
+    "$"
+   ],
+   [
+    "10",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "tˈɛn pˈWndz"
+ },
+ {
+  "text": "€5",
+  "tags": [
+   [
+    "€",
+    "",
+    "$"
+   ],
+   [
+    "5",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "fˈIv jˈʊɹOz"
+ },
+ {
+  "text": "50%",
+  "tags": [
+   [
+    "50",
+    "",
+    "CD"
+   ],
+   [
+    "%",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "fˈɪfti pəɹsˈɛnt"
+ },
+ {
+  "text": "100.5%",
+  "tags": [
+   [
+    "100.5",
+    "",
+    "CD"
+   ],
+   [
+    "%",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "wˈʌn hˈʌndɹəd pYnt fˈIv pəɹsˈɛnt"
+ },
+ {
+  "text": "+5",
+  "tags": [
+   [
+    "+5",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "plˈʌs fˈIv"
+ },
+ {
+  "text": "-5",
+  "tags": [
+   [
+    "-5",
+    "",
+    "UH"
+   ]
+  ],
+  "phonemes": "mˈInəs fˈIv"
+ },
+ {
+  "text": ".5",
+  "tags": [
+   [
+    ".5",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "pYnt fˈIv"
+ },
+ {
+  "text": "5.",
+  "tags": [
+   [
+    "5",
+    "",
+    "LS"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "fˈIv."
+ },
+ {
+  "text": "2.5",
+  "tags": [
+   [
+    "2.5",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "tˈu pYnt fˈIv"
+ },
+ {
+  "text": "1/2",
+  "tags": [
+   [
+    "1/2",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn tˈu"
+ },
+ {
+  "text": "3+4",
+  "tags": [
+   [
+    "3",
+    "",
+    "CD"
+   ],
+   [
+    "+",
+    "",
+    "CD"
+   ],
+   [
+    "4",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "θɹˈi plˈʌs fˈɔɹ"
+ },
+ {
+  "text": "5-6",
+  "tags": [
+   [
+    "5",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "SYM"
+   ],
+   [
+    "6",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "fˈIvsˌɪks"
+ },
+ {
+  "text": "10:30",
+  "tags": [
+   [
+    "10:30",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "12/25/2020",
+  "tags": [
+   [
+    "12/25/2020",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "twˈɛlv twˈɛnti fˈIv twˈɛnti twˈɛnti"
+ },
+ {
+  "text": "It cost $5.50 and rose 3.5% by the 2nd of 1990s.",
+  "tags": [
+   [
+    "It",
+    " ",
+    "PRP"
+   ],
+   [
+    "cost",
+    " ",
+    "VBD"
+   ],
+   [
+    "$",
+    "",
+    "$"
+   ],
+   [
+    "5.50",
+    " ",
+    "CD"
+   ],
+   [
+    "and",
+    " ",
+    "CC"
+   ],
+   [
+    "rose",
+    " ",
+    "VBD"
+   ],
+   [
+    "3.5",
+    "",
+    "CD"
+   ],
+   [
+    "%",
+    " ",
+    "NN"
+   ],
+   [
+    "by",
+    " ",
+    "IN"
+   ],
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "2nd",
+    " ",
+    "NN"
+   ],
+   [
+    "of",
+    " ",
+    "IN"
+   ],
+   [
+    "1990s",
+    "",
+    "CD"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˌɪt kˈɔst fˈIv dˈɑləɹz ænd fˈɪfti sˈɛnts ænd ɹˈOz θɹˈi pYnt fˈIv pəɹsˈɛnt bI ðə sˈɛkənd ʌv nˌIntˈin nˈIndiz."
+ },
+ {
+  "text": "There were 1,000 people in 1990s.",
+  "tags": [
+   [
+    "There",
+    " ",
+    "EX"
+   ],
+   [
+    "were",
+    " ",
+    "VBD"
+   ],
+   [
+    "1,000",
+    " ",
+    "CD"
+   ],
+   [
+    "people",
+    " ",
+    "NNS"
+   ],
+   [
+    "in",
+    " ",
+    "IN"
+   ],
+   [
+    "1990s",
+    "",
+    "CD"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ðˌɛɹ wɜɹ wˈʌn θˈWzᵊnd pˈipᵊl ɪn nˌIntˈin nˈIndiz."
+ },
+ {
+  "text": "\"quoted\"",
+  "tags": [
+   [
+    "\"",
+    "",
+    "``"
+   ],
+   [
+    "quoted",
+    "",
+    "VBN"
+   ],
+   [
+    "\"",
+    "",
+    "''"
+   ]
+  ],
+  "phonemes": "“kwˈOTᵻd”"
+ },
+ {
+  "text": "“quoted”",
+  "tags": [
+   [
+    "“",
+    "",
+    "``"
+   ],
+   [
+    "quoted",
+    "",
+    "VBN"
+   ],
+   [
+    "”",
+    "",
+    "''"
+   ]
+  ],
+  "phonemes": "“kwˈOTᵻd”"
+ },
+ {
+  "text": "(parenthesized)",
+  "tags": [
+   [
+    "(",
+    "",
+    "-LRB-"
+   ],
+   [
+    "parenthesized",
+    "",
+    "VBN"
+   ],
+   [
+    ")",
+    "",
+    "-RRB-"
+   ]
+  ],
+  "phonemes": "(pəɹˈɛnθəsˌIzd)"
+ },
+ {
+  "text": "[bracketed]",
+  "tags": [
+   [
+    "[",
+    "",
+    "XX"
+   ],
+   [
+    "bracketed",
+    "",
+    "VBN"
+   ],
+   [
+    "]",
+    "",
+    "-RRB-"
+   ]
+  ],
+  "phonemes": ")"
+ },
+ {
+  "text": "{braced}",
+  "tags": [
+   [
+    "{",
+    "",
+    "-LRB-"
+   ],
+   [
+    "braced",
+    "",
+    "NNP"
+   ],
+   [
+    "}",
+    "",
+    "-RRB-"
+   ]
+  ],
+  "phonemes": "(bɹˈAst)"
+ },
+ {
+  "text": "...",
+  "tags": [
+   [
+    "...",
+    "",
+    ":"
+   ]
+  ],
+  "phonemes": "..."
+ },
+ {
+  "text": "Wait... what?",
+  "tags": [
+   [
+    "Wait",
+    "",
+    "VB"
+   ],
+   [
+    "...",
+    " ",
+    ":"
+   ],
+   [
+    "what",
+    "",
+    "WP"
+   ],
+   [
+    "?",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "wˈAt... wˌʌt?"
+ },
+ {
+  "text": "…",
+  "tags": [
+   [
+    "…",
+    "",
+    "NFP"
+   ]
+  ],
+  "phonemes": "…"
+ },
+ {
+  "text": "em—dash",
+  "tags": [
+   [
+    "em",
+    "",
+    "NNP"
+   ],
+   [
+    "—",
+    "",
+    ":"
+   ],
+   [
+    "dash",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈɛm—dˈæʃ"
+ },
+ {
+  "text": "en–dash",
+  "tags": [
+   [
+    "en",
+    "",
+    "LS"
+   ],
+   [
+    "–",
+    "",
+    ":"
+   ],
+   [
+    "dash",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈɛn—dˈæʃ"
+ },
+ {
+  "text": "a—b",
+  "tags": [
+   [
+    "a",
+    "",
+    "LS"
+   ],
+   [
+    "—",
+    "",
+    ":"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈA—bˈi"
+ },
+ {
+  "text": "a–b",
+  "tags": [
+   [
+    "a",
+    "",
+    "LS"
+   ],
+   [
+    "–",
+    "",
+    ":"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈA—bˈi"
+ },
+ {
+  "text": "--",
+  "tags": [
+   [
+    "--",
+    "",
+    ":"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "---",
+  "tags": [
+   [
+    "---",
+    "",
+    ":"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "`backtick`",
+  "tags": [
+   [
+    "`",
+    "",
+    "``"
+   ],
+   [
+    "backtick",
+    "",
+    "NN"
+   ],
+   [
+    "`",
+    "",
+    "''"
+   ]
+  ],
+  "phonemes": "“”"
+ },
+ {
+  "text": "‘single quoted’",
+  "tags": [
+   [
+    "‘",
+    "",
+    "``"
+   ],
+   [
+    "single",
+    " ",
+    "JJ"
+   ],
+   [
+    "quoted",
+    "",
+    "VBN"
+   ],
+   [
+    "’",
+    "",
+    "''"
+   ]
+  ],
+  "phonemes": "“sˈɪŋɡᵊl kwˈOTᵻd”"
+ },
+ {
+  "text": "Hello,world",
+  "tags": [
+   [
+    "Hello",
+    "",
+    "UH"
+   ],
+   [
+    ",",
+    "",
+    ","
+   ],
+   [
+    "world",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "həlˈO,wˈɜɹld"
+ },
+ {
+  "text": "a,b",
+  "tags": [
+   [
+    "a",
+    "",
+    "DT"
+   ],
+   [
+    ",",
+    "",
+    ","
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ɐ,bˈi"
+ },
+ {
+  "text": "end.",
+  "tags": [
+   [
+    "end",
+    "",
+    "NN"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˈɛnd."
+ },
+ {
+  "text": "...end",
+  "tags": [
+   [
+    "...",
+    "",
+    ":"
+   ],
+   [
+    "end",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "...ˈɛnd"
+ },
+ {
+  "text": "mid...dle",
+  "tags": [
+   [
+    "mid",
+    "",
+    "NNP"
+   ],
+   [
+    "...",
+    "",
+    "VBD"
+   ],
+   [
+    "dle",
+    "",
+    "VBP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "What?!",
+  "tags": [
+   [
+    "What",
+    "",
+    "WP"
+   ],
+   [
+    "?",
+    "",
+    "."
+   ],
+   [
+    "!",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "wˌʌt?!"
+ },
+ {
+  "text": "Really?!?",
+  "tags": [
+   [
+    "Really",
+    "",
+    "RB"
+   ],
+   [
+    "?",
+    "",
+    "."
+   ],
+   [
+    "!",
+    "",
+    "."
+   ],
+   [
+    "?",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ɹˈiᵊli?!?"
+ },
+ {
+  "text": "No!!!",
+  "tags": [
+   [
+    "No",
+    "",
+    "UH"
+   ],
+   [
+    "!",
+    "",
+    "."
+   ],
+   [
+    "!",
+    "",
+    "."
+   ],
+   [
+    "!",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "nˈO!!!"
+ },
+ {
+  "text": "Wait,,, what",
+  "tags": [
+   [
+    "Wait",
+    "",
+    "VB"
+   ],
+   [
+    ",",
+    "",
+    ","
+   ],
+   [
+    ",",
+    "",
+    ","
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "what",
+    "",
+    "WP"
+   ]
+  ],
+  "phonemes": "wˈAt,,, wˌʌt"
+ },
+ {
+  "text": "a.b.c",
+  "tags": [
+   [
+    "a.b.c",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ˌAbˌisˈi"
+ },
+ {
+  "text": "Mr. Smith went to Washington.",
+  "tags": [
+   [
+    "Mr.",
+    " ",
+    "NNP"
+   ],
+   [
+    "Smith",
+    " ",
+    "NNP"
+   ],
+   [
+    "went",
+    " ",
+    "VBD"
+   ],
+   [
+    "to",
+    " ",
+    "IN"
+   ],
+   [
+    "Washington",
+    "",
+    "NNP"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "mˈɪstəɹ smˈɪθ wˈɛnt tə wˈɔʃɪŋtən."
+ },
+ {
+  "text": "e.g. this",
+  "tags": [
+   [
+    "e.g.",
+    " ",
+    "RB"
+   ],
+   [
+    "this",
+    "",
+    "DT"
+   ]
+  ],
+  "phonemes": "ˌiʤˈi ðˈɪs"
+ },
+ {
+  "text": "This is e.g. fine.",
+  "tags": [
+   [
+    "This",
+    " ",
+    "DT"
+   ],
+   [
+    "is",
+    " ",
+    "VBZ"
+   ],
+   [
+    "e.g.",
+    " ",
+    "RB"
+   ],
+   [
+    "fine",
+    "",
+    "JJ"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ðˌɪs ɪz ˌiʤˈi fˈIn."
+ },
+ {
+  "text": "i.e. that",
+  "tags": [
+   [
+    "i.e.",
+    " ",
+    "FW"
+   ],
+   [
+    "that",
+    "",
+    "DT"
+   ]
+  ],
+  "phonemes": "ˌIˈi ðˈæt"
+ },
+ {
+  "text": "etc.",
+  "tags": [
+   [
+    "etc",
+    "",
+    "FW"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ɛtsˈɛTəɹə."
+ },
+ {
+  "text": "Ph.D.",
+  "tags": [
+   [
+    "Ph.D.",
+    "",
+    "LS"
+   ]
+  ],
+  "phonemes": "pˌiˌAʧdˈi"
+ },
+ {
+  "text": "a.k.a.",
+  "tags": [
+   [
+    "a.k.a",
+    "",
+    "UH"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˌAkˌAˈA."
+ },
+ {
+  "text": "U.S.",
+  "tags": [
+   [
+    "U.S.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "jˌuˈɛs"
+ },
+ {
+  "text": "U.S.A.",
+  "tags": [
+   [
+    "U.S.A.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "jˌuˌɛsˈA"
+ },
+ {
+  "text": "vs. them",
+  "tags": [
+   [
+    "vs.",
+    " ",
+    "IN"
+   ],
+   [
+    "them",
+    "",
+    "PRP"
+   ]
+  ],
+  "phonemes": "vˈɜɹsəs ðˌɛm"
+ },
+ {
+  "text": "3; 4: 5!",
+  "tags": [
+   [
+    "3",
+    "",
+    "CD"
+   ],
+   [
+    ";",
+    " ",
+    ":"
+   ],
+   [
+    "4",
+    "",
+    "CD"
+   ],
+   [
+    ":",
+    " ",
+    "SYM"
+   ],
+   [
+    "5",
+    "",
+    "CD"
+   ],
+   [
+    "!",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "θɹˈi;  fˈIv!"
+ },
+ {
+  "text": "a/b/c",
+  "tags": [
+   [
+    "a",
+    "",
+    "LS"
+   ],
+   [
+    "/",
+    "",
+    "SYM"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ],
+   [
+    "/",
+    "",
+    "SYM"
+   ],
+   [
+    "c",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈA bˈi sˈi"
+ },
+ {
+  "text": "A/B",
+  "tags": [
+   [
+    "A",
+    "",
+    "NN"
+   ],
+   [
+    "/",
+    "",
+    "SYM"
+   ],
+   [
+    "B",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈA bˈi"
+ },
+ {
+  "text": "C++",
+  "tags": [
+   [
+    "C++",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "sˈi plˈʌs plˈʌs"
+ },
+ {
+  "text": "C#",
+  "tags": [
+   [
+    "C",
+    "",
+    "NN"
+   ],
+   [
+    "#",
+    "",
+    "$"
+   ]
+  ],
+  "phonemes": "sˈi"
+ },
+ {
+  "text": "AT&T",
+  "tags": [
+   [
+    "AT&T",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈæt ænd tˈi"
+ },
+ {
+  "text": "R&D",
+  "tags": [
+   [
+    "R&D",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈɑɹ ænd dˈi"
+ },
+ {
+  "text": "#hashtag",
+  "tags": [
+   [
+    "#",
+    "",
+    "$"
+   ],
+   [
+    "hashtag",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "hˈæʃtˌæɡ"
+ },
+ {
+  "text": "@user",
+  "tags": [
+   [
+    "@user",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "æt jˈuzəɹ"
+ },
+ {
+  "text": "foo_bar",
+  "tags": [
+   [
+    "foo_bar",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "foo-bar",
+  "tags": [
+   [
+    "foo",
+    "",
+    "JJ"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "bar",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "foo.bar",
+  "tags": [
+   [
+    "foo.bar",
+    "",
+    "NNS"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "iPhone",
+  "tags": [
+   [
+    "iPhone",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈIfˌOn"
+ },
+ {
+  "text": "eBay",
+  "tags": [
+   [
+    "eBay",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ˈibˌA"
+ },
+ {
+  "text": "McDonald's",
+  "tags": [
+   [
+    "McDonald",
+    "",
+    "NNP"
+   ],
+   [
+    "'s",
+    "",
+    "POS"
+   ]
+  ],
+  "phonemes": "məkdˈɑnəldz"
+ },
+ {
+  "text": "O'Brien",
+  "tags": [
+   [
+    "O'Brien",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "x2",
+  "tags": [
+   [
+    "x2",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ˈɛks tˈu"
+ },
+ {
+  "text": "2x",
+  "tags": [
+   [
+    "2x",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "tˈu ˈɛks"
+ },
+ {
+  "text": "hello   world",
+  "tags": [
+   [
+    "hello",
+    " ",
+    "UH"
+   ],
+   [
+    "  ",
+    "",
+    "_SP"
+   ],
+   [
+    "world",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "həlˈO "
+ },
+ {
+  "text": "a  b",
+  "tags": [
+   [
+    "a",
+    " ",
+    "DT"
+   ],
+   [
+    " ",
+    "",
+    "_SP"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ɐ "
+ },
+ {
+  "text": "a\tb",
+  "tags": [
+   [
+    "a",
+    "",
+    "DT"
+   ],
+   [
+    "\t",
+    "",
+    "_SP"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "a\nb",
+  "tags": [
+   [
+    "a",
+    "",
+    "DT"
+   ],
+   [
+    "\n",
+    "",
+    "_SP"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "trailing  ",
+  "tags": [
+   [
+    "trailing",
+    " ",
+    "VBG"
+   ],
+   [
+    " ",
+    "",
+    "_SP"
+   ]
+  ],
+  "phonemes": "tɹˈAlɪŋ "
+ },
+ {
+  "text": "a \n b",
+  "tags": [
+   [
+    "a",
+    " ",
+    "DT"
+   ],
+   [
+    "\n ",
+    "",
+    "_SP"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ɐ "
+ },
+ {
+  "text": "a  ",
+  "tags": [
+   [
+    "a",
+    " ",
+    "DT"
+   ],
+   [
+    " ",
+    "",
+    "_SP"
+   ]
+  ],
+  "phonemes": "ɐ "
+ },
+ {
+  "text": "I read the book yesterday.",
+  "tags": [
+   [
+    "I",
+    " ",
+    "PRP"
+   ],
+   [
+    "read",
+    " ",
+    "VBP"
+   ],
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "book",
+    " ",
+    "NN"
+   ],
+   [
+    "yesterday",
+    "",
+    "NN"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˌI ɹˈɛd ðə bˈʊk jˈɛstəɹdˌA."
+ },
+ {
+  "text": "He will read it again.",
+  "tags": [
+   [
+    "He",
+    " ",
+    "PRP"
+   ],
+   [
+    "will",
+    " ",
+    "MD"
+   ],
+   [
+    "read",
+    " ",
+    "VB"
+   ],
+   [
+    "it",
+    " ",
+    "PRP"
+   ],
+   [
+    "again",
+    "",
+    "RB"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "hˌi wɪl ɹˈid ɪt əɡˈɛn."
+ },
+ {
+  "text": "The wind will wind the clock.",
+  "tags": [
+   [
+    "The",
+    " ",
+    "DT"
+   ],
+   [
+    "wind",
+    " ",
+    "NN"
+   ],
+   [
+    "will",
+    " ",
+    "MD"
+   ],
+   [
+    "wind",
+    " ",
+    "VB"
+   ],
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "clock",
+    "",
+    "NN"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ðə wˈɪnd wɪl wˈInd ðə klˈɑk."
+ },
+ {
+  "text": "don’t",
+  "tags": [
+   [
+    "do",
+    "",
+    "VBP"
+   ],
+   [
+    "n’t",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "dˈu"
+ },
+ {
+  "text": "can’t",
+  "tags": [
+   [
+    "ca",
+    "",
+    "MD"
+   ],
+   [
+    "n’t",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "kˈænt"
+ },
+ {
+  "text": "I’m",
+  "tags": [
+   [
+    "I",
+    "",
+    "PRP"
+   ],
+   [
+    "’m",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "ˌIm"
+ },
+ {
+  "text": "we’ve",
+  "tags": [
+   [
+    "we",
+    "",
+    "PRP"
+   ],
+   [
+    "’ve",
+    "",
+    "VBP"
+   ]
+  ],
+  "phonemes": "wiv"
+ },
+ {
+  "text": "they’ll",
+  "tags": [
+   [
+    "they",
+    "",
+    "PRP"
+   ],
+   [
+    "’ll",
+    "",
+    "MD"
+   ]
+  ],
+  "phonemes": "ðAl"
+ },
+ {
+  "text": "won’t",
+  "tags": [
+   [
+    "wo",
+    "",
+    "MD"
+   ],
+   [
+    "n’t",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "shouldn’t’ve",
+  "tags": [
+   [
+    "should",
+    "",
+    "MD"
+   ],
+   [
+    "n’t",
+    "",
+    "NNP"
+   ],
+   [
+    "’ve",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "O’clock",
+  "tags": [
+   [
+    "O’clock",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "əklˈɑk"
+ },
+ {
+  "text": "'em",
+  "tags": [
+   [
+    "'em",
+    "",
+    "PRP"
+   ]
+  ],
+  "phonemes": "əm"
+ },
+ {
+  "text": "'cause",
+  "tags": [
+   [
+    "'cause",
+    "",
+    "IN"
+   ]
+  ],
+  "phonemes": "kˈʌz"
+ },
+ {
+  "text": "ol'",
+  "tags": [
+   [
+    "ol'",
+    "",
+    "JJ"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "ma'am",
+  "tags": [
+   [
+    "ma'am",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "mˈæm"
+ },
+ {
+  "text": "c'mon",
+  "tags": [
+   [
+    "c'm",
+    "",
+    "VB"
+   ],
+   [
+    "on",
+    "",
+    "RP"
+   ]
+  ],
+  "phonemes": "kəmˈɑn"
+ },
+ {
+  "text": "i'ma",
+  "tags": [
+   [
+    "i",
+    "",
+    "PRP"
+   ],
+   [
+    "'m",
+    "",
+    "VBP"
+   ],
+   [
+    "a",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˈImə"
+ },
+ {
+  "text": "gotta",
+  "tags": [
+   [
+    "got",
+    "",
+    "VBD"
+   ],
+   [
+    "ta",
+    "",
+    "IN"
+   ]
+  ],
+  "phonemes": "ɡˈɑTə"
+ },
+ {
+  "text": "lemme",
+  "tags": [
+   [
+    "lemme",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "lˈɛmi"
+ },
+ {
+  "text": "dunno",
+  "tags": [
+   [
+    "dunno",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "dənˈO"
+ },
+ {
+  "text": "n't",
+  "tags": [
+   [
+    "n't",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "'s",
+  "tags": [
+   [
+    "'s",
+    "",
+    "POS"
+   ]
+  ],
+  "phonemes": "s"
+ },
+ {
+  "text": "'ll",
+  "tags": [
+   [
+    "'ll",
+    "",
+    "MD"
+   ]
+  ],
+  "phonemes": "əl"
+ },
+ {
+  "text": "'ve",
+  "tags": [
+   [
+    "'",
+    "",
+    "VBP"
+   ],
+   [
+    "ve",
+    "",
+    "VBP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "'d",
+  "tags": [
+   [
+    "'d",
+    "",
+    "MD"
+   ]
+  ],
+  "phonemes": "d"
+ },
+ {
+  "text": "w/o",
+  "tags": [
+   [
+    "w/o",
+    "",
+    "IN"
+   ]
+  ],
+  "phonemes": "dˈʌbᵊlju ˈO"
+ },
+ {
+  "text": "Doin' nothin'",
+  "tags": [
+   [
+    "Doin'",
+    " ",
+    "VB"
+   ],
+   [
+    "nothin'",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": " "
+ },
+ {
+  "text": "I'ma gonna gotta",
+  "tags": [
+   [
+    "I",
+    "",
+    "PRP"
+   ],
+   [
+    "'m",
+    "",
+    "VBP"
+   ],
+   [
+    "a",
+    " ",
+    "DT"
+   ],
+   [
+    "gon",
+    "",
+    "NN"
+   ],
+   [
+    "na",
+    " ",
+    "TO"
+   ],
+   [
+    "got",
+    "",
+    "VBD"
+   ],
+   [
+    "ta",
+    "",
+    "IN"
+   ]
+  ],
+  "phonemes": "ˈImə ɡˈʌnə ɡˈɑTə"
+ },
+ {
+  "text": "p.m.",
+  "tags": [
+   [
+    "p.m.",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "pˌiˈɛm"
+ },
+ {
+  "text": "a.m.",
+  "tags": [
+   [
+    "a.m.",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "ˌAˈɛm"
+ },
+ {
+  "text": "Mr.",
+  "tags": [
+   [
+    "Mr.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "mˈɪstəɹ"
+ },
+ {
+  "text": "Dr.",
+  "tags": [
+   [
+    "Dr.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "dˈɑktəɹ"
+ },
+ {
+  "text": "St.",
+  "tags": [
+   [
+    "St.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "No.",
+  "tags": [
+   [
+    "No",
+    "",
+    "UH"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "nˈO."
+ },
+ {
+  "text": "Co.",
+  "tags": [
+   [
+    "Co.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "kˈO"
+ },
+ {
+  "text": "Inc.",
+  "tags": [
+   [
+    "Inc.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "Jr.",
+  "tags": [
+   [
+    "Jr.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "N.Y.",
+  "tags": [
+   [
+    "N.Y.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ˌɛnwˈI"
+ },
+ {
+  "text": "N.C.",
+  "tags": [
+   [
+    "N.C.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ˌɛnsˈi"
+ },
+ {
+  "text": "D.C.",
+  "tags": [
+   [
+    "D.C.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "dˌisˈi"
+ },
+ {
+  "text": "10a.m. 11p.m.",
+  "tags": [
+   [
+    "10",
+    "",
+    "CD"
+   ],
+   [
+    "a.m.",
+    " ",
+    "NN"
+   ],
+   [
+    "11",
+    "",
+    "CD"
+   ],
+   [
+    "p.m.",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "tˈɛn ˌAˈɛm əlˈɛvᵊn pˌiˈɛm"
+ },
+ {
+  "text": "vs.",
+  "tags": [
+   [
+    "vs.",
+    "",
+    "IN"
+   ]
+  ],
+  "phonemes": "vˈɜɹsəs"
+ },
+ {
+  "text": "v.s.",
+  "tags": [
+   [
+    "v.s.",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "vˌiˈɛs"
+ },
+ {
+  "text": "and/or",
+  "tags": [
+   [
+    "and/or",
+    "",
+    "CC"
+   ]
+  ],
+  "phonemes": "ænd ɔɹ"
+ },
+ {
+  "text": ":-)",
+  "tags": [
+   [
+    ":-)",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": ":"
+ },
+ {
+  "text": "<3",
+  "tags": [
+   [
+    "<3",
+    "",
+    "ADD"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": ":(",
+  "tags": [
+   [
+    ":(",
+    "",
+    "NFP"
+   ]
+  ],
+  "phonemes": ":"
+ },
+ {
+  "text": ";)",
+  "tags": [
+   [
+    ";)",
+    "",
+    "NFP"
+   ]
+  ],
+  "phonemes": ";"
+ },
+ {
+  "text": "(:",
+  "tags": [
+   [
+    "(:",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "Doin' fine :-)",
+  "tags": [
+   [
+    "Doin'",
+    " ",
+    "NN"
+   ],
+   [
+    "fine",
+    " ",
+    "NN"
+   ],
+   [
+    ":-)",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": " fˈIn :"
+ },
+ {
+  "text": "24-hour",
+  "tags": [
+   [
+    "24",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "hour",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "twˈɛnti fˈɔɹ ˈWəɹ"
+ },
+ {
+  "text": "T-shirt",
+  "tags": [
+   [
+    "T",
+    "",
+    "NNP"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "shirt",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "tˈiʃˌɜɹt"
+ },
+ {
+  "text": "self-esteem",
+  "tags": [
+   [
+    "self",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "esteem",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "sˌɛlfəstˈim"
+ },
+ {
+  "text": "co-founder",
+  "tags": [
+   [
+    "co",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "NN"
+   ],
+   [
+    "founder",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "kˌOfˈWndəɹ"
+ },
+ {
+  "text": "X-ray",
+  "tags": [
+   [
+    "X",
+    "",
+    "NNS"
+   ],
+   [
+    "-",
+    "",
+    "NN"
+   ],
+   [
+    "ray",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ˈɛksɹˌA"
+ },
+ {
+  "text": "3D-printed",
+  "tags": [
+   [
+    "3D",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "printed",
+    "",
+    "VBN"
+   ]
+  ],
+  "phonemes": "θɹˈi dˈi pɹˈɪntᵻd"
+ },
+ {
+  "text": "one-off",
+  "tags": [
+   [
+    "one",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "off",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "wˈʌnˌɔf"
+ },
+ {
+  "text": "short-term",
+  "tags": [
+   [
+    "short",
+    "",
+    "JJ"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "term",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ʃˈɔɹttˌɜɹm"
+ },
+ {
+  "text": "high-level state-of-the-art well-known",
+  "tags": [
+   [
+    "high",
+    "",
+    "JJ"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "level",
+    " ",
+    "NN"
+   ],
+   [
+    "state",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "of",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "the",
+    "",
+    "DT"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "art",
+    " ",
+    "NN"
+   ],
+   [
+    "well",
+    "",
+    "RB"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "known",
+    "",
+    "VBN"
+   ]
+  ],
+  "phonemes": "hˈIlˌɛvəl stˈAtʌvðiˈɑɹt wˌɛlnˈOn"
+ },
+ {
+  "text": "https://www.example.com/path?x=1&y=2",
+  "tags": [
+   [
+    "https://www.example.com/path?x=1&y=2",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "http://localhost:8080/a",
+  "tags": [
+   [
+    "http://localhost:8080",
+    "",
+    "NNP"
+   ],
+   [
+    "/",
+    "",
+    "SYM"
+   ],
+   [
+    "a",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "sub.domain.example.com",
+  "tags": [
+   [
+    "sub.domain.example.com",
+    "",
+    "ADD"
+   ]
+  ],
+  "phonemes": "sˈʌbdˌɑtdOmˈAndˌɑtɪɡzˈæmpəldˌɑtkˈɑm"
+ },
+ {
+  "text": "example.co.uk",
+  "tags": [
+   [
+    "example.co.uk",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ɪɡzˌæmpəlsˌiˌOjˌukˈA"
+ },
+ {
+  "text": "ftp://files.example.org",
+  "tags": [
+   [
+    "ftp://files.example.org",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "user+tag@sub.example.org",
+  "tags": [
+   [
+    "user+tag@sub.example.org",
+    "",
+    "JJ"
+   ]
+  ],
+  "phonemes": "jˈuzəɹ plˈʌs tˈæɡ æt sˈʌb ɪɡzˈæmpəl ˈɔɹɡ"
+ },
+ {
+  "text": "x@y.z",
+  "tags": [
+   [
+    "x@y.z",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˈɛkswˈI.zˈi"
+ },
+ {
+  "text": "See https://www.example.com/path?x=1&y=2 for details.",
+  "tags": [
+   [
+    "See",
+    " ",
+    "VB"
+   ],
+   [
+    "https://www.example.com/path?x=1&y=2",
+    " ",
+    "NNS"
+   ],
+   [
+    "for",
+    " ",
+    "IN"
+   ],
+   [
+    "details",
+    "",
+    "NNS"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "sˈi  fɔɹ dətˈAlz."
+ },
+ {
+  "text": "Mail user+tag@sub.example.org now.",
+  "tags": [
+   [
+    "Mail",
+    " ",
+    "NN"
+   ],
+   [
+    "user+tag@sub.example.org",
+    " ",
+    "NNP"
+   ],
+   [
+    "now",
+    "",
+    "RB"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "mˈAl jˈuzəɹ plˈʌs tˈæɡ æt sˈʌb ɪɡzˈæmpəl ˈɔɹɡ nˈW."
+ },
+ {
+  "text": "1,000,000",
+  "tags": [
+   [
+    "1,000,000",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn mˈɪljᵊn"
+ },
+ {
+  "text": "3.14159",
+  "tags": [
+   [
+    "3.14159",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "θɹˈi pYnt wˈʌn fˈɔɹ wˈʌn fˈIv nˈIn"
+ },
+ {
+  "text": "0.5",
+  "tags": [
+   [
+    "0.5",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "zˈɪɹO pYnt fˈIv"
+ },
+ {
+  "text": "1/2",
+  "tags": [
+   [
+    "1/2",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn tˈu"
+ },
+ {
+  "text": "3/4",
+  "tags": [
+   [
+    "3/4",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "θɹˈi fˈɔɹ"
+ },
+ {
+  "text": "2+2",
+  "tags": [
+   [
+    "2",
+    "",
+    "CD"
+   ],
+   [
+    "+",
+    "",
+    "CD"
+   ],
+   [
+    "2",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "tˈu plˈʌs tˈu"
+ },
+ {
+  "text": "10-20",
+  "tags": [
+   [
+    "10",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "SYM"
+   ],
+   [
+    "20",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "tˌɛntwˈɛnti"
+ },
+ {
+  "text": "23:59",
+  "tags": [
+   [
+    "23:59",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "2020-12-25",
+  "tags": [
+   [
+    "2020",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "SYM"
+   ],
+   [
+    "12",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "SYM"
+   ],
+   [
+    "25",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "twˈɛnti twˈɛntitwˌɛlvtwˈɛnti fˈIv"
+ },
+ {
+  "text": "1990's",
+  "tags": [
+   [
+    "1990",
+    "",
+    "CD"
+   ],
+   [
+    "'s",
+    "",
+    "POS"
+   ]
+  ],
+  "phonemes": "nˌIntˈin nˈIndiz"
+ },
+ {
+  "text": "21st",
+  "tags": [
+   [
+    "21st",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "twˈɛnti fˈɜɹst"
+ },
+ {
+  "text": "100th",
+  "tags": [
+   [
+    "100th",
+    "",
+    "JJ"
+   ]
+  ],
+  "phonemes": "wˈʌn hˈʌndɹədθ"
+ },
+ {
+  "text": "€1,000",
+  "tags": [
+   [
+    "€",
+    "",
+    "$"
+   ],
+   [
+    "1,000",
+    "",
+    "CD"
+   ]
+  ],
+  "phonemes": "wˈʌn θˈWzᵊnd jˈʊɹOz"
+ },
+ {
+  "text": "R2D2",
+  "tags": [
+   [
+    "R2D2",
+    "",
+    "NNP"
+   ]
+  ],
+  "phonemes": "ˈɑɹtədˈi tˈu"
+ },
+ {
+  "text": "C3PO",
+  "tags": [
+   [
+    "C3PO",
+    "",
+    "NNS"
+   ]
+  ],
+  "phonemes": "sˈi θɹˈi pˈO"
+ },
+ {
+  "text": "The 2020-12-25 deadline is at 23:59, not 10:30.",
+  "tags": [
+   [
+    "The",
+    " ",
+    "DT"
+   ],
+   [
+    "2020",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "SYM"
+   ],
+   [
+    "12",
+    "",
+    "CD"
+   ],
+   [
+    "-",
+    "",
+    "SYM"
+   ],
+   [
+    "25",
+    " ",
+    "CD"
+   ],
+   [
+    "deadline",
+    " ",
+    "NN"
+   ],
+   [
+    "is",
+    " ",
+    "VBZ"
+   ],
+   [
+    "at",
+    " ",
+    "IN"
+   ],
+   [
+    "23:59",
+    "",
+    "CD"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "not",
+    " ",
+    "RB"
+   ],
+   [
+    "10:30",
+    "",
+    "CD"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ðə twˈɛnti twˈɛntitwˌɛlvtwˈɛnti fˈIv dˈɛdlˌIn ɪz æt , nˌɑt ."
+ },
+ {
+  "text": "She was born in 1900 and died in 2005.",
+  "tags": [
+   [
+    "She",
+    " ",
+    "PRP"
+   ],
+   [
+    "was",
+    " ",
+    "VBD"
+   ],
+   [
+    "born",
+    " ",
+    "VBN"
+   ],
+   [
+    "in",
+    " ",
+    "IN"
+   ],
+   [
+    "1900",
+    " ",
+    "CD"
+   ],
+   [
+    "and",
+    " ",
+    "CC"
+   ],
+   [
+    "died",
+    " ",
+    "VBD"
+   ],
+   [
+    "in",
+    " ",
+    "IN"
+   ],
+   [
+    "2005",
+    "",
+    "CD"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ʃˌi wʌz bˈɔɹn ɪn nˌIntˈin hˈʌndɹəd ænd dˈId ɪn tˈu θˈWzᵊnd fˈIv."
+ },
+ {
+  "text": "Prices rose from $5.50 to €1,000 on the 21st.",
+  "tags": [
+   [
+    "Prices",
+    " ",
+    "NNS"
+   ],
+   [
+    "rose",
+    " ",
+    "VBD"
+   ],
+   [
+    "from",
+    " ",
+    "IN"
+   ],
+   [
+    "$",
+    "",
+    "$"
+   ],
+   [
+    "5.50",
+    " ",
+    "CD"
+   ],
+   [
+    "to",
+    " ",
+    "IN"
+   ],
+   [
+    "€",
+    "",
+    "$"
+   ],
+   [
+    "1,000",
+    " ",
+    "CD"
+   ],
+   [
+    "on",
+    " ",
+    "IN"
+   ],
+   [
+    "the",
+    " ",
+    "DT"
+   ],
+   [
+    "21st",
+    "",
+    "NN"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "pɹˈIsᵻz ɹˈOz fɹʌm fˈIv dˈɑləɹz ænd fˈɪfti sˈɛnts tə wˈʌn θˈWzᵊnd jˈʊɹOz ˌɔn ðə twˈɛnti fˈɜɹst."
+ },
+ {
+  "text": "Hello, world!",
+  "tags": [
+   [
+    "Hello",
+    "",
+    "UH"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "world",
+    "",
+    "NN"
+   ],
+   [
+    "!",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "həlˈO, wˈɜɹld!"
+ },
+ {
+  "text": "(a) [b] {c} <d>",
+  "tags": [
+   [
+    "(",
+    "",
+    "-LRB-"
+   ],
+   [
+    "a",
+    "",
+    "LS"
+   ],
+   [
+    ")",
+    " ",
+    "-RRB-"
+   ],
+   [
+    "[",
+    "",
+    "XX"
+   ],
+   [
+    "b",
+    "",
+    "XX"
+   ],
+   [
+    "]",
+    " ",
+    "XX"
+   ],
+   [
+    "{",
+    "",
+    "-LRB-"
+   ],
+   [
+    "c",
+    "",
+    "$"
+   ],
+   [
+    "}",
+    " ",
+    "-RRB-"
+   ],
+   [
+    "<",
+    "",
+    "ADD"
+   ],
+   [
+    "d",
+    "",
+    "ADD"
+   ],
+   [
+    ">",
+    "",
+    "ADD"
+   ]
+  ],
+  "phonemes": "(ˈA)  (sˈi) "
+ },
+ {
+  "text": "a\\b",
+  "tags": [
+   [
+    "a\\b",
+    "",
+    "VB"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "#tag @handle",
+  "tags": [
+   [
+    "#",
+    "",
+    "$"
+   ],
+   [
+    "tag",
+    " ",
+    "NN"
+   ],
+   [
+    "@handle",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "tˈæɡ æt hˈændəl"
+ },
+ {
+  "text": "'quoted' and “quoted”",
+  "tags": [
+   [
+    "'",
+    "",
+    "``"
+   ],
+   [
+    "quoted",
+    "",
+    "VBN"
+   ],
+   [
+    "'",
+    " ",
+    "''"
+   ],
+   [
+    "and",
+    " ",
+    "CC"
+   ],
+   [
+    "“",
+    "",
+    "``"
+   ],
+   [
+    "quoted",
+    "",
+    "VBN"
+   ],
+   [
+    "”",
+    "",
+    "''"
+   ]
+  ],
+  "phonemes": "“kwˈOTᵻd” ænd “kwˈOTᵻd”"
+ },
+ {
+  "text": "A — B – C ... D",
+  "tags": [
+   [
+    "A",
+    " ",
+    "DT"
+   ],
+   [
+    "—",
+    " ",
+    ":"
+   ],
+   [
+    "B",
+    " ",
+    "NN"
+   ],
+   [
+    "–",
+    " ",
+    ":"
+   ],
+   [
+    "C",
+    " ",
+    "NNP"
+   ],
+   [
+    "...",
+    " ",
+    "."
+   ],
+   [
+    "D",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": "ɐ — bˈi — sˈi ... dˈi"
+ },
+ {
+  "text": "One, two; three: four?!",
+  "tags": [
+   [
+    "One",
+    "",
+    "CD"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "two",
+    "",
+    "CD"
+   ],
+   [
+    ";",
+    " ",
+    ":"
+   ],
+   [
+    "three",
+    "",
+    "CD"
+   ],
+   [
+    ":",
+    " ",
+    ":"
+   ],
+   [
+    "four",
+    "",
+    "CD"
+   ],
+   [
+    "?",
+    "",
+    "."
+   ],
+   [
+    "!",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "wˈʌn, tˈu; θɹˈi: fˈɔɹ?!"
+ },
+ {
+  "text": "hello   world  again",
+  "tags": [
+   [
+    "hello",
+    " ",
+    "UH"
+   ],
+   [
+    "  ",
+    "",
+    "_SP"
+   ],
+   [
+    "world",
+    " ",
+    "NN"
+   ],
+   [
+    " ",
+    "",
+    "_SP"
+   ],
+   [
+    "again",
+    "",
+    "RB"
+   ]
+  ],
+  "phonemes": "həlˈO  "
+ },
+ {
+  "text": "   a",
+  "tags": [
+   [
+    "   ",
+    "",
+    "_SP"
+   ],
+   [
+    "a",
+    "",
+    "DT"
+   ]
+  ],
+  "phonemes": "ɐ"
+ },
+ {
+  "text": "a ",
+  "tags": [
+   [
+    "a",
+    " ",
+    "DT"
+   ]
+  ],
+  "phonemes": "ɐ "
+ },
+ {
+  "text": "a\n\nb",
+  "tags": [
+   [
+    "a",
+    "",
+    "DT"
+   ],
+   [
+    "\n\n",
+    "",
+    "_SP"
+   ],
+   [
+    "b",
+    "",
+    "NN"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "tab\tseparated\ttokens",
+  "tags": [
+   [
+    "tab",
+    "",
+    "NNP"
+   ],
+   [
+    "\t",
+    "",
+    "_SP"
+   ],
+   [
+    "separated",
+    "",
+    "VBN"
+   ],
+   [
+    "\t",
+    "",
+    "_SP"
+   ],
+   [
+    "tokens",
+    "",
+    "NNS"
+   ]
+  ],
+  "phonemes": ""
+ },
+ {
+  "text": "It's state-of-the-art, isn't it? See https://example.com/a-b?q=1 or e-mail a.b@example.co.uk by 5:30 p.m. on 12/25/2020.",
+  "tags": [
+   [
+    "It",
+    "",
+    "PRP"
+   ],
+   [
+    "'s",
+    " ",
+    "VBZ"
+   ],
+   [
+    "state",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "of",
+    "",
+    "IN"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "the",
+    "",
+    "DT"
+   ],
+   [
+    "-",
+    "",
+    "HYPH"
+   ],
+   [
+    "art",
+    "",
+    "NN"
+   ],
+   [
+    ",",
+    " ",
+    ","
+   ],
+   [
+    "is",
+    "",
+    "VBZ"
+   ],
+   [
+    "n't",
+    " ",
+    "RB"
+   ],
+   [
+    "it",
+    "",
+    "PRP"
+   ],
+   [
+    "?",
+    " ",
+    "."
+   ],
+   [
+    "See",
+    " ",
+    "VB"
+   ],
+   [
+    "https://example.com/a-b?q=1",
+    " ",
+    "NNP"
+   ],
+   [
+    "or",
+    " ",
+    "CC"
+   ],
+   [
+    "e",
+    "",
+    "NN"
+   ],
+   [
+    "-",
+    "",
+    "NN"
+   ],
+   [
+    "mail",
+    " ",
+    "NN"
+   ],
+   [
+    "a.b@example.co.uk",
+    " ",
+    "NN"
+   ],
+   [
+    "by",
+    " ",
+    "IN"
+   ],
+   [
+    "5:30",
+    " ",
+    "CD"
+   ],
+   [
+    "p.m.",
+    " ",
+    "NN"
+   ],
+   [
+    "on",
+    " ",
+    "IN"
+   ],
+   [
+    "12/25/2020",
+    "",
+    "CD"
+   ],
+   [
+    ".",
+    "",
+    "."
+   ]
+  ],
+  "phonemes": "ˌɪts stˈAtʌvðiˈɑɹt, ˈɪzᵊnt ɪt? sˈi  ɔɹ ˈimˌAl ˌAbˈi æt ɪɡzˈæmpəl sˌiˌOjˌukˈA bI  pˌiˈɛm ˌɔn twˈɛlv twˈɛnti fˈIv twˈɛnti twˈɛnti."
+ }
+]

@@ -55,5 +55,30 @@ NekoSpeak Android System Sequence diagram .png
 
 # Scripts (development only)
 scripts/
+.bg-shell/
 .fusion/
 .worktrees/
+
+# pi agent runtime state
+.pi/
+
+# agent/skill runtime state (not project files)
+.agents/
+.reasonix/
+skills-lock.json
+
+# Pinned upstream inspection copies and downloaded model test artifacts
+/.cache/
+/recovery/
+/.planning/
+/reference/
+/build_log_openjtalk.txt
+/app/src/main/cpp/.clangd
+/app/src/main/assets/open_jtalk-1.11/
+/app/src/main/assets/open_jtalk-1.11.tar.gz
+/artifacts/
+__pycache__/
+*.py[cod]
+*.jks
+.env
+.env.*

@@ -1,0 +1,9 @@
+Hardware model: OnePlus CPH2663
+Android: 16
+SoC: SM7675
+Low power mode setting: 0
+Screen brightness setting (OEM units): 3307
+Connectivity: USB power, physical ARM64 device; not a battery-life measurement.
+Baseline QA app SHA-256: 26a926cb4a3ff62f11ffceb77cc23622e544b5856937cc3f88cf61055f61fb74
+Baseline QA test APK SHA-256: bf29963e69713750f0b0af68e1df88f27f3b7af68a786fcc1db729383ea4f713
+One process per bank per order; both orders use the same physical handset. Assets installed before measurement.

@@ -1,0 +1,148 @@
+{
+  "unit": "microseconds",
+  "device": "API 36 x86_64 emulator, ARM64 debug APK under translation; previously installed resources, no optional BART",
+  "order": "two fresh-process baseline runs before changes, two fresh-process final runs; no simultaneous build or second instrumentation",
+  "arrays": "en: first, five repeats, five formerly unseen phrases. zh: first Chinese after English, two new queries.",
+  "samples": {
+    "control": [
+      {
+        "loadUs": 7156678,
+        "en-us": [
+          1734639,
+          17373,
+          7950,
+          8035,
+          6655,
+          6729,
+          8400,
+          8966,
+          7139,
+          7257,
+          6119
+        ],
+        "en-gb": [
+          1072362,
+          7621,
+          7344,
+          7400,
+          7806,
+          7728,
+          7016,
+          7649,
+          7756,
+          7595,
+          6461
+        ],
+        "zh": [
+          133291,
+          1958,
+          1890
+        ]
+      },
+      {
+        "loadUs": 5076008,
+        "en-us": [
+          1294851,
+          12872,
+          8507,
+          8366,
+          7524,
+          7421,
+          6903,
+          8570,
+          7395,
+          7898,
+          6687
+        ],
+        "en-gb": [
+          1025122,
+          7747,
+          7960,
+          7404,
+          7712,
+          7829,
+          7621,
+          8166,
+          7777,
+          8129,
+          7113
+        ],
+        "zh": [
+          59190,
+          1490,
+          509
+        ]
+      }
+    ],
+    "accepted": [
+      {
+        "loadUs": 19126,
+        "en-us": [
+          924652,
+          11587,
+          6391,
+          6776,
+          6843,
+          6661,
+          5340,
+          6033,
+          4864,
+          5388,
+          4065
+        ],
+        "en-gb": [
+          806478,
+          5128,
+          5486,
+          5287,
+          6028,
+          5362,
+          4884,
+          5514,
+          5756,
+          9121,
+          5118
+        ],
+        "zh": [
+          2556516,
+          1479,
+          870
+        ]
+      },
+      {
+        "loadUs": 17395,
+        "en-us": [
+          865934,
+          10014,
+          6388,
+          6138,
+          6112,
+          5543,
+          4739,
+          6007,
+          5360,
+          5904,
+          4642
+        ],
+        "en-gb": [
+          770076,
+          6150,
+          5848,
+          5460,
+          5580,
+          5445,
+          4922,
+          5443,
+          5384,
+          5986,
+          7559
+        ],
+        "zh": [
+          2454930,
+          1285,
+          549
+        ]
+      }
+    ]
+  }
+}

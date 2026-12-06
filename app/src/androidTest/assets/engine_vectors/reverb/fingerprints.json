@@ -1,0 +1,50 @@
+{
+  "model/executorch/qnn/int4/reverb_qnn_int4_v69.pte": {
+    "size": 232072960,
+    "sha256": "3f85d1b0ef8fabb92eeb2e7185c506544ee0ac2ceeaafddc0ab56405f9faa9cc"
+  },
+  "model/executorch/qnn/int4/reverb_qnn_int4_v73.pte": {
+    "size": 233506560,
+    "sha256": "e5ad2199754226f8bc9be53611074bf98ecea98988ddac63ad4de52cbaff517a"
+  },
+  "model/executorch/qnn/int4/reverb_qnn_int4_v75.pte": {
+    "size": 232802048,
+    "sha256": "0d5efbbc1fc529591e7777ca5e8228daa2b96af34ebe26cb7b2d828ffa1034ff"
+  },
+  "model/executorch/qnn/int4/reverb_qnn_int4_v79.pte": {
+    "size": 233248512,
+    "sha256": "2799bc83e98274f475e710a8cbe844cb69f131fbf2fcd642a5a2d71c9ffc1e82"
+  },
+  "model/executorch/qnn/int4/reverb_qnn_int4_v81.pte": {
+    "size": 236902400,
+    "sha256": "e4ffc1df1ba09f809f9fe5da6c51162f5bc48448673fd1c1ab55337f52f8ca77"
+  },
+  "model/executorch/vulkan/int4/reverb_vulkan_int4.pte": {
+    "size": 233043076,
+    "sha256": "0a2f1338e2c97bf60cb9b086e47eaa1a81cddd446dbd9bd00851b6f83f5013c5"
+  },
+  "model/tokenizer.json": {
+    "size": 2170389,
+    "git_blob_sha1": "b669bb7b79ad9c5291be4a99ea7a48de2598cc70"
+  },
+  "model/tokenizer_config.json": {
+    "size": 533,
+    "git_blob_sha1": "a7fb6f8558cce2a23d4cbb186a4a740bd2d9d481"
+  },
+  "voices/en_female_narrator.json": {
+    "size": 14990,
+    "git_blob_sha1": "034eb96e1b67a2dc5c1c2f677a9b0a406107bd9c"
+  },
+  "codec/config.json": {
+    "size": 2531,
+    "git_blob_sha1": "3f9e5ee43d2134dfdc1e38055fbcb24a18af1635"
+  },
+  "codec/model.safetensors": {
+    "size": 805665628,
+    "sha256": "fe7c5e8785e0a05833e1bfc3e002ec7f55af21e306b2e7154a448c1f54ccfb0d"
+  },
+  "codec/preprocessor_config.json": {
+    "size": 206,
+    "git_blob_sha1": "aa7431e986f9e13157c60e04be8f52501b718254"
+  }
+}

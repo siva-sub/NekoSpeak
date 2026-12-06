@@ -1,5 +1,7 @@
 # NekoSpeak Technical Deep Dive
 
+This is a historical architecture walkthrough. For the current module layout and model choices, see [architecture decisions](docs/adr/README.md) and the [guide index](docs/README.md).
+
 This document provides an expert-level technical analysis of the NekoSpeak Android Text-to-Speech (TTS) application. It details the architecture, data flow, component interactions, and the underlying AI model integration utilizing ONNX Runtime and native C++ libraries.
 
 ## 1. System Architecture Overview

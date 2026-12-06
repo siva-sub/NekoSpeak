@@ -14,7 +14,7 @@ Read a selection, a book or a document aloud through Android’s text-to-speech 
 
 The universal APK includes both ARM variants; it does not make ARM64-only models such as Reverb run on 32-bit Android. The [ARMv7 model-loading crash](https://github.com/siva-sub/NekoSpeak/issues/3) is still unverified on hardware. [Release notes and checksums](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8).
 
-**Updating?** The APK uses the stable v1.4.2 signing certificate. The GitHub v1.5.0 prerelease used a different key. **Do not uninstall to force an update**: doing so can erase downloaded models and local voices. See [upgrade compatibility](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/upgrade-verification.md).
+**Updating?** The APK uses the stable v1.4.2 signing certificate. The GitHub v1.5.0 prerelease used a different key. **Do not uninstall to force an update**: doing so can erase downloaded models and local voices. See [upgrade compatibility](docs/upgrade-verification.md).
 
 **What changed in 1.5.8:** Phonon uses preset or previously saved voices; the English model also imports compatible Gradium voice files. Recording-based Phonon enrollment is gone. Opening the update removes the retired encoder without deleting saved voices. Pocket and Reverb still support recording.
 
@@ -34,11 +34,49 @@ Optional model packs need a one-time download. Reading, recording and voice crea
 
 ## Start reading
 
-1. In Android’s **Text-to-speech output** settings, select **NekoSpeak** as the preferred engine.
-2. Open **Downloads** for optional models, then **Voices** to choose and preview a speaker.
-3. For a recording-based voice, use Pocket or Reverb. For Phonon, choose a preset or import a compatible Gradium voice file in the English model. The experimental Phonon encoder did not reliably reproduce the speaker and is no longer supported.
+1. In Android’s **Text-to-speech output** settings, select **NekoSpeak** as the preferred engine. Some readers also have their own engine selector.
+2. Use **Downloads** for optional model banks, **Settings → Speech engine** to pick your main model, then **Voices** to choose and preview a speaker.
+3. For system **Read aloud**, open **Voices → Voices by language**. Leave a language on Automatic or save an installed model **and** voice for it. Pausing or removing an override does not change your main voice.
+4. For mixed-language text, **Keep the speaker consistent** prefers an installed multilingual preset where possible. **Match and compare voices** lets you hear a reference and a candidate before saving. A matching voice type is a catalog hint, not a measured acoustic match.
 
-[Current user guide](https://github.com/siva-sub/NekoSpeak/blob/fix/all-github-issues/README.md) · [Phonon voice guide](https://github.com/siva-sub/NekoSpeak/blob/fix/all-github-issues/docs/phonon-voice-library.md) · [Screenshots](screenshots/README.md)
+A single selection such as `Upcoming Events (நாட்காட்டி)` can use English and Tamil even when the phone’s language is English. For Arabic → English → Spanish, one Supertonic preset can read all three. A reader may submit separate requests for separate sentences; very short phrases in related languages can be ambiguous. See [Read aloud behavior](docs/refactor/models/automatic-read-aloud.md).
+
+## Which model should I use?
+
+| Model or bank | Availability | What to choose it for |
+|---|---|---|
+| Piper | Amy Low bundled; community voices downloadable individually | Small offline reader; each voice has its own language, model card and sample rate. |
+| Paradee 8M v1.3 | Bundled | Compact presets for English, Hindi, French and Spanish. Language follows the preset. |
+| Mithi Tiny / Edge / Flash | Tiny bundled; Edge and Flash optional | Named multilingual speakers for English and ten Indian languages. Tiny has two speakers; Edge and Flash have ten. Prefer native script. |
+| Indic Tiny TTS | Twelve separately installed banks | Two presets per language bank. A similar voice name in a different bank does not establish that it is the same speaker. |
+| Kokoro v1.0 | Optional graph and voice pack | Select a voice for the language you want, including Mandarin. Installation of a phonemizer by itself does not install a voice. |
+| Supertonic 3 | Optional, 401 MB; 64-bit | Ten presets across 31 languages. Uses the [official FP32 weights](https://huggingface.co/Supertone/supertonic-3); Chinese and Tamil need a different bank. |
+| KittenTTS 2 Nano / Mini | Separate optional English banks | English only in this app. Nano and Mini have different speaker inventories. |
+| Pocket-TTS | Optional | English speech and local voice cloning. Only enroll recordings you have permission to use; a clone does not automatically become multilingual. |
+| Phonon 40M English | Optional, about 75 MB; ARM64 | Default speaker, 37 English presets or a compatible Gradium voice-file import. |
+| Phonon 40M Multilingual ONNX | Optional FP32 CPU model, about 194 MiB | English, French, German, Spanish and Portuguese; five starter speakers and 102 catalog choices in total. [Model, voices and license](docs/phonon-voice-library.md). |
+| Reverb-TTS Q8 | Optional, about 875 MB; ARM64, Android 9+ | Sixteen presets in seven languages, plus local cloning from WAV and matching transcript. CPU generation can be slow; try a short preview before choosing it for a book. |
+
+**Basic offline voice** is a fallback, not another neural bank. Pronunciation components such as Libtashkeel and Misaki BART are not voices. The app no longer offers OmniVoice or MOSS Nano. See the [Mithi, Indic, Reverb and Phonon notes](docs/refactor/models/indic-mithi-reverb.md) and [Supertonic model details](docs/refactor/models/supertonic-3-reader.md) for downloads, limitations and licenses.
+
+**Use your own voice:** In **Voices → Create or import a voice**, choose **Pocket** for English recording or **Reverb** for multilingual recording with a transcript. Phonon supports [presets and compatible voice files](docs/phonon-voice-library.md), not cloning from a recording. [Voice guide](docs/model-voice-cloning.md).
+
+[Voice and model settings](docs/model-settings.md) · [All guides and test reports](docs/README.md).
+
+## Handset benchmark
+
+On a OnePlus CPH2663 running Android 16, all **24 speech banks** rendered non-silent audio. Each case ran three times, then again with bank order reversed. These are medians of the warm runs, not cold startup or Bluetooth playback times. RTF below 1 means synthesis was faster than the generated audio.
+
+| Model (English unless noted) | Time to first audio | Real-time factor |
+|---|---:|---:|
+| Phonon 40M English | 113 ms | 0.23 |
+| [Phonon 40M Multilingual ONNX](docs/benchmarks/phonon-multilingual-handset.md) | 729–949 ms (language medians) | 0.28–0.34 |
+| Piper Amy | 230 ms | 0.08 |
+| Kokoro | 3.73 s | 1.16 |
+| Pocket, corrected voice conditioning | 4.75 s | 2.22 |
+| Reverb Q8 | 16.95 s | 6.18 |
+
+[All 24 banks, warm ranges, first requests and raw measurements](docs/benchmarks/handset-catalog/) · [Kokoro multilingual audio checks](docs/benchmarks/handset-catalog/kokoro-audio.md). Pocket initially returned the wrong words despite producing audio; the corrected implementation prepends the required voice-conditioning token.
 
 ## Screenshots
 
@@ -48,15 +86,33 @@ Optional model packs need a one-time download. Reading, recording and voice crea
 
 [See the full Android screenshot gallery](screenshots/README.md).
 
-## Release checks and earlier benchmarks
+## How cloning works
 
-[1.5.8 upgrade checks](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/upgrade-verification.md): all three release APKs passed signature and version checks. The ARM64 OnePlus also passed an in-place QA update and tests for voice selection, deletion, and preview errors.
+Pocket and Reverb accept recordings; each uses its own voice representation. Phonon uses precomputed voices. Its recording-based enrollment experiment was withdrawn because it did not reliably reproduce the speaker.
 
-For earlier performance measurements, see the [ARM64 vs. universal starter benchmark](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/benchmarks/oneplus-157-starters/README.md) and the [24-model catalog](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/docs/benchmarks/handset-catalog/README.md). These timings were not remeasured for 1.5.8.
+```mermaid
+flowchart TD
+  Mic[Record or choose a WAV] --> P[Pocket: local Mimi encoder]
+  P --> E[Saved Pocket speaker embedding]
+  Mic --> R[Reverb: review exact transcript]
+  R --> H[Private WAV and transcript: Higgs encoder at synthesis]
+  G[Import authorized Gradium voice file] --> F[Phonon: validate speaker latents or embedding]
+  E --> V[Installed model and voice inventory]
+  H --> V
+  F --> V
+  V --> L[Per-language reader choice]
+  L --> T[Selected engine generates speech locally]
+```
 
-## Build the release
+[Enrollment, language limits, deletion and hardware checks](docs/model-voice-cloning.md).
 
-Use the [tagged 1.5.8 source](https://github.com/siva-sub/NekoSpeak/tree/v1.5.8) to build this release, rather than assuming `main` contains the same code.
+## Build and architecture
+
+`main` is the canonical Android source branch, including Paradee. To build the published 1.5.8 version, check out the [v1.5.8 tag](https://github.com/siva-sub/NekoSpeak/tree/v1.5.8). The [release page](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8) has the APKs and checksums.
+
+Open the project in Android Studio with the Android SDK and NDK installed. Build the `app` module. The Android-facing modules include `app`, `service`, `engines`, `data`, `audio` and `core`. See the [technical deep dive](TECHNICAL_DEEP_DIVE.md) and [architecture decisions](docs/adr/).
+
+Release signing is optional for local debug builds. To sign a release with your own key, set `NEKOSPEAK_KEYSTORE`, `NEKOSPEAK_KEY_ALIAS`, `NEKOSPEAK_STORE_PASSWORD` and `NEKOSPEAK_KEY_PASSWORD` outside Git. Do not share a signing key or its credentials.
 
 ## Credits & Acknowledgements
 
@@ -64,7 +120,7 @@ Thank you to everyone who contributed models, voices, Android code, documentatio
 
 * Thanks to [Gradium](https://huggingface.co/gradium) for Phonon and the voice catalog, [melser](https://huggingface.co/melser/phonon-40m-multilingual-onnx) for the multilingual ONNX export, and [eustlb](https://huggingface.co/eustlb/pocket-tts-audio-tokenizer) for publishing the Pocket audio encoder. The retired Phonon experiment was independent of Gradium.
 
-* Thanks to [Supertone](https://huggingface.co/Supertone/supertonic-3), [sahilmahendrakar](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3), [Sulabh Katiyar](https://huggingface.co/collections/sulabhkatiyar/indic-tiny-tts-models), and the [Mithi team](https://huggingface.co/Oomni) for their speech models; to [Software Mansion AI Labs](https://huggingface.co/software-mansion/Reverb-TTS) for Reverb, and [JRufer](https://huggingface.co/JRufer/Reverb-TTS-GGUF) for its GGUF conversion. See the [model-specific credits and licenses](https://github.com/siva-sub/NekoSpeak/tree/v1.5.8/app/src/main/assets/licenses).
+* Thanks to [Supertone](https://huggingface.co/Supertone/supertonic-3), [sahilmahendrakar](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3), [Sulabh Katiyar](https://huggingface.co/collections/sulabhkatiyar/indic-tiny-tts-models), and the [Mithi team](https://huggingface.co/Oomni) for their speech models; to [Software Mansion AI Labs](https://huggingface.co/software-mansion/Reverb-TTS) for Reverb, and [JRufer](https://huggingface.co/JRufer/Reverb-TTS-GGUF) for its GGUF conversion. See the [model-specific credits and licenses](app/src/main/assets/licenses).
 * Thanks to [guan-tends (#27)](https://github.com/siva-sub/NekoSpeak/pull/27) and [psthi (#26)](https://github.com/siva-sub/NekoSpeak/pull/26) for investigating the Pocket download and installation paths.
 * **[Pocket-TTS (Original Model)](https://github.com/kyutai-labs/pocket-tts)**
   * Thanks to **Kyutai Labs** for the original Pocket-TTS model and default voices.
