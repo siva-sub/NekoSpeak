@@ -688,7 +688,7 @@ Follow the existing pattern: each phase lands a `docs/refactor/implementation/ph
 | [`docs/refactor/implementation/before.md`](implementation/before.md) | 10-assertion factory/pipeline harness -> Phase 0.3 |
 | [`docs/refactor/implementation/legacy-device-after.md`](implementation/legacy-device-after.md) | 17 routing cases passing on API 36 emulator -> P1/P3 gate |
 | [`docs/adr/ADR-006-additive-model-backends.md`](../adr/ADR-006-additive-model-backends.md) | backend scope, IDs preserved, metadata ownership -> constraints |
-| [`TASKLIST.md`](../../TASKLIST.md) | red-build history and verification discipline -> Phase 0 gates |
+| [`TASKLIST.md`](../TASKLIST.md) | red-build history and verification discipline -> Phase 0 gates |
 
 ### D. Vocabulary (from the codebase-design skill)
 

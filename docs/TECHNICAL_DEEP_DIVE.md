@@ -1,6 +1,6 @@
 # NekoSpeak Technical Deep Dive
 
-This is a historical architecture walkthrough. For the current module layout and model choices, see [architecture decisions](docs/adr/README.md) and the [guide index](docs/README.md).
+This is a historical architecture walkthrough. For the current module layout and model choices, see [architecture decisions](adr/README.md) and the [guide index](README.md).
 
 This document provides an expert-level technical analysis of the NekoSpeak Android Text-to-Speech (TTS) application. It details the architecture, data flow, component interactions, and the underlying AI model integration utilizing ONNX Runtime and native C++ libraries.
 
@@ -434,7 +434,7 @@ Each Piper voice has a model-specific `phoneme_id_map` in its JSON config:
 
 ## 6. Adaptive Streaming Engine
 
-See [README.md](README.md#-adaptive-streaming-engine) for the full streaming architecture documentation.
+See the [Piper streaming plan](PIPER_STREAMING_PLAN.md) for implementation details.
 
 ---
 

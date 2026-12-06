@@ -13,5 +13,5 @@ performance claims.
 | [005 — ARMv7 SIGBUS](ADR-005-sigbus-fix-armv7-int8-models.md) | Accepted ONNX loading mitigation; preserve existing ABI behavior. |
 | [006 — additive backends](ADR-006-additive-model-backends.md) | Accepted implementation plan, not a release declaration. Six new bundles, family-owned Kotlin pipelines and device gates; existing engines unchanged. |
 
-Execution status: [task list](../../TASKLIST.md) and
+Execution status: [task list](../TASKLIST.md) and
 [model integration plan](../MODEL_INTEGRATION_PLAN.md).

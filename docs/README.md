@@ -9,6 +9,8 @@ These guides describe [NekoSpeak 1.5.9 for Android](https://github.com/siva-sub/
 | Use my own voice | [Pocket and Reverb recording](model-voice-cloning.md) · [Phonon presets and file import](phonon-voice-library.md) |
 | Find a Phonon preset | [Use the voice library](phonon-voice-library.md) · [Browse all 102 presets](phonon-voices-index.md) |
 
+[Release notes](RELEASE_NOTES.md) · [Technical deep dive](TECHNICAL_DEEP_DIVE.md) · [Development task list](TASKLIST.md) · [Presentation and social assets](media/)
+
 ## Evidence and development
 
 - [Handset benchmarks](benchmarks/handset-catalog/README.md): time to first audio, real-time factor and test conditions. Non-silent output alone does not establish correct pronunciation.

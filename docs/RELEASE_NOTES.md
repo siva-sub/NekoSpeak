@@ -13,9 +13,9 @@
 ## [1.5.7 — Android reader and voice selection updates](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.7)
 
 - **Correction:** Phonon recording-based enrollment was withdrawn: it did not reliably reproduce the speaker. Previously published 1.5.7 APKs may still display the retired option; use presets or an existing compatible voice file instead.
-- [Android reader setup](README.md#start-reading) and [per-model settings](docs/model-settings.md) describe how to choose an installed voice for a reading language.
-- Choose one installer: [ARM64 / ARMv8 (`arm64-v8a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-arm64.apk) · [32-bit ARM (`armeabi-v7a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-armeabi-v7a.apk) · [Universal](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-universal.apk). See [upgrade compatibility](docs/upgrade-verification.md) before updating.
-- [Test evidence](docs/github-issue-triage.md) distinguishes physical handset verification from automated tests. The two-minute limit was tested automatically; it is not a guarantee of improved voice similarity.
+- [Android reader setup](../README.md#start-reading) and [per-model settings](model-settings.md) describe how to choose an installed voice for a reading language.
+- Choose one installer: [ARM64 / ARMv8 (`arm64-v8a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-arm64.apk) · [32-bit ARM (`armeabi-v7a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-armeabi-v7a.apk) · [Universal](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.7/NekoSpeak-1.5.7-universal.apk). See [upgrade compatibility](upgrade-verification.md) before updating.
+- [Test evidence](github-issue-triage.md) distinguishes physical handset verification from automated tests. The two-minute limit was tested automatically; it is not a guarantee of improved voice similarity.
 
 ## Earlier development notes: Kokoro voice catalog expansion
 
@@ -153,7 +153,7 @@ Drop-in upgrade from v1.4.1. No data migration required.
 - **Fix**: Architecture-aware model loading that uses byte array loading on 32-bit ARM to bypass mmap alignment issues
 - **Impact**: INT8 models now load correctly on older 32-bit Android devices
 
-See [ADR-005](docs/adr/ADR-005-sigbus-fix-armv7-int8-models.md) for technical details.
+See [ADR-005](adr/ADR-005-sigbus-fix-armv7-int8-models.md) for technical details.
 
 ## 📥 Downloads
 
@@ -227,7 +227,7 @@ Drop-in upgrade from v1.4.0. No data migration required.
 
 ## 💡 Upgrade Notes
 
-This note applies only to v1.1.0 → v1.2.0. For later versions, see the [signing and upgrade guide](docs/upgrade-verification.md).
+This note applies only to v1.1.0 → v1.2.0. For later versions, see the [signing and upgrade guide](upgrade-verification.md).
 
 ---
 **Full Changelog**: [v1.1.0...v1.2.0](https://github.com/siva-sub/NekoSpeak/compare/v1.1.0...v1.2.0)

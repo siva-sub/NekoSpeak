@@ -10,6 +10,8 @@
 
 Read a selection, a book or a document aloud through Android’s text-to-speech service. Speech is generated on the device. The starter voices work offline; additional models and voices require a one-time download. No account or cloud synthesis service is required.
 
+[Reader setup](#start-reading) · [Screenshots](#screenshots) · [Guides](docs/README.md) · [Release notes](docs/RELEASE_NOTES.md)
+
 **Install NekoSpeak 1.5.9 (Android 8.0+):** [ARM64 / ARMv8 (`arm64-v8a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-arm64.apk) · [32-bit ARM (`armeabi-v7a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-armeabi-v7a.apk) · [Universal](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-universal.apk). Use ARM64 for most modern phones, ARMv7 for a 32-bit Android system, or Universal if you’re unsure which ARM version you have. All three install the same app; pick one.
 
 The universal APK includes both ARM variants; it does not make ARM64-only models such as Reverb run on 32-bit Android. The [ARMv7 model-loading crash](https://github.com/siva-sub/NekoSpeak/issues/3) is still unverified on hardware. [Release notes and checksums](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9).
@@ -110,7 +112,7 @@ flowchart TD
 
 `main` is the canonical Android source branch, including Paradee. To build the published 1.5.9 version, check out the [v1.5.9 tag](https://github.com/siva-sub/NekoSpeak/tree/v1.5.9). The [release page](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9) has the APKs and checksums.
 
-Open the project in Android Studio with the Android SDK and NDK installed. Build the `app` module. The Android-facing modules include `app`, `service`, `engines`, `data`, `audio` and `core`. See the [technical deep dive](TECHNICAL_DEEP_DIVE.md) and [architecture decisions](docs/adr/).
+Open the project in Android Studio with the Android SDK and NDK installed. Build the `app` module. The Android-facing modules include `app`, `service`, `engines`, `data`, `audio` and `core`. See the [technical deep dive](docs/TECHNICAL_DEEP_DIVE.md) and [architecture decisions](docs/adr/).
 
 Release signing is optional for local debug builds. To sign a release with your own key, set `NEKOSPEAK_KEYSTORE`, `NEKOSPEAK_KEY_ALIAS`, `NEKOSPEAK_STORE_PASSWORD` and `NEKOSPEAK_KEY_PASSWORD` outside Git. Do not share a signing key or its credentials.
 

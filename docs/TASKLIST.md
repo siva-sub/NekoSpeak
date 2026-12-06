@@ -131,7 +131,7 @@ Sources: `KittenML/KittenTTS` (15.5k★, Apache 2.0) `kittentts/{onnx_model,prep
 ## P8 — Additive LiteRT / Arm model backends (active)
 
 Authoritative tasks, source pins and acceptance gates:
-[`docs/MODEL_INTEGRATION_PLAN.md`](docs/MODEL_INTEGRATION_PLAN.md).
+[`docs/MODEL_INTEGRATION_PLAN.md`](MODEL_INTEGRATION_PLAN.md).
 All seven requested bundles (including Inflect Nano v2) stay in scope; unchecked rows are not shipped support.
 
 - [x] **P8.0** Read all existing ADRs; user approved additive backends. ADR-006 and
