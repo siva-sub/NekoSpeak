@@ -61,9 +61,9 @@ cp _left-id.def left-id.def
 cp _rewrite.def rewrite.def
 cp _pos-id.def pos-id.def
 cp _right-id.def right-id.def
-# No explicit input file: mecab-dict-index compiles the dictionary described by -d (naist-jdic.csv
-# + matrix.def + char.def + unk.def). -t UTF-8 matches the vendored MeCab (MECAB_UTF8_USE_ONLY).
-"$INDEX" -d . -o . -f UTF-8 -t UTF-8 naist-jdic.csv
+# System dictionaries use all CSVs in -d, not positional arguments. The host
+# compiler sorts filenames so naist-jdic.csv precedes unidic-csj.csv on every filesystem.
+"$INDEX" -d . -o . -f UTF-8 -t UTF-8
 
 echo "==> installing into $OUT_DIR"
 mkdir -p "$OUT_DIR"

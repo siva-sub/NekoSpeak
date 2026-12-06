@@ -10,6 +10,8 @@ cmake --build "$host" --target espeak-ng-data/{en,es,fr,hi}_dict -j "${JOBS:-4}"
 mkdir -p "$assets"; mkdir "$assets/espeak-ng-data"
 cp -R "$host/espeak-ng-data/"{en_dict,es_dict,fr_dict,hi_dict,intonations,phondata,phonindex,phontab,lang} "$assets/espeak-ng-data/"
 OPENJTALK_DICT_SOURCE="$src/open-jtalk/mecab-naist-jdic" OPENJTALK_DICT_OUT="$assets/open_jtalk_dic" bash scripts/g2p/gen_ja_openjtalk_dict.sh
+# Pinned 1.11 source with the system CSVs compiled in bytewise filename order.
+printf '%s  %s\n' 49bb7ae70f373e99801ed1c8a9e68a2678947c8a49f7cd176bbd2d37b93f10e3 "$assets/open_jtalk_dic/sys.dic" | sha256sum -c -
 
 licenses="$assets/licenses"
 mkdir -p "$licenses/"{espeak-ng,sonic,open_jtalk}

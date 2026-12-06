@@ -2,6 +2,7 @@
 //
 //  Copyright(C) 2001-2006 Taku Kudo <taku@chasen.org>
 //  Copyright(C) 2004-2006 Nippon Telegraph and Telephone Corporation
+#include <algorithm>
 #include <iostream>
 #include <map>
 #include <vector>
@@ -85,6 +86,8 @@ class DictionaryComplier {
     std::vector<std::string> dic;
     if (userdic.empty()) {
       enum_csv_dictionaries(dicdir.c_str(), &dic);
+      // Feature offsets and tie order in sys.dic depend on CSV traversal order.
+      std::sort(dic.begin(), dic.end());
     } else {
       dic = param.rest_args();
     }
