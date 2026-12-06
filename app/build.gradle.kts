@@ -97,6 +97,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
+            if (fdroidBuild) proguardFiles("src/fdroid/proguard-rules.pro")
             if (!fdroidBuild && signingConfigs.getByName("release").storeFile?.isFile == true) {
                 signingConfig = signingConfigs.getByName("release")
             }
