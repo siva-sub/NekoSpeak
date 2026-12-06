@@ -1,4 +1,3 @@
-espeak-ng espeak-ng/espeak-ng ac6ce80001843459bf2cf3e15ea3cc911f4d9555
-sonic waywardgeek/sonic fbf75c3d6d846bad3bb3d456cbc5d07d9fd8c104
-phonon gradium-ai/xn-ptts ece09255bee59e877e42ee50884a38ece8867738
-reverb JRufer/audio.cpp bb8c03348d2a01cee1ff0bedc6e51f10a3c658d4
+espeak-ng https://github.com/espeak-ng/espeak-ng.git ac6ce80001843459bf2cf3e15ea3cc911f4d9555
+sonic https://github.com/waywardgeek/sonic.git fbf75c3d6d846bad3bb3d456cbc5d07d9fd8c104
+open-jtalk https://salsa.debian.org/debian/open-jtalk.git 3b2ae261ff631c075e450bbf1b5e6ac650fa750f

@@ -17,20 +17,28 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: platform-tools
-      - uses: gradle/actions/setup-gradle@v4
-      - name: Install Android tools and ARM64 Rust target
+      - name: Install Android build tools
+        run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
+      - name: Remove the same inputs as the F-Droid recipe
+        shell: python
         run: |
-          sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
-          rustup target add aarch64-linux-android
-      - name: Build native sources with the upstream prebuilts and ML Kit removed
+          import subprocess, yaml
+          with open('distribution/fdroid/metadata/com.nekospeak.tts.yml') as metadata:
+              build, = yaml.safe_load(metadata)['Builds']
+          subprocess.run(['git', 'rm', '-rq', '--', *build['rm']], check=True)
+      - name: Build speech libraries and dictionaries from pinned sources
         run: |
-          git rm -rq -- app/src/main/jniLibs app/src/main/assets/espeak-ng-data app/src/main/assets/open_jtalk_dic service/src/withMlKit
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358" PATH="$ANDROID_HOME/cmake/3.22.1/bin:$PATH"
           scripts/fdroid/native-fetch.sh
           scripts/fdroid/native-build.sh
           scripts/fdroid/speech-data.sh
-      - name: Build an unsigned ARM64 APK
-        run: ./gradlew -PfdroidBuild=true :app:assembleRelease
+      - name: Build an unsigned ARM64 APK with F-Droid’s Gradle driver
+        run: |
+          driver="$RUNNER_TEMP/gradlew-fdroid"
+          git init -q "$driver"
+          git -C "$driver" fetch --depth=1 https://gitlab.com/fdroid/gradlew-fdroid.git ac23ffb5285c0c0961a677e310dd58ef90531057
+          git -C "$driver" checkout --detach FETCH_HEAD
+          "$driver/gradlew-fdroid" -PfdroidBuild=true :app:assembleRelease
       - name: Inspect package identity and native contents
         run: |
           apk=app/build/outputs/apk/release/app-release-unsigned.apk

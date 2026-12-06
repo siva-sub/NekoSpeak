@@ -1,9 +1,6 @@
-AntiFeatures:
-  NonFreeAssets:
-    en-US: Optional speech models have noncommercial or other use restrictions.
 Categories:
   - Text to Speech
-License: MIT
+License: GPL-3.0-or-later
 SourceCode: https://github.com/siva-sub/NekoSpeak
 IssueTracker: https://github.com/siva-sub/NekoSpeak/issues
 Changelog: https://github.com/siva-sub/NekoSpeak/releases
@@ -16,36 +13,52 @@ Repo: https://github.com/siva-sub/NekoSpeak.git
 Builds:
   - versionName: 1.5.9
     versionCode: 26
-    disable: Do not submit until the source and APK scans, redistribution audit
-      and clean F-Droid build have passed.
+    disable: Pending final source pin, redistribution review, source and APK scans,
+      clean F-Droid build and offline reader test.
     commit: ed02462a4e79600f6077e825d40294d50ce7afcf
     subdir: app
+    sudo:
+      - apt-get update
+      - apt-get install -y build-essential
     gradle:
       - yes
+    srclibs:
+      - espeak-ng@ac6ce80001843459bf2cf3e15ea3cc911f4d9555
+      - sonic@fbf75c3d6d846bad3bb3d456cbc5d07d9fd8c104
+      - open-jtalk@3b2ae261ff631c075e450bbf1b5e6ac650fa750f
     rm:
       - app/src/main/jniLibs
       - service/src/withMlKit
+      - app/src/withLiteRt
       - app/src/main/assets/espeak-ng-data
       - app/src/main/assets/open_jtalk_dic
+      - app/src/main/assets/misaki/pos
+      - app/src/main/assets/mithi_tiny
+      - app/src/main/assets/piper
+      - app/src/main/assets/pocket
+      - data/src/main/assets/gradium_voices
       - package.json
       - app/src/androidTest/assets/misaki_fixtures/corpus-survey.json.gz
+    prebuild: ../scripts/fdroid/native-fetch.sh "$$espeak-ng$$" "$$sonic$$" "$$open-jtalk$$"
     gradleprops:
       - fdroidBuild=true
-    build: |-
-      cd ..
-      scripts/fdroid/native-build.sh
-      scripts/fdroid/speech-data.sh
+    build:
+      - cd ..
+      - sdkmanager "cmake;3.22.1" "platforms;android-37.2" "build-tools;37.0.0"
+      - export PATH="$$SDK$$/cmake/3.22.1/bin:$PATH" ANDROID_NDK_HOME="$$NDK$$"
+      - scripts/fdroid/native-build.sh
+      - scripts/fdroid/speech-data.sh
+    postbuild: python3 ../scripts/fdroid/check-apk.py $$OUT$$
     ndk: 28.2.13676358
 
 MaintainerNotes: |-
-  Local working draft for https://gitlab.com/fdroid/rfp/-/work_items/4923.
-  MIT describes the upstream app code. Review linked libraries and model/data
-  terms for the combined package before choosing its distribution license.
-  The build steps expect FDROID_SOURCE_DIR, ANDROID_NDK_HOME, CMake/Ninja on
-  PATH and a prepopulated locked Cargo registry. Do not enable the recipe until
-  the source preparation is reproducible on F-Droid’s own buildserver.
-  Supply pinned native and dictionary build inputs and use managed Rust/NDK
-  toolchains in the final recipe. Do not use a GitHub APK or bypass the scanner.
+  Draft for https://gitlab.com/fdroid/rfp/-/work_items/4923. The source pin above
+  predates the Paradee-only packaging changes. Do not enable or submit this entry
+  until the source pin and review gates have been updated. Supply the three srclib
+  definitions with the recipe. No signing keys, model downloads or Rust are needed.
+  GPL-3.0-or-later applies to the combined build with eSpeak NG; the upstream app
+  sources remain MIT. Use the current F-Droid gradlew-fdroid with its transparency
+  log, not the upstream wrapper or the obsolete fixed Gradle checksum table.
 
 AutoUpdateMode: None
 UpdateCheckMode: None

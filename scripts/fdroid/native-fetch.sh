@@ -1,19 +1,28 @@
 #!/usr/bin/env bash
+# With paths, stage F-Droid srclibs offline; without paths, fetch the same commits for CI.
 set -euo pipefail
-root=$(git rev-parse --show-toplevel)
-src=${FDROID_SOURCE_DIR:-"$root/build/fdroid/source"}
-mkdir -p "$src"
-while read -r name repo revision; do
-  if [[ ! -d "$src/$name/.git" ]]; then
-    git init -q "$src/$name"
-    git -C "$src/$name" fetch --depth=1 "https://github.com/$repo.git" "$revision"
-    git -C "$src/$name" checkout --detach FETCH_HEAD
-  fi
-  test "$(git -C "$src/$name" rev-parse HEAD)" = "$revision"
-done < "$root/scripts/fdroid/sources.lock"
-archive="$src/open-jtalk_1.11.orig.tar.gz"
-if [[ ! -f "$archive" ]]; then
-  curl -fL --retry 2 https://deb.debian.org/debian/pool/main/o/open-jtalk/open-jtalk_1.11.orig.tar.gz -o "$archive"
+cd "$(dirname "$0")/../.."
+if (( $# == 0 )); then
+  src=${FDROID_SOURCE_DIR:-"$PWD/build/fdroid/source"}
+  while read -r name url revision; do
+    if [[ ! -d "$src/$name/.git" ]]; then
+      git init -q "$src/$name"
+      git -C "$src/$name" fetch --depth=1 "$url" "$revision"
+      git -C "$src/$name" checkout --detach FETCH_HEAD
+    fi
+  done < scripts/fdroid/sources.lock
+  set -- "$src/espeak-ng" "$src/sonic" "$src/open-jtalk"
 fi
-printf '%s  %s\n' 20fdc6aeb6c757866034abc175820573db43e4284707c866fcd02c8ec18de71f "$archive" | sha256sum -c -
-cargo fetch --locked --manifest-path "$src/phonon/Cargo.toml" --target aarch64-linux-android
+[[ $# == 3 ]] || { echo "Expected espeak-ng, sonic and open-jtalk checkout paths" >&2; exit 1; }
+mkdir fdroid-input  # fail rather than blend stale or untracked sources into this build
+while read -r name url revision; do
+  test "$(git -C "$1" rev-parse HEAD)" = "$revision"
+  case "$name" in
+    espeak-ng) files=(CMakeLists.txt cmake espeak-ng.pc.in "COPYING*" README.md src/CMakeLists.txt src/espeak-ng.c src/include src/libespeak-ng src/speechPlayer src/ucd-tools/{CMakeLists.txt,COPYING,COPYING.UCD,src} phsource dictsource/{en,es,fr,hi}_{rules,list,emoji} espeak-ng-data/lang/{gmw/"en*",roa/"es*",roa/"fr*",inc/hi} "espeak-ng-data/voices/!v") ;;
+    sonic) files=(sonic.{c,h} LICENSE) ;;
+    open-jtalk) files=(mecab-naist-jdic) ;;
+    *) exit 1 ;;
+  esac
+  git -C "$1" archive --prefix="$name/" "$revision" -- "${files[@]}" | tar -x -C fdroid-input
+  shift
+done < scripts/fdroid/sources.lock
