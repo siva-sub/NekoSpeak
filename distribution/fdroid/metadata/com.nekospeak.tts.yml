@@ -64,7 +64,7 @@ MaintainerNotes: |-
   sources remain MIT. Use the current F-Droid gradlew-fdroid with its transparency
   log, not the upstream wrapper or the obsolete fixed Gradle checksum table.
 
-AutoUpdateMode: None
-UpdateCheckMode: None
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^fdroid-v[0-9]+[.][0-9]+[.][0-9]+$
 CurrentVersion: 1.5.9
 CurrentVersionCode: 26

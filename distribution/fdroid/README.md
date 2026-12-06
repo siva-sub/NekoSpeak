@@ -26,6 +26,12 @@ Source: [`df0c54b7`](https://github.com/siva-sub/NekoSpeak/commit/df0c54b7d8907a
 
 The unsigned output was `com.nekospeak.tts` 1.5.9 (26), ARM64 only, **51,190,548 bytes**, SHA-256 `efd308ee134dec574152566b355689b41f5e5fedf1834a8fb5b5c68d48f64904`. On an Android 16 emulator in airplane mode, a distinct reader UID selected `af_heart` and synthesized “A red kite.” to a 72,044-byte 16-bit WAV (peak sample magnitude 12,110) from a disposable test-signed copy. The original APK retained its hash. The final manifest had neither internet nor microphone permission. Four additional debug instrumentation cases covered inventory, absent clone/download controls, and service rejection of Amy.
 
+## How F-Droid discovers updates
+
+The F-Droid update bot follows stable edition tags named `fdroid-vMAJOR.MINOR.PATCH`, beginning with [`fdroid-v1.5.9`](https://github.com/siva-sub/NekoSpeak/tree/fdroid-v1.5.9). The ordinary `v*` tags are different builds and do not match. For the next release, bump the Android `versionCode` and `versionName`, verify the offline edition, then tag and push that exact source commit using the same naming scheme. Never move an existing release tag. F-Droid reads the version from the app and generates a new recipe pinned to the matching commit; its normal build, verification and signing rules still apply.
+
+Tested with the real `fdroid checkupdates --auto`: the submitted 1.5.9 recipe was unchanged, and a disposable 1.5.8 (25) metadata baseline generated 1.5.9 (26) pinned to `fedab0d850e98d001c10649fa0de50f22642164a`. No simulated version or recipe was published.
+
 ## Reproduce the package
 
 Copy the [metadata recipe](metadata/com.nekospeak.tts.yml) into a current `fdroiddata` checkout. The recipe checks out the upstream Git submodules at the commits recorded in the application source; no separate `srclibs` definitions are needed. Work in a clean checkout, not over existing downloads, signing keys or an Android project with local changes. From the `fdroiddata` root:
