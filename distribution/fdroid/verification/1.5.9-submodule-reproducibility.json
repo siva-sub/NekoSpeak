@@ -1,0 +1,53 @@
+{
+  "source": "fedab0d850e98d001c10649fa0de50f22642164a",
+  "downstreamCommit": "cb191365d3c37c53e2aef6ad4d67ea7bbdee8c86",
+  "upstreamCi": "https://github.com/siva-sub/NekoSpeak/actions/runs/47638536498",
+  "downstreamPipeline": "https://gitlab.com/sivasub987/fdroiddata/-/pipelines/3160271634",
+  "submittedFiles": [
+    "metadata/com.nekospeak.tts.yml"
+  ],
+  "upstreamSigning": {
+    "enabled": false,
+    "referenceUploaded": false,
+    "existingGeneralReleaseCertificateSha256": "0f9e1865041815fa9a33b714a7281ce8c97eb1424686d7b446196b181d1f1c8a"
+  },
+  "offline": {
+    "androidApi": 36,
+    "airplaneMode": true,
+    "readerUsesSeparateUid": true,
+    "preset": "af_heart",
+    "wavBytes": 72044,
+    "pcmPeak": 12285,
+    "engineSignedOnlyForTest": true,
+    "untouchedUnsignedUpstreamSha256": "eafd6da2e4591d17e3861e7f846d2cfc332735b3e5f098736980b5d8ba8c6451"
+  },
+  "metadataSha256": "b4f3c8cf46e00980ec84f5111dd4aed86fab704f6f18affde368614177d79ab0",
+  "unsignedApk": {
+    "bytes": 51192592,
+    "entries": 1089,
+    "sha256": "eafd6da2e4591d17e3861e7f846d2cfc332735b3e5f098736980b5d8ba8c6451",
+    "byteIdenticalAcross": [
+      "upstream GitHub Actions",
+      "independent GitLab MR build",
+      "local F-Droid CI-image build"
+    ],
+    "gitlabBuildJob": "https://gitlab.com/sivasub987/fdroiddata/-/jobs/18691571436"
+  },
+  "checks": {
+    "sourceScanErrors": 0,
+    "declaredEspeakSourceDataExceptions": 908,
+    "standaloneFdroidBinaryScannerExitCode": 0,
+    "extractedClassReferences": 1546,
+    "gitlabJobsPassed": 9,
+    "reportsWarningsOrErrors": 0
+  },
+  "testSignatureTransfer": {
+    "releaseKeyUsed": false,
+    "buildTools": "37.0.0",
+    "signFlag": "--alignment-preserved true",
+    "v2Verified": true,
+    "v3Verified": true,
+    "signedCopiesMatch": true,
+    "negativeControl": "Default signer settings changed ZIP alignment and the copied test signature failed verification."
+  }
+}

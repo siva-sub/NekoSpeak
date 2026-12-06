@@ -14,8 +14,7 @@ Repo: https://github.com/siva-sub/NekoSpeak.git
 Builds:
   - versionName: 1.5.9
     versionCode: 26
-    disable: Awaiting the submodule source pin and verification on that revision.
-    commit: df0c54b7d8907a69e621f4ab92979dd9282e1f74
+    commit: fedab0d850e98d001c10649fa0de50f22642164a
     subdir: app
     submodules: true
     sudo:
