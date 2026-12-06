@@ -1,0 +1,1 @@
+Reader apps can now bind directly to the speech engine without a system-only permission. Install over 1.5.8 to keep downloaded models and saved voices.

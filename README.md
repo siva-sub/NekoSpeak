@@ -4,19 +4,19 @@
 
 # NekoSpeak
 
-[![Release: v1.5.8](screenshots/badges/release.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8) [![Android 8.0 or newer](screenshots/badges/android.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8) [![Kotlin 2.4.21](screenshots/badges/kotlin.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/gradle/libs.versions.toml) [![ONNX Runtime 1.27.0](screenshots/badges/onnx.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/gradle/libs.versions.toml) [![App code: MIT](screenshots/badges/license.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.8/LICENSE)
+[![Release: v1.5.9](screenshots/badges/release.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9) [![Android 8.0 or newer](screenshots/badges/android.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9) [![Kotlin 2.4.21](screenshots/badges/kotlin.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.9/gradle/libs.versions.toml) [![ONNX Runtime 1.27.0](screenshots/badges/onnx.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.9/gradle/libs.versions.toml) [![App code: MIT](screenshots/badges/license.svg)](https://github.com/siva-sub/NekoSpeak/blob/v1.5.9/LICENSE)
 
-[![Download APKs](screenshots/badges/download.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8)
+[![Download APKs](screenshots/badges/download.svg)](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9)
 
 Read a selection, a book or a document aloud through Android’s text-to-speech service. Speech is generated on the device. The starter voices work offline; additional models and voices require a one-time download. No account or cloud synthesis service is required.
 
-**Install NekoSpeak 1.5.8 (Android 8.0+):** [ARM64 / ARMv8 (`arm64-v8a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.8/NekoSpeak-1.5.8-arm64.apk) · [32-bit ARM (`armeabi-v7a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.8/NekoSpeak-1.5.8-armeabi-v7a.apk) · [Universal](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.8/NekoSpeak-1.5.8-universal.apk). Use ARM64 for most modern phones, ARMv7 for a 32-bit Android system, or Universal if you’re unsure which ARM version you have. All three install the same app; pick one.
+**Install NekoSpeak 1.5.9 (Android 8.0+):** [ARM64 / ARMv8 (`arm64-v8a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-arm64.apk) · [32-bit ARM (`armeabi-v7a`)](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-armeabi-v7a.apk) · [Universal](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-universal.apk). Use ARM64 for most modern phones, ARMv7 for a 32-bit Android system, or Universal if you’re unsure which ARM version you have. All three install the same app; pick one.
 
-The universal APK includes both ARM variants; it does not make ARM64-only models such as Reverb run on 32-bit Android. The [ARMv7 model-loading crash](https://github.com/siva-sub/NekoSpeak/issues/3) is still unverified on hardware. [Release notes and checksums](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8).
+The universal APK includes both ARM variants; it does not make ARM64-only models such as Reverb run on 32-bit Android. The [ARMv7 model-loading crash](https://github.com/siva-sub/NekoSpeak/issues/3) is still unverified on hardware. [Release notes and checksums](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9).
 
 **Updating?** The APK uses the stable v1.4.2 signing certificate. The GitHub v1.5.0 prerelease used a different key. **Do not uninstall to force an update**: doing so can erase downloaded models and local voices. See [upgrade compatibility](docs/upgrade-verification.md).
 
-**What changed in 1.5.8:** Phonon uses preset or previously saved voices; the English model also imports compatible Gradium voice files. Recording-based Phonon enrollment is gone. Opening the update removes the retired encoder without deleting saved voices. Pocket and Reverb still support recording.
+**What changed in 1.5.9:** Reader apps can now bind directly to the speech engine without a system-only permission. Install over 1.5.8 to keep downloaded models and saved voices.
 
 ## 🎯 Motivation
 
@@ -34,7 +34,7 @@ Optional model packs need a one-time download. Reading, recording and voice crea
 
 ## Start reading
 
-1. In Android’s **Text-to-speech output** settings, select **NekoSpeak** as the preferred engine. Some readers also have their own engine selector.
+1. In Android’s **Text-to-speech output** settings, select **NekoSpeak** as the preferred engine. Readers can also choose a voice independently. In **ReadEra**, start **Read aloud**, tap the gear → **Voice**, and set the **Document language** (for example, English). Scroll past the Google voices and choose a voice labelled **NekoSpeak**, such as `af_heart` for US English.
 2. Use **Downloads** for optional model banks, **Settings → Speech engine** to pick your main model, then **Voices** to choose and preview a speaker.
 3. For system **Read aloud**, open **Voices → Voices by language**. Leave a language on Automatic or save an installed model **and** voice for it. Pausing or removing an override does not change your main voice.
 4. For mixed-language text, **Keep the speaker consistent** prefers an installed multilingual preset where possible. **Match and compare voices** lets you hear a reference and a candidate before saving. A matching voice type is a catalog hint, not a measured acoustic match.
@@ -107,6 +107,8 @@ flowchart TD
 [Enrollment, language limits, deletion and hardware checks](docs/model-voice-cloning.md).
 
 ## Build and architecture
+
+`main` is the canonical Android source branch, including Paradee. To build the published 1.5.9 version, check out the [v1.5.9 tag](https://github.com/siva-sub/NekoSpeak/tree/v1.5.9). The [release page](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9) has the APKs and checksums.
 
 Open the project in Android Studio with the Android SDK and NDK installed. Build the `app` module. The Android-facing modules include `app`, `service`, `engines`, `data`, `audio` and `core`. See the [technical deep dive](TECHNICAL_DEEP_DIVE.md) and [architecture decisions](docs/adr/).
 

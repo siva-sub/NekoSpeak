@@ -11,7 +11,7 @@ NekoSpeak acts as a system-wide text-to-speech engine. The integration occurs th
 ### Key Components
 
 * **`app/src/main/AndroidManifest.xml`**:
-  * Declares the TTS Service (`com.nekospeak.tts.NekoTtsService`) with the `android.intent.action.TTS_SERVICE` intent-filter and binds it using the `android.permission.BIND_TEXT_SERVICE` permission.
+  * Exports `com.nekospeak.tts.NekoTtsService` for `android.intent.action.TTS_SERVICE` so ordinary readers can bind. `BIND_TEXT_SERVICE` is a privileged permission for text services such as spell checkers, not a TTS client permission.
   * Specifies engine metadata via `<meta-data android:name="android.speech.tts" android:resource="@xml/tts_engine" />`.
   * Declares metadata activities `CheckVoiceData`, `GetSampleText`, `InstallVoiceData`, and the settings entrypoint `MainActivity` with the `android.speech.tts.engine.CONFIGURE_ENGINE` intent-filter.
 * **`com.nekospeak.tts.NekoTtsService`**:
@@ -175,7 +175,6 @@ The binding between the Android System TTS engine and NekoSpeak is established t
     android:name=".NekoTtsService"
     android:exported="true"
     android:foregroundServiceType="mediaPlayback"
-    android:permission="android.permission.BIND_TEXT_SERVICE"
     android:label="@string/app_name">
     <intent-filter>
         <action android:name="android.intent.action.TTS_SERVICE" />

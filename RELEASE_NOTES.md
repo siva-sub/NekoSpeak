@@ -1,5 +1,9 @@
 # NekoSpeak release notes
 
+## [1.5.9 — Third-party reader connections](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9)
+
+- Reader apps can now bind directly to the speech engine without a system-only permission. Install over 1.5.8 to keep downloaded models and saved voices.
+
 ## [1.5.8 — Phonon presets and voice files](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.8)
 
 - Removed the Phonon recording encoder and its download option. Opening the updated app removes the retired 1.5.7 encoder file, not your existing voices or speech models. Phonon English retains compatible Gradium voice-file import; both banks retain preset playback.
