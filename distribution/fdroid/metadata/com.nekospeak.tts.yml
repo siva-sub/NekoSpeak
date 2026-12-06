@@ -40,22 +40,28 @@ Builds:
       - package.json
       - app/src/androidTest/assets/misaki_fixtures/corpus-survey.json.gz
     prebuild: ../scripts/fdroid/native-fetch.sh "$$espeak-ng$$" "$$sonic$$" "$$open-jtalk$$"
-    gradleprops:
-      - fdroidBuild=true
+    scanignore:
+      - fdroid-input/espeak-ng/phsource/*/*
     build:
       - cd ..
       - sdkmanager "cmake;3.22.1" "platforms;android-37.2" "build-tools;37.0.0"
       - export PATH="$$SDK$$/cmake/3.22.1/bin:$PATH" ANDROID_NDK_HOME="$$NDK$$"
       - scripts/fdroid/native-build.sh
       - scripts/fdroid/speech-data.sh
-    postbuild: python3 ../scripts/fdroid/check-apk.py $$OUT$$
     ndk: 28.2.13676358
+    gradleprops:
+      - fdroidBuild=true
+    postbuild: python3 ../scripts/fdroid/check-apk.py $$OUT$$
 
 MaintainerNotes: |-
-  Draft for https://gitlab.com/fdroid/rfp/-/work_items/4923. The source pin above
-  predates the Paradee-only packaging changes. Do not enable or submit this entry
-  until the source pin and review gates have been updated. Supply the three srclib
-  definitions with the recipe. No signing keys, model downloads or Rust are needed.
+  Draft for https://gitlab.com/fdroid/rfp/-/work_items/4923. This edition exposes
+  the bundled Paradee starter only. Supply the three srclib definitions with the
+  recipe. No signing keys, model downloads or Rust are needed.
+  Proposed exception for review: the source scanner flags 908 extensionless
+  eSpeakEdit formant-sequence files (411 SPECTSEQ, 497 SPECTSQ2), not executables.
+  Prebuild checks every path, format and byte in the pinned phsource tree; the
+  exception covers only its nested data, never app sources, weights or outputs.
+  See https://gitlab.com/fdroid/fdroiddata/-/blob/a34d67201081231c89d8da9f02a5294f7f6e9201/metadata/com.reecedunn.espeak.yml#L55-66.
   GPL-3.0-or-later applies to the combined build with eSpeak NG; the upstream app
   sources remain MIT. Use the current F-Droid gradlew-fdroid with its transparency
   log, not the upstream wrapper or the obsolete fixed Gradle checksum table.

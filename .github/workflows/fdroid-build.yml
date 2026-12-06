@@ -20,12 +20,11 @@ jobs:
       - name: Install Android build tools
         run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
       - name: Remove the same inputs as the F-Droid recipe
-        shell: python
+        shell: ruby {0}
         run: |
-          import subprocess, yaml
-          with open('distribution/fdroid/metadata/com.nekospeak.tts.yml') as metadata:
-              build, = yaml.safe_load(metadata)['Builds']
-          subprocess.run(['git', 'rm', '-rq', '--', *build['rm']], check=True)
+          require 'yaml'
+          recipe = YAML.load_file('distribution/fdroid/metadata/com.nekospeak.tts.yml')
+          system('git', 'rm', '-rq', '--', *recipe.fetch('Builds').fetch(0).fetch('rm'), exception: true)
       - name: Build speech libraries and dictionaries from pinned sources
         run: |
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358" PATH="$ANDROID_HOME/cmake/3.22.1/bin:$PATH"

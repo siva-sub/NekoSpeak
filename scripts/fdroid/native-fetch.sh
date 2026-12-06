@@ -26,3 +26,4 @@ while read -r name url revision; do
   git -C "$1" archive --prefix="$name/" "$revision" -- "${files[@]}" | tar -x -C fdroid-input
   shift
 done < scripts/fdroid/sources.lock
+python3 scripts/fdroid/native-check-phsource.py fdroid-input/espeak-ng/phsource
