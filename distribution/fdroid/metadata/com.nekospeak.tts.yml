@@ -4,7 +4,7 @@ AntiFeatures:
 Categories:
   - Text to Speech
 License: MIT
-SourceCode: https://github.com/siva-sub/NekoSpeak/tree/fix/all-github-issues
+SourceCode: https://github.com/siva-sub/NekoSpeak
 IssueTracker: https://github.com/siva-sub/NekoSpeak/issues
 Changelog: https://github.com/siva-sub/NekoSpeak/releases
 
@@ -14,11 +14,11 @@ RepoType: git
 Repo: https://github.com/siva-sub/NekoSpeak.git
 
 Builds:
-  - versionName: 1.5.8
-    versionCode: 25
+  - versionName: 1.5.9
+    versionCode: 26
     disable: Do not submit until the source and APK scans, redistribution audit
       and clean F-Droid build have passed.
-    commit: 36cf6410685c126525bc4d1a4d427fe3dc360bb5
+    commit: ed02462a4e79600f6077e825d40294d50ce7afcf
     subdir: app
     gradle:
       - yes
@@ -35,7 +35,7 @@ Builds:
       cd ..
       scripts/fdroid/native-build.sh
       scripts/fdroid/speech-data.sh
-    ndk: r28c
+    ndk: 28.2.13676358
 
 MaintainerNotes: |-
   Local working draft for https://gitlab.com/fdroid/rfp/-/work_items/4923.
@@ -49,5 +49,5 @@ MaintainerNotes: |-
 
 AutoUpdateMode: None
 UpdateCheckMode: None
-CurrentVersion: 1.5.8
-CurrentVersionCode: 25
+CurrentVersion: 1.5.9
+CurrentVersionCode: 26

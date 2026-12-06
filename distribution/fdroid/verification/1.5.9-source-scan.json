@@ -1,0 +1,51 @@
+{
+  "com.nekospeak.tts": {
+    "26": {
+      "infos": [
+        [
+          "Removing gradlew at gradlew",
+          "gradlew"
+        ],
+        [
+          "Removing gradlew.bat at gradlew.bat",
+          "gradlew.bat"
+        ],
+        [
+          "Removing gradle-wrapper.jar at gradle/wrapper/gradle-wrapper.jar",
+          "gradle/wrapper/gradle-wrapper.jar"
+        ]
+      ],
+      "warnings": [],
+      "errors": [
+        [
+          "binary",
+          "app/src/main/assets/misaki/pos/en_pos_tagger.bin"
+        ],
+        [
+          "gzip file archive",
+          "app/src/main/assets/mithi_tiny/decoder.onnx.gz"
+        ],
+        [
+          "gzip file archive",
+          "app/src/main/assets/mithi_tiny/depth.bin.gz"
+        ],
+        [
+          "gzip file archive",
+          "app/src/main/assets/mithi_tiny/reader.onnx.gz"
+        ],
+        [
+          "gzip file archive",
+          "app/src/main/assets/mithi_tiny/word_encoder.onnx.gz"
+        ],
+        [
+          "gzip file archive",
+          "app/src/main/assets/mithi_tiny/writer_kv.onnx.gz"
+        ],
+        [
+          "gzip file archive",
+          "app/src/main/assets/mithi_tiny/writer_mem.onnx.gz"
+        ]
+      ]
+    }
+  }
+}

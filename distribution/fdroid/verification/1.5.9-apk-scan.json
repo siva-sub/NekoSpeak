@@ -1,0 +1,24 @@
+{
+  "source": "ed02462a4e79600f6077e825d40294d50ce7afcf",
+  "versionName": "1.5.9",
+  "versionCode": 26,
+  "abi": "arm64-v8a",
+  "unsignedApkSha256": "9e50c062e8d6ae37984d6c48fba25b8499f83afb985f903879023cedc83228d7",
+  "fdroidserver": "2.4.6",
+  "command": "fdroid scanner -v -e app-release-unsigned.apk",
+  "exitCode": 1,
+  "signatureSource": "suss",
+  "matchedClasses": [
+    "com/google/android/gms/common/annotation/KeepName",
+    "com/google/android/gms/common/api/internal/LifecycleCallback",
+    "com/google/android/gms/common/internal/ReflectedParcelable",
+    "com/google/android/gms/common/util/DynamiteApi",
+    "com/google/android/gms/dynamite/DynamiteModule",
+    "com/google/android/play/core/assetpacks/AssetPackExtractionService",
+    "com/google/android/play/core/assetpacks/ExtractionForegroundService",
+    "com/google/android/play/core/assetpacks/ExtractionWorker",
+    "com/google/android/play/core/assetpacks/SessionStateBroadcastReceiver",
+    "com/google/android/play/core/assetpacks/bs",
+    "com/google/android/play/core/common/PlayCoreDialogWrapperActivity"
+  ]
+}
