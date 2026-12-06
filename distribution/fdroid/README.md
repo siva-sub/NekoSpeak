@@ -1,28 +1,39 @@
-# Building the F-Droid candidate
+# NekoSpeak for F-Droid
 
-## Version 1.5.9 (26)
+The packaging branch builds an offline edition of NekoSpeak 1.5.9 (version code 26) for ARM64. It has the same application ID as the GitHub release (`com.nekospeak.tts`), but it is **not** a signed GitHub update. An APK signed by F-Droid cannot update a GitHub-signed installation in place. Do not uninstall a working installation just to try the candidate.
 
-The [draft metadata](metadata/com.nekospeak.tts.yml) pins `ed02462a4e79600f6077e825d40294d50ce7afcf`, the merge of the upstream `v1.5.9` tag into the ARM64 packaging branch. Use that commit, not the tag alone: the release tag does not contain the F-Droid build switch. The release on GitHub and the unsigned F-Droid candidate are not interchangeable.
+## What is in this edition?
 
-This is an unsigned ARM64 packaging experiment for [RFP #4923](https://gitlab.com/fdroid/rfp/-/work_items/4923), not store metadata ready to merge. Do not install it over the signed GitHub release. The [asset audit](../../docs/distribution/fdroid-asset-audit.md) lists unresolved licensing and scanner findings.
+The existing Android reader and settings use eight bundled Paradee voices for English (US and UK), French, Hindi and Spanish. There is no remote model catalog, voice recording, microphone permission, or internet permission. The release does not bundle Amy, Mithi, Phonon voice prompts, Pocket, ML Kit or Play AI Delivery. The non-F-Droid build retains its original catalog.
 
-Use a fresh checkout of the packaging branch. The [CI workflow](../../.github/workflows/fdroid-build.yml) lists the exact tracked inputs to remove there, Android SDK/NDK/CMake versions, Rust target and build commands. `native-fetch.sh` is the networked source preparation step. The build scripts consume pinned sources and put their outputs under `build/fdroid/`; no private keys or models are fetched by these scripts. The initial Gradle and Cargo dependency setup needs network access. See the workflow for which directory is on `PATH` and which tasks run.
+The application sources are MIT. The combined F-Droid build links eSpeak NG (GPL-3.0-or-later). Native libraries and pronunciation dictionaries are built from pinned speech sources. The [bundled Paradee graph](../../docs/distribution/fdroid-paradee-provenance.md) is the publisher’s unmodified Apache-2.0 export; **it is not retrained by this build**. See the [excluded models and pronunciation tradeoff](../../docs/distribution/fdroid-model-exclusions.md).
 
-The [recipe draft](metadata/com.nekospeak.tts.yml) is deliberately disabled. Use `fdroid readmeta` and `fdroid lint com.nekospeak.tts` inside a current fdroiddata checkout. For inclusion, adapt the pinned source preparation to the buildserver, then require a clean `fdroid build`, APK scanner and offline TTS test with the disputed assets actually removed or cleared. A source scan is not a substitute for those gates.
+## Tested release candidate
 
-### Checks on the pinned source
+[Machine-readable verification record](verification/1.5.9-deployment-verification.json)
 
-- `fdroid readmeta` and `fdroid lint com.nekospeak.tts` passed with fdroidserver 2.4.6.
-- `fdroid scanner --force --json --exit-code com.nekospeak.tts:26` reported **seven errors, zero warnings**: the Misaki POS export and six Mithi archives. [Full scanner JSON](verification/1.5.9-source-scan.json). The scanner’s `--force` here selects the disabled entry; no findings were ignored or deleted. For this source scan, read the JSON: the CLI returned zero despite the seven errors.
-- The local F-Droid host build resolved the NDK after using its full revision (`28.2.13676358`, r28c). The official fdroidserver 2.4.6 Gradle driver then refused the requested Gradle distribution at `clean`: `No hash for gradle version 9.9.3! Exiting...`. We did not skip its checksum or supply an unverified wrapper. This result concerns that driver version; check the current buildserver toolchain before submission.
-- A private metadata copy enabled only this build for `fdroid build --server --test --stop --no-refresh --scan-binary com.nekospeak.tts:26`. The CLI selected version 26 but stopped before launching a VM: Vagrant was unavailable. No buildserver result is claimed. On a stock checkout the recipe also needs a source-preparation step for its pinned Git inputs, dictionary archive and locked Rust dependencies; a maintainer’s populated cache is not a substitute.
+Source: [`df0c54b7`](https://github.com/siva-sub/NekoSpeak/commit/df0c54b7d8907a69e621f4ab92979dd9282e1f74). In the pinned F-Droid GitLab CI image configuration, `fdroid readmeta`, metadata lint, the prepared source check, `fdroid build --on-server --scan-binary`, the payload postcheck, and the binary scanner passed. This was a local run of the CI environment, not a claim of a production F-Droid signing/buildserver run. The source scan recorded 908 explicit acoustic-data exceptions (explained below), zero errors. No APK scanner exception was used.
 
-### What ran outside the F-Droid buildserver
+The unsigned output was `com.nekospeak.tts` 1.5.9 (26), ARM64 only, **51,190,548 bytes**, SHA-256 `efd308ee134dec574152566b355689b41f5e5fedf1834a8fb5b5c68d48f64904`. On an Android 16 emulator in airplane mode, a distinct reader UID selected `af_heart` and synthesized “A red kite.” to a 72,044-byte 16-bit WAV (peak sample magnitude 12,110) from a disposable test-signed copy. The original APK retained its hash. The final manifest had neither internet nor microphone permission. Four additional debug instrumentation cases covered inventory, absent clone/download controls, and service rejection of Amy.
 
-The [clean CI ARM64 build](https://github.com/siva-sub/NekoSpeak/actions/runs/47627664950) and [Android contracts](https://github.com/siva-sub/NekoSpeak/actions/runs/47627665043) passed on the same source commit. Separately, an isolated local checkout removed the six paths in the recipe, rebuilt the native libraries and dictionaries using pinned source inputs, and produced an unsigned ARM64 `com.nekospeak.tts` APK, version 1.5.9 (26). The native/dictionary payload check passed. Its SHA-256 was `9e50c062e8d6ae37984d6c48fba25b8499f83afb985f903879023cedc83228d7`.
+## Reproduce the package
 
-`fdroid scanner -v -e app-release-unsigned.apk` **failed (exit 1)**: 11 DEX signatures matched Google Play Core/asset delivery and Google Mobile Services. [Full list of matches](verification/1.5.9-apk-scan.json). The release runtime dependency graph traces `litert:2.4.1` → `litert-api:2.4.1` → `com.google.android.play:ai-delivery:0.1.1-alpha01` → Asset Delivery and Play Services even though the F-Droid configuration omits ML Kit. Investigate the delivery dependency and test the affected local models; do not suppress the scanner matches.
+Use the [metadata recipe](metadata/com.nekospeak.tts.yml) and the three [source-library definitions](srclibs/) in a current `fdroiddata` checkout. Work in a clean checkout, not over existing downloads, signing keys or an Android project with local changes. For example, from the `fdroiddata` root:
 
-For a separate offline smoke test, we signed a copy with a disposable test key and installed it on an Android 16 emulator with Wi-Fi and mobile data disabled and airplane mode on. A different-UID reader selected `af_heart` and synthesized “A red kite.” to a 72,044-byte WAV (one instrumentation test passed). This is evidence of offline file synthesis with the current bundled assets, not clearance for distributing those assets or proof of audible quality. The scanned APK remained unsigned.
+```sh
+cp "$NEKOSPEAK/distribution/fdroid/metadata/com.nekospeak.tts.yml" metadata/
+cp "$NEKOSPEAK"/distribution/fdroid/srclibs/*.yml srclibs/
+fdroid readmeta
+fdroid lint com.nekospeak.tts
+fdroid build --test --stop --scan-binary com.nekospeak.tts:26
+```
 
-Keep the recipe disabled. Resolve the seven source findings, replace or remove non-free runtime dependencies, resolve voice redistribution (especially bundled Amy), stage the build inputs on a supported F-Droid toolchain, then repeat both scans and the offline test on the resulting APK.
+Use F-Droid’s current build environment and Gradle driver: it checks the 9.9.3 distribution against the [Gradle transparency log](https://gitlab.com/fdroid/gradle-transparency-log). Do not use `--skip-scan` or force a failing build. Never distribute or install an unsigned build as a release.
+
+## Source scanner exception proposed for review
+
+An unrestricted scan of the [first offline candidate](verification/1.5.9-phsource-baseline.json) stopped on 908 binary-format **inputs** in eSpeak’s `phsource` directory. These are [editable phoneme spectra](https://github.com/espeak-ng/espeak-ng/blob/ac6ce80001843459bf2cf3e15ea3cc911f4d9555/docs/phontab.md#L52-L55), not prebuilt JNI libraries or downloaded Android code. [F-Droid’s own eSpeak recipe](https://gitlab.com/fdroid/fdroiddata/-/blob/a34d67201081231c89d8da9f02a5294f7f6e9201/metadata/com.reecedunn.espeak.yml#L55-66) excludes that data directory from its generic binary check. Our proposed exception is limited to `fdroid-input/espeak-ng/phsource/*/*`. Before scanning, the [validator](../../scripts/fdroid/native-check-phsource.py) checks every relative name, file type and byte in the pinned input tree (214 text sources, 203 WAVs, 411 SPECTSEQ and 497 SPECTSQ2 files); executable or changed content fails. No exception covers an Android dependency, trained voice graph, app source, generated library or APK. This is a reviewable metadata decision, not approval by F-Droid.
+
+## Verification history
+
+The [old source findings](verification/1.5.9-source-scan.json) and [old APK findings](verification/1.5.9-apk-scan.json) describe the **superseded** `ed02462` candidate, not the current edition. The inclusion request is [F-Droid RFP #4923](https://gitlab.com/fdroid/rfp/-/work_items/4923).

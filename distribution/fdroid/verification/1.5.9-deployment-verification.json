@@ -1,0 +1,53 @@
+{
+  "sourceCommit": "df0c54b7d8907a69e621f4ab92979dd9282e1f74",
+  "packageName": "com.nekospeak.tts",
+  "versionName": "1.5.9",
+  "versionCode": 26,
+  "abi": "arm64-v8a",
+  "recipeSha256": "288d6de862080abeda0187bf074728d2dd78cb21f04f7b3b719753c8ec2f7ccd",
+  "buildEnvironment": {
+    "mode": "local execution of the pinned F-Droid GitLab CI container configuration; not F-Droid production signing or VM",
+    "baseImage": "registry.gitlab.com/fdroid/fdroidserver@sha256:dee12d536b891127ee984a699ce6542486f652b740f9f8ed56a9fa5b9c8a2bf2",
+    "fdroidserver": "e9dcaa11bccec6c0376563055756f7d96eb45ce5",
+    "gradleDriver": "ac23ffb5285c0c0961a677e310dd58ef90531057",
+    "gradle": "9.9.3",
+    "command": "fdroid build --test --stop --refresh-scanner --on-server --no-tarball --scan-binary com.nekospeak.tts:26",
+    "exitCode": 0
+  },
+  "sourceScan": {
+    "errors": 0,
+    "declaredPhsourceExceptions": 908,
+    "scope": "fdroid-input/espeak-ng/phsource/*/*",
+    "prebuildVerification": "file paths, modes, source formats, inventory count and complete content hash"
+  },
+  "artifact": {
+    "signed": false,
+    "sizeBytes": 51190548,
+    "sha256": "efd308ee134dec574152566b355689b41f5e5fedf1834a8fb5b5c68d48f64904",
+    "independentFdroidScanner": {
+      "command": "fdroid scanner --refresh --exit-code <unsigned.apk>",
+      "exitCode": 0,
+      "extractedClassReferences": 1546
+    },
+    "manifestPermissions": [
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "com.nekospeak.tts.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ]
+  },
+  "offlineTest": {
+    "target": "Android 16 emulator; unsigned artifact copied and signed only for local testing; original hash unchanged",
+    "airplaneMode": true,
+    "independentReaderUid": true,
+    "voice": "af_heart",
+    "utterance": "A red kite.",
+    "wavBytes": 72044,
+    "pcmPeak": 12110,
+    "result": "OK (1 test)"
+  },
+  "reviewRequired": [
+    "Paradee Apache-2.0 export with no full v1.3 training reproduction",
+    "eSpeak editable acoustic data source-scan exception",
+    "choice of first-release signing key"
+  ]
+}

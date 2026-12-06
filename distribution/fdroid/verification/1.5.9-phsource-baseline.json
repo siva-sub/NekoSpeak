@@ -1,0 +1,16 @@
+{
+  "source": "c437cd774810428d5dbf097b7d9b3e061a518319",
+  "app": "com.nekospeak.tts:26",
+  "fdroiddata": "a34d67201081231c89d8da9f02a5294f7f6e9201",
+  "fdroidserver": "e9dcaa11bccec6c0376563055756f7d96eb45ce5",
+  "ci_image": "registry.gitlab.com/fdroid/fdroidserver@sha256:dee12d536b891127ee984a699ce6542486f652b740f9f8ed56a9fa5b9c8a2bf2",
+  "gradlew_fdroid": "ac23ffb5285c0c0961a677e310dd58ef90531057",
+  "command": "fdroid build --test --stop --refresh-scanner --on-server --no-tarball --scan-binary com.nekospeak.tts:26",
+  "private_metadata_change": "Cleared selected build disable marker for test. No force, source scanner exemptions, scan skips, signing or publishing.",
+  "result": "F-Droid source gate blocked. No APK produced or scanned.",
+  "exit_code": 1,
+  "errors": 908,
+  "kind": "Found binary",
+  "build_log_sha256": "cf00b5838ad8412d7e038f434bf51454da271b6cf9538c5920f7e42e93448e5f",
+  "inventory": "The pinned 908 source-file matches are 411 SPECTSEQ and 497 SPECTSQ2 acoustic editor data, not executable libraries."
+}

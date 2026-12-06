@@ -1,6 +1,7 @@
 Categories:
   - Text to Speech
 License: GPL-3.0-or-later
+AuthorName: siva-sub
 SourceCode: https://github.com/siva-sub/NekoSpeak
 IssueTracker: https://github.com/siva-sub/NekoSpeak/issues
 Changelog: https://github.com/siva-sub/NekoSpeak/releases
@@ -13,9 +14,7 @@ Repo: https://github.com/siva-sub/NekoSpeak.git
 Builds:
   - versionName: 1.5.9
     versionCode: 26
-    disable: Pending final source pin, redistribution review, source and APK scans,
-      clean F-Droid build and offline reader test.
-    commit: ed02462a4e79600f6077e825d40294d50ce7afcf
+    commit: df0c54b7d8907a69e621f4ab92979dd9282e1f74
     subdir: app
     sudo:
       - apt-get update
