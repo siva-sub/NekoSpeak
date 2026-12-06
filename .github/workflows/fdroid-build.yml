@@ -10,6 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -19,6 +22,8 @@ jobs:
           packages: platform-tools
       - name: Install Android build tools
         run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "ndk;28.2.13676358" "cmake;3.22.1"
+      - name: Stage build inputs from the pinned Git submodules
+        run: scripts/fdroid/native-fetch.sh
       - name: Remove the same inputs as the F-Droid recipe
         shell: ruby {0}
         run: |
@@ -28,7 +33,6 @@ jobs:
       - name: Build speech libraries and dictionaries from pinned sources
         run: |
           export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/28.2.13676358" PATH="$ANDROID_HOME/cmake/3.22.1/bin:$PATH"
-          scripts/fdroid/native-fetch.sh
           scripts/fdroid/native-build.sh
           scripts/fdroid/speech-data.sh
       - name: Build an unsigned ARM64 APK with F-Droid’s Gradle driver
@@ -44,3 +48,9 @@ jobs:
           "$ANDROID_HOME/build-tools/37.0.0/aapt2" dump badging "$apk" | awk '/^package:|^native-code:/'
           python3 scripts/fdroid/check-apk.py "$apk"
           if "$ANDROID_HOME/build-tools/37.0.0/apksigner" verify "$apk"; then echo "Unexpected signed APK"; exit 1; fi
+      - name: Retain unsigned candidate for independent comparison
+        uses: actions/upload-artifact@v4
+        with:
+          name: NekoSpeak-fdroid-arm64-unsigned
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error

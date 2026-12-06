@@ -1,0 +1,12 @@
+[submodule "fdroid-upstream/espeak-ng"]
+	path = fdroid-upstream/espeak-ng
+	url = https://github.com/espeak-ng/espeak-ng.git
+	shallow = true
+[submodule "fdroid-upstream/sonic"]
+	path = fdroid-upstream/sonic
+	url = https://github.com/waywardgeek/sonic.git
+	shallow = true
+[submodule "fdroid-upstream/open-jtalk"]
+	path = fdroid-upstream/open-jtalk
+	url = https://salsa.debian.org/debian/open-jtalk.git
+	shallow = true

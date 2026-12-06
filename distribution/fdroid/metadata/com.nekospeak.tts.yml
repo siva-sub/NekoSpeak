@@ -14,18 +14,18 @@ Repo: https://github.com/siva-sub/NekoSpeak.git
 Builds:
   - versionName: 1.5.9
     versionCode: 26
+    disable: Awaiting the submodule source pin and verification on that revision.
     commit: df0c54b7d8907a69e621f4ab92979dd9282e1f74
     subdir: app
+    submodules: true
     sudo:
       - apt-get update
       - apt-get install -y build-essential
+    init: ../scripts/fdroid/native-fetch.sh
     gradle:
       - yes
-    srclibs:
-      - espeak-ng@ac6ce80001843459bf2cf3e15ea3cc911f4d9555
-      - sonic@fbf75c3d6d846bad3bb3d456cbc5d07d9fd8c104
-      - open-jtalk@3b2ae261ff631c075e450bbf1b5e6ac650fa750f
     rm:
+      - fdroid-upstream
       - app/src/main/jniLibs
       - service/src/withMlKit
       - app/src/withLiteRt
@@ -38,7 +38,6 @@ Builds:
       - data/src/main/assets/gradium_voices
       - package.json
       - app/src/androidTest/assets/misaki_fixtures/corpus-survey.json.gz
-    prebuild: ../scripts/fdroid/native-fetch.sh "$$espeak-ng$$" "$$sonic$$" "$$open-jtalk$$"
     scanignore:
       - fdroid-input/espeak-ng/phsource/*/*
     build:
@@ -54,11 +53,12 @@ Builds:
 
 MaintainerNotes: |-
   Draft for https://gitlab.com/fdroid/rfp/-/work_items/4923. This edition exposes
-  the bundled Paradee starter only. Supply the three srclib definitions with the
-  recipe. No signing keys, model downloads or Rust are needed.
+  the bundled Paradee starter only. Init stages the required gitlink-pinned sources
+  under fdroid-input before rm removes the full upstream checkouts. The scanner
+  and build consume the same staged tree. No model downloads or Rust are needed.
   Proposed exception for review: the source scanner flags 908 extensionless
   eSpeakEdit formant-sequence files (411 SPECTSEQ, 497 SPECTSQ2), not executables.
-  Prebuild checks every path, format and byte in the pinned phsource tree; the
+  Init checks every path, format and byte in the pinned phsource tree; the
   exception covers only its nested data, never app sources, weights or outputs.
   See https://gitlab.com/fdroid/fdroiddata/-/blob/a34d67201081231c89d8da9f02a5294f7f6e9201/metadata/com.reecedunn.espeak.yml#L55-66.
   GPL-3.0-or-later applies to the combined build with eSpeak NG; the upstream app
