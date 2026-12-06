@@ -27,6 +27,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.PrefsManager
 import com.nekospeak.tts.ui.navigation.Screen
 import com.nekospeak.tts.ui.screens.SettingsScreen
@@ -94,7 +95,7 @@ fun MainScreen() {
                 com.nekospeak.tts.ui.screens.AudioOutputScreen(navController = navController)
             }
             
-            composable(Screen.VoiceRecorder.route) {
+            if (!DistributionModels.offlineOnly) composable(Screen.VoiceRecorder.route) {
                 VoiceRecorderScreen(
                     onBack = {navController.popBackStack()},
                     onVoiceRecorded = { draftId, name ->
@@ -103,7 +104,7 @@ fun MainScreen() {
                 )
             }
             
-            composable(Screen.ModelManager.route + "?filter={filter}", arguments=listOf(androidx.navigation.navArgument("filter"){ type=androidx.navigation.NavType.StringType;defaultValue="" })) { entry ->
+            if (!DistributionModels.offlineOnly) composable(Screen.ModelManager.route + "?filter={filter}", arguments=listOf(androidx.navigation.navArgument("filter"){ type=androidx.navigation.NavType.StringType;defaultValue="" })) { entry ->
                 com.nekospeak.tts.ui.screens.ModelManagerScreen(navController = navController,initialQuery=entry.arguments?.getString("filter").orEmpty())
             }
         }

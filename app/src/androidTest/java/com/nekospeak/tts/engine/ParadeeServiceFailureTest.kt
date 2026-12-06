@@ -7,6 +7,8 @@ import android.speech.tts.UtteranceProgressListener
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.nekospeak.tts.data.SpeechModelIdentity
+import com.nekospeak.tts.data.DistributionModels
+import com.nekospeak.tts.data.VoiceDefinitions
 import org.junit.Assert.*
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -36,6 +38,9 @@ class ParadeeServiceFailureTest {
         val file = File.createTempFile("paradee-service", ".wav", app.cacheDir)
         try {
             assertTrue(init.await(60, TimeUnit.SECONDS)); assertEquals(TextToSpeech.SUCCESS, status)
+            if (DistributionModels.offlineOnly) {
+                assertEquals(VoiceDefinitions.PARADEE_VOICES.map { it.id }.toSet(), client.voices.map { it.name }.toSet())
+            }
             client.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                 override fun onStart(id: String) {}
                 override fun onAudioAvailable(id: String, bytes: ByteArray) { if (bytes.isNotEmpty()) audio.add(id); if (bytes.any { it != 0.toByte() }) nonSilent.add(id) }
@@ -56,9 +61,11 @@ class ParadeeServiceFailureTest {
             }
             val code = if (ready) TextToSpeech.SUCCESS else TextToSpeech.ERROR_NOT_INSTALLED_YET
             android.util.Log.i("ParadeeClient", "verified=$ready ends=$ends audio=${audio.distinct()} nonSilent=$nonSilent")
-            assertEquals(listOf("explicit-file" to code, "saved-speak" to code, "legacy-file" to TextToSpeech.SUCCESS), ends.toList())
+            val legacyStatus = if (DistributionModels.offlineOnly) TextToSpeech.ERROR_INVALID_REQUEST else TextToSpeech.SUCCESS
+            assertEquals(listOf("explicit-file" to code, "saved-speak" to code, "legacy-file" to legacyStatus), ends.toList())
             assertEquals(registered, prefs.getString("current_model", null))
-            val expectedAudio = if (ready) ids.toSet() else setOf("legacy-file")
+            val expectedAudio = if (DistributionModels.offlineOnly) setOf("explicit-file", "saved-speak")
+                else if (ready) ids.toSet() else setOf("legacy-file")
             assertEquals(expectedAudio, audio.toSet())
             assertEquals(expectedAudio, nonSilent.toSet())
         } finally {

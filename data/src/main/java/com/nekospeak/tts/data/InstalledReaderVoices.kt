@@ -6,6 +6,7 @@ import java.io.File
 /** Lightweight inventory used by Android Settings before native inference is ready. No graph loading. */
 object InstalledReaderVoices {
     fun names(context: Context, model: String): List<String>? {
+        if (!DistributionModels.allows(model)) return emptyList()
         fun file(relative: String) = File(context.filesDir,relative).let { it.isFile && it.length() > 0 }
         return when (SpeechModelIdentity.from(model)) {
             SpeechModelIdentity.PhononMultilingual -> if(ModelRepository.isInstalled(context,model))PhononLibrary.available(context).map{it.multiId} else emptyList()

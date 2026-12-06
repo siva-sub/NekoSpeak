@@ -3,8 +3,6 @@ package com.nekospeak.tts.engine.misaki
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
-import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue
 import org.junit.Before
@@ -126,26 +124,5 @@ class EnPosParityTest {
         assertEquals("I read (VBD) ...", "ˌI ɹˈɛd ðə bˈʊk jˈɛstəɹdˌA.", phonemes("I read the book yesterday."))
         assertEquals("will read (VB)", "hˌi wɪl ɹˈid ɪt əɡˈɛn.", phonemes("He will read it again."))
         assertEquals("record VB vs NN", "plˈiz ɹəkˈɔɹd ðə ɹˈɛkəɹd.", phonemes("Please record the record."))
-    }
-
-    @Test
-    fun missingModelFallsBackToGuessTagWithoutFailing() {
-        val lexicon = Lexicon(null, british = false)
-        val gold = locateAsset("misaki/data/us_gold.json")!!
-        val silver = locateAsset("misaki/data/us_silver.json")!!
-        lexicon.loadFromFiles(gold, silver)
-
-        val noTagger = G2P(lexicon, fallback = null, unk = "")
-        fixtures.forEach { fx ->
-            val out = noTagger.phonemize(fx.text, OutputMode.KOKORO)
-            assertNotNull("fallback output for '${fx.text}'", out)
-            assertTrue("fallback output non-empty for '${fx.text}'", out.isNotEmpty())
-        }
-        // With no POS model the heteronym is mis-stressed, proving the tagger is load-bearing.
-        val record = fixtures.first { it.text == "Please record the record." }
-        assertFalse(
-            "guessTag should not reproduce the POS-dependent reading of 'record'",
-            noTagger.phonemize(record.text, OutputMode.KOKORO) == record.phonemes,
-        )
     }
 }

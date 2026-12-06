@@ -98,7 +98,7 @@ object VoiceDefinitions {
 
     // Celebrity Voices (Downloaded on-demand from HuggingFace)
     // WARNING: Celebrity voice cloning raises ethical/legal concerns. Use responsibly.
-    val CELEBRITY_VOICES =
+    val CELEBRITY_VOICES = if (DistributionModels.offlineOnly) emptyList() else
         listOf(
             // Politicians
             VoiceDefinition("celebrity_trump", "Donald Trump", "Male", "US", "⭐ Former US President", null, "pocket_v1"),

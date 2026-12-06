@@ -18,6 +18,7 @@ class VoiceDownloader(private val context: Context) {
     private val prefs: SharedPreferences = context.getSharedPreferences("piper_downloads", Context.MODE_PRIVATE)
 
     fun downloadVoice(voiceId: String, onnxUrl: String, jsonUrl: String) {
+        check(!DistributionModels.offlineOnly) { "Piper downloads are not available in this build" }
         // Clear previous
         prefs.edit().remove("${voiceId}_onnx").remove("${voiceId}_json").apply()
         

@@ -48,6 +48,7 @@ data class VoiceInfo(
 class VoiceRepository(private val context: Context) {
     
     val availableVoices: List<VoiceInfo> by lazy { 
+        if (DistributionModels.offlineOnly) return@lazy emptyList()
         val official = loadVoicesFromIndex() 
         val custom = loadCustomVoices()
         (official + custom).sortedBy { it.languageCode }

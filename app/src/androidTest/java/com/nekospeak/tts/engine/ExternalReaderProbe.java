@@ -66,7 +66,16 @@ public final class ExternalReaderProbe {
             wav = File.createTempFile("external-reader-", ".wav", reader.getCacheDir());
             check(tts.synthesizeToFile("A red kite.", new Bundle(), wav, "probe") == TextToSpeech.SUCCESS &&
                 finished.await(90, TimeUnit.SECONDS) && terminal.get() == 0 && wav.length() > 44, "Reader synthesis failed");
-            android.util.Log.i("ExternalReaderProbe", "Named reader synthesis: " + wav.length() + " bytes, voice=" + tts.getVoice().getName());
+            // Android FileSynthesisCallback writes a 44-byte PCM RIFF header. Do not
+            // mistake silence or a header alone for usable synthesis on a fresh install.
+            byte[] pcm = java.nio.file.Files.readAllBytes(wav.toPath());
+            java.nio.ByteBuffer samples = java.nio.ByteBuffer.wrap(pcm).order(java.nio.ByteOrder.LITTLE_ENDIAN);
+            assertEquals("Expected 16-bit PCM", 16, samples.getShort(34));
+            assertEquals("Expected PCM data chunk", 0x61746164, samples.getInt(36));
+            int peak = 0;
+            for (int i = 44; i + 1 < pcm.length; i += 2) peak = Math.max(peak, Math.abs((int) samples.getShort(i)));
+            check(peak > 0, "Reader returned silent PCM");
+            android.util.Log.i("ExternalReaderProbe", "Named reader synthesis: " + pcm.length + " bytes, PCM peak=" + peak + ", voice=" + tts.getVoice().getName());
         } finally {
             if (tts != null) tts.shutdown();
             if (binding) reader.unbindService(connection);

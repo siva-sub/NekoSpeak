@@ -794,9 +794,11 @@ object PhononLibrary {
         return dest
     }
 
-    fun available(c: Context) = entries.filter { it in starters || multiFile(c, it).isFile } + PrivatePhononVoices.list(c)
+    fun available(c: Context) = if (DistributionModels.offlineOnly) emptyList() else
+        entries.filter { it in starters || multiFile(c, it).isFile } + PrivatePhononVoices.list(c)
 
     fun acquire(context: Context, entry: Entry, multi: Boolean = false): String {
+        check(!DistributionModels.offlineOnly) { "Phonon voices are not available in this build" }
         if (multi && installed(context, entry, true)) {
             voiceFile(context, entry.multiId)
             return entry.multiId
@@ -822,7 +824,8 @@ object PhononLibrary {
     }
 
     fun installed(context: Context, entry: Entry, multi: Boolean = false) =
-        if (multi) entry in starters || multiFile(context, entry).isFile
+        if (DistributionModels.offlineOnly) false
+        else if (multi) entry in starters || multiFile(context, entry).isFile
         else NativeCloneVoices.name(context, PhononImport.ID, entry.localId) != null
 
     internal fun install(

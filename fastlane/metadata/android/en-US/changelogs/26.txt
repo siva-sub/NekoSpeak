@@ -1,1 +1,1 @@
-Reader apps can now bind directly to the speech engine without a system-only permission. Install over 1.5.8 to keep downloaded models and saved voices.
+F-Droid edition: eight bundled Paradee voices. Reader apps connect directly to the speech engine. No network, microphone or optional model downloads.

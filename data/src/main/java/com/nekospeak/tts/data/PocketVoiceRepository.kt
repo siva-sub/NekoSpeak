@@ -45,7 +45,7 @@ object PocketVoiceRepository {
      * > [!WARNING] Celebrity voice cloning raises ethical concerns.
      * > Use responsibly and label synthetic voices clearly.
      */
-    val celebrityVoices = listOf(
+    val celebrityVoices = if (DistributionModels.offlineOnly) emptyList() else listOf(
         // Politicians
         DownloadableVoice(
             id = "celebrity_trump",

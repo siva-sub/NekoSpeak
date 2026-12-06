@@ -33,6 +33,7 @@ class ReaderModelInventory(private val context: Context) {
             )) for (f in dir.listFiles().orEmpty()) if (f.name.endsWith(".onnx"))
             yield("piper_${f.name.removeSuffix(".onnx")}")
     }
+        .filter(DistributionModels::allows)
         .distinct()
         .map { id ->
             ReaderBank(

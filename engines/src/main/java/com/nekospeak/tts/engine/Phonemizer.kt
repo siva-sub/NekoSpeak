@@ -1,6 +1,7 @@
 package com.nekospeak.tts.engine
 
 import com.nekospeak.tts.data.EngineSettings
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.engineSettings
 
 import android.content.Context
@@ -93,7 +94,7 @@ class Phonemizer(
     }
 
     // Both dictionaries use the same immutable spaCy tagger tensors. Query buffers are local.
-    private val englishPosTagger by lazy { PosTagger.create(resources) }
+    private val englishPosTagger by lazy { if (DistributionModels.offlineOnly) null else PosTagger.create(resources) }
 
     private val g2pUS: G2P by lazy {
         Log.i(TAG, "Lazy loading US English G2P engine")
@@ -102,7 +103,7 @@ class Phonemizer(
         G2P(lexicon, fallback = { text ->
             // 1) BART neural fallback (upstream-faithful, same phoneme inventory),
             // 2) eSpeak secondary fallback (different inventory, but always available).
-            bartFallbackUS.invoke(text)?.first
+            (if (DistributionModels.offlineOnly) null else bartFallbackUS.invoke(text)?.first)
                 ?: try {
                     val rawUs = espeak.textToPhonemesSafe(text, "en-us", tie = true)
                     if (rawUs == null) null else EspeakG2pMapping.english(rawUs, british = false)
@@ -117,7 +118,7 @@ class Phonemizer(
         val lexicon = Lexicon(resources, british = true)
         runBlocking { lexicon.load() }
         G2P(lexicon, fallback = { text ->
-            bartFallbackGB.invoke(text)?.first
+            (if (DistributionModels.offlineOnly) null else bartFallbackGB.invoke(text)?.first)
                 ?: try {
                     val rawGb = espeak.textToPhonemesSafe(text, "en-gb", tie = true)
                     if (rawGb == null) null else EspeakG2pMapping.english(rawGb, british = true)
@@ -406,7 +407,7 @@ class Phonemizer(
             // model isn't downloaded this is a graceful no-op (returns original text).
             // Addresses: https://github.com/siva-sub/NekoSpeak/issues/8
             val arabicPreprocessed =
-                if (normalizedLanguage == "ar" || containsArabic(text)) {
+                if (!DistributionModels.offlineOnly && (normalizedLanguage == "ar" || containsArabic(text))) {
                     arabicDiacritizer.diacritize(text)
                 } else {
                     text

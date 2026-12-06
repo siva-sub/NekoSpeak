@@ -18,6 +18,12 @@ class SetupLanguagesTest {
 
     @Test
     fun keepsSmallStartersAndNoSilentEnglishFallback() {
+        if (DistributionModels.offlineOnly) {
+            assertEquals(setOf("en", "es", "fr", "hi"), SetupLanguages.codes.toSet())
+            assertEquals(listOf(SetupChoice(SpeechModelIdentity.PARADEE_ENGLISH_ID, "af_heart")), SetupLanguages.choices("en-SG"))
+            assertTrue(SetupLanguages.choices("tam_IN").isEmpty())
+            return
+        }
         assertEquals(EngineSelection.BUNDLED_PIPER, SetupLanguages.choices("en-SG").first().modelId)
         assertEquals("indic_tiny_ta", SetupLanguages.choices("tam_IN").first().modelId)
         assertTrue(SetupLanguages.choices("fil").isEmpty())

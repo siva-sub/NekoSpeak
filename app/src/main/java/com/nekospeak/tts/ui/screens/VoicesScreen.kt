@@ -22,6 +22,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.PhononImport
 import com.nekospeak.tts.data.PhononLibrary
 import com.nekospeak.tts.data.PrefsManager
@@ -178,7 +179,8 @@ fun VoicesScreen(
                     )
                     Spacer(modifier = Modifier.width(8.dp))
                     FilledIconButton(
-                        enabled = ttsReady && testText.isNotBlank(),
+                        enabled = ttsReady && testText.isNotBlank() &&
+                            (!DistributionModels.offlineOnly || uiState.selectedVoiceId != null),
                         onClick = {
                             val voiceId = uiState.selectedVoiceId ?: prefs.currentVoice
                             // QUEUE_FLUSH replaces current speech without destroying the
@@ -197,7 +199,8 @@ fun VoicesScreen(
                                         if (!success) {
                                             scope.launch {
                                                 snackbarHostState.showSnackbar(
-                                                    "Speech synthesis failed. Check that this engine is downloaded.",
+                                                    if (DistributionModels.offlineOnly) "Could not play this bundled voice."
+                                                    else "Speech synthesis failed. Check that this engine is downloaded.",
                                                 )
                                             }
                                         }
@@ -227,8 +230,10 @@ fun VoicesScreen(
                 LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
             }
 
-            FilledTonalButton(onClick={showCustomVoices=true},modifier=Modifier.fillMaxWidth().padding(horizontal=16.dp).testTag("create-custom-voice")) {
-                Icon(Icons.Default.Add,contentDescription=null);Spacer(Modifier.width(8.dp));Text("Create or import a voice")
+            if (!DistributionModels.offlineOnly) {
+                FilledTonalButton(onClick={showCustomVoices=true},modifier=Modifier.fillMaxWidth().padding(horizontal=16.dp).testTag("create-custom-voice")) {
+                    Icon(Icons.Default.Add,contentDescription=null);Spacer(Modifier.width(8.dp));Text("Create or import a voice")
+                }
             }
             TextButton(onClick = { navController.navigate(com.nekospeak.tts.ui.navigation.Screen.ReaderOverrides.route) },modifier=Modifier.padding(horizontal=12.dp)) { Text("Read aloud · Voices by language") }
 
@@ -336,7 +341,9 @@ fun VoicesScreen(
                 }
             }
 
-            if (uiState.filteredVoices.isEmpty()) {
+            if (DistributionModels.offlineOnly && !uiState.isLoading && uiState.selectedVoiceId == null) {
+                Text("Voice bank unavailable. Reinstall the app from F-Droid.", modifier = Modifier.padding(16.dp))
+            } else if (uiState.filteredVoices.isEmpty()) {
                 Box(
                     modifier = Modifier.fillMaxSize().weight(1f),
                     contentAlignment = Alignment.Center,

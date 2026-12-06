@@ -263,8 +263,9 @@ internal fun OnboardingScreen(
                                         ChoiceRow(
                                             setupTitle(id),
                                             listOfNotNull(
-                                                    if (id == recommended) "Recommended" else null,
+                                                    if (id == recommended && (!DistributionModels.offlineOnly || available)) "Recommended" else null,
                                                     if (available) "Ready offline"
+                                                    else if (DistributionModels.offlineOnly) "Voice bank unavailable. Reinstall the app from F-Droid."
                                                     else
                                                         sizeNote(id)?.let { "Download · $it" }
                                                             ?: "Download",
@@ -297,7 +298,7 @@ internal fun OnboardingScreen(
                     1 -> {
                         if (voices.isEmpty())
                             Text(
-                                "This download has no voice for ${languageName(language)}. Go back and choose another model.",
+                                "No voice available for ${languageName(language)}. Go back and choose another language.",
                             )
                         Column(Modifier.selectableGroup()) {
                             voices.forEach { v ->
@@ -377,7 +378,8 @@ internal fun OnboardingScreen(
             if (page > 0) TextButton(onClick = { page-- }) { Text("Back") }
             else Spacer(Modifier.width(1.dp))
             Button(
-                enabled = choice != null && (page != 0 || !transferring) && (page == 0 || ready),
+                enabled = choice != null && (!DistributionModels.offlineOnly || installed) &&
+                    (page != 0 || !transferring) && (page == 0 || ready),
                 onClick = {
                     if(!com.nekospeak.tts.data.PhononTerms.allowed(context,selected)){showTerms=true;return@Button}
                     when {
@@ -416,7 +418,7 @@ internal fun OnboardingScreen(
                 Text(
                     when {
                         page == 2 -> "Finish setup"
-                        page == 0 && !installed ->
+                        page == 0 && !installed && !DistributionModels.offlineOnly ->
                             if (selected in errors) "Retry download" else "Download & continue"
                         else -> "Continue"
                     },

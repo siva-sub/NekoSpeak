@@ -1,3 +1,3 @@
-NekoSpeak reads text aloud in apps that use the system text-to-speech engine. Select it as your preferred engine to listen to a book in a compatible reader or hear selected text.
+Use NekoSpeak as the Android text-to-speech engine for a compatible book reader or for selected text. Speech is generated on the device.
 
-Bundled voices work without a download. Choose a voice, adjust the speech rate, or set different voices for different reading languages. Optional voices and languages are available to download. Speech is generated on your device; no account is required.
+This edition includes eight Paradee voices for English (US and UK), French, Hindi and Spanish. Choose a voice or set different voices for different reading languages. No account, internet connection, model download or microphone is needed. The optional model catalog and voice cloning from the GitHub edition are not included.

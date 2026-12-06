@@ -248,6 +248,7 @@ internal fun ReaderOverridesScreen(onBack: () -> Unit, onModels: (String?) -> Un
                     "Only installed models and voices appear here.",
                     style = MaterialTheme.typography.bodySmall,
                 )
+                if (DistributionModels.offlineOnly) return@item
                 if (compatible.isEmpty()) {
                     Text(
                         "For a more natural voice, install a neural model for ${languageName(lang)}.",

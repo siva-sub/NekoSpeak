@@ -1,0 +1,21 @@
+Paradee and its teacher
+
+Sahil Mahendrakar publishes Paradee-8M-v1.3 under Apache License 2.0.
+It was distilled from hexgrad/Kokoro-82M (Apache License 2.0). The app
+bundles the Paradee graph, not the Kokoro weights or the recordings below.
+https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3/blob/b569f5efb789af5ba643a44af348427242ceb784/README.md
+https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md
+
+Kokoro v1.0 credits these training recordings:
+
+* Koniwa, tnc collection: readings by Television Nishinippon (テレビ西日本)
+  announcers; audio licensed under CC BY 3.0.
+  https://github.com/koniwa/koniwa
+  https://www.tnc.co.jp/forchildren/roudoku
+  https://creativecommons.org/licenses/by/3.0/
+
+* The SIWIS French Speech Synthesis Database: Junichi Yamagishi,
+  Pierre-Edouard Honnet, Philip Garner and Alexandros Lazaridis;
+  audio licensed under CC BY 4.0.
+  https://datashare.ed.ac.uk/handle/10283/2353
+  https://creativecommons.org/licenses/by/4.0/

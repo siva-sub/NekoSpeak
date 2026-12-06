@@ -19,11 +19,20 @@ class GetSampleText : Activity() {
 
         val prefs = com.nekospeak.tts.data.PrefsManager.forApp(this)
         val selectedLanguage = prefs.currentVoice.takeIf { it.startsWith("indic:") || it.startsWith("mithi:") || it.startsWith("reverb:") || (it.startsWith("supertonic_") && '@' in it) }?.let { com.nekospeak.tts.data.ReaderVoices.voiceIdToLocale(it).language }
-        val requested = intent?.getStringExtra("language")?.takeIf { it.isNotBlank() } ?: selectedLanguage ?: resources.configuration.locales[0].language
+        val defaultLanguage = if (com.nekospeak.tts.data.DistributionModels.offlineOnly)
+            com.nekospeak.tts.data.ReaderVoices.voiceIdToLocale(prefs.currentVoice).language
+        else selectedLanguage ?: resources.configuration.locales[0].language
+        val requested = intent?.getStringExtra("language")?.takeIf { it.isNotBlank() } ?: defaultLanguage
         val code = requested.lowercase(Locale.ROOT).substringBefore('-').substringBefore('_')
         val languageTag = if (code.length == 3) (SAMPLE_TEXTS.keys + com.nekospeak.tts.data.IndicSamples.byLanguage.keys).firstOrNull {
             runCatching { Locale.forLanguageTag(it).isO3Language == code }.getOrDefault(false)
         } ?: code else code
+
+        if (com.nekospeak.tts.data.DistributionModels.offlineOnly && languageTag !in com.nekospeak.tts.data.SetupLanguages.codes) {
+            setResult(TextToSpeech.LANG_NOT_SUPPORTED)
+            finish()
+            return
+        }
 
         val sampleText =
             com.nekospeak.tts.data.IndicSamples.byLanguage[languageTag] ?: SAMPLE_TEXTS[languageTag]

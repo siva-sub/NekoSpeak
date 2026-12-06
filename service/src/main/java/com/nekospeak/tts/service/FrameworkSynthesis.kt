@@ -7,6 +7,7 @@ import android.speech.tts.SynthesisRequest
 import android.speech.tts.TextToSpeech
 import android.util.Log
 import com.nekospeak.tts.data.EngineSelection
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.PrefsManager
 import com.nekospeak.tts.data.ReaderVoices.normalizeLanguage
 import com.nekospeak.tts.data.ReaderVoices.voiceIdToLanguageTag
@@ -71,7 +72,7 @@ internal class FrameworkSynthesis(
 
         stopRequested = false
 
-        if (explicitModel != null && !EngineSelection.permitsExternalId(explicitModel)) {
+        if (explicitModel != null && !DistributionModels.permitsExternalId(explicitModel)) {
             callback.error(TextToSpeech.ERROR_INVALID_REQUEST)
             callback.done()
             return
@@ -154,7 +155,7 @@ internal class FrameworkSynthesis(
                 val neural =
                     reader.choices(lang, selected, request.voiceName, saved, live, previous)
                 val choices =
-                    if (allowBasic)
+                    if (allowBasic && (!DistributionModels.offlineOnly || lang in com.nekospeak.tts.data.SetupLanguages.codes))
                         neural + sequenceOf(com.nekospeak.tts.data.ReaderVoiceChoice(basic, basic))
                     else neural
                 var spoke = false

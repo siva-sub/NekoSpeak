@@ -1,6 +1,7 @@
 package com.nekospeak.tts.ui.screens.onboarding
 
 import android.content.Context
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.KokoroVoiceCatalog
 import com.nekospeak.tts.data.ModelRepository
 import com.nekospeak.tts.data.VoiceDefinition
@@ -12,7 +13,8 @@ internal interface StarterDownloads {
 
 internal object LocalStarterDownloads : StarterDownloads {
     override fun installed(context: Context, id: String) =
-        id == "piper_en_US-amy-low" || ModelRepository.isInstalled(context, id)
+        DistributionModels.allows(id) &&
+            (id == "piper_en_US-amy-low" || ModelRepository.isInstalled(context, id))
 
     override suspend fun transfer(context: Context, id: String, progress: (com.nekospeak.tts.data.ModelFileProgress) -> Unit): String? {
         var error: String? = null
@@ -24,7 +26,8 @@ internal object LocalStarterDownloads : StarterDownloads {
 }
 
 internal fun starterVoices(context: Context, modelId: String): List<VoiceDefinition> =
-            if (modelId.startsWith("piper")) {
+            if (!DistributionModels.allows(modelId)) emptyList()
+            else if (modelId.startsWith("piper")) {
                 listOf(
                     com.nekospeak.tts.data
                         .VoiceDefinition("en_US-amy-low", "Amy (Low)", "Female", "US", null, null, "piper"),

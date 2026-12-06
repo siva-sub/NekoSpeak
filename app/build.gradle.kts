@@ -39,7 +39,32 @@ android {
 
     // :native builds the JNI bridges and packages the existing prebuilt binaries.
     sourceSets["main"].jniLibs.setSrcDirs(emptyList<String>())
-    if (fdroidBuild) sourceSets["main"].assets.srcDir(rootProject.file("build/fdroid/assets"))
+    if (fdroidBuild) {
+        val freeAssets = layout.buildDirectory.dir("generated/fdroidAssets")
+        val prepare = tasks.register<Sync>("prepareFdroidAssets") {
+            into(freeAssets)
+            from("src/main/assets") {
+                include("paradee/config.json", "paradee/onnx/paradee_int8.onnx", "licenses/paradee/**")
+                include("misaki/data/us_gold.json", "misaki/data/us_silver.json",
+                        "misaki/data/gb_gold.json", "misaki/data/gb_silver.json")
+            }
+            from(rootProject.file("build/fdroid/assets")) {
+                include("espeak-ng-data/**", "open_jtalk_dic/**", "licenses/**")
+            }
+            from("src/fdroid/assets")
+        }
+        sourceSets["main"].assets.setSrcDirs(listOf(freeAssets))
+        tasks.named("preBuild").configure { dependsOn(prepare) }
+        for (name in listOf("debug", "release")) {
+            sourceSets[name].manifest.srcFile("src/fdroid/AndroidManifest.xml")
+        }
+    }
+    // Matcha is an unregistered experiment; its LiteRT API requires Play AI Delivery.
+    if (!fdroidBuild) {
+        for (name in listOf("main", "test", "androidTest")) {
+            sourceSets[name].kotlin.srcDir("src/withLiteRt/$name/kotlin")
+        }
+    }
 
     signingConfigs {
         if (!fdroidBuild) create("release") {
@@ -114,6 +139,8 @@ kotlin {
     }
 }
 
+if (!fdroidBuild) apply(from = "src/withLiteRt/dependency.gradle.kts")
+
 dependencies {
     implementation(project(":core"))
     implementation(project(":g2p"))
@@ -125,9 +152,6 @@ dependencies {
     implementation(project(":runtime-onnx"))
     implementation(project(":engines"))
     implementation(project(":service"))
-
-    // ADR-006: additive graph backend; existing ONNX engines remain unchanged.
-    implementation(libs.litert)
 
     // AndroidX Core
     implementation(libs.androidx.core)

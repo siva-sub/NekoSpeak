@@ -27,7 +27,7 @@ class PrefsManager(
         }
 
         // Prefer the verified small graph on ARM64. Keep the existing Piper baseline on 32-bit devices.
-        val offlineStarter: String get() = if (android.os.Process.is64Bit() && android.os.Build.SUPPORTED_ABIS.contains("arm64-v8a"))
+        val offlineStarter: String get() = if (DistributionModels.offlineOnly || (android.os.Process.is64Bit() && android.os.Build.SUPPORTED_ABIS.contains("arm64-v8a")))
             SpeechModelIdentity.PARADEE_ENGLISH_ID else EngineSelection.BUNDLED_PIPER
 
         private const val PREFS_NAME = "nekospeak_prefs"
@@ -54,7 +54,7 @@ class PrefsManager(
 
         // Older Settings screens incorrectly let users select these helpers as engines.
         internal fun speechEngineId(id: String?): String =
-            when (id) {
+            if (DistributionModels.offlineOnly) SpeechModelIdentity.PARADEE_ENGLISH_ID else when (id) {
                 null, "moss_nano" -> EngineSelection.BUNDLED_PIPER
                 "kitten_nano" -> "kitten2_nano_en"
                 "libtashkeel", "misaki_bart", "misaki", "espeak", "espeak-ng" -> "kokoro_v1.0"
@@ -64,10 +64,10 @@ class PrefsManager(
 
     init {
         // Retiring an engine must not delete recordings or change any other saved selection.
-        if (prefs.getString(KEY_MODEL, null) == "kitten_nano") {
+        if (!DistributionModels.offlineOnly && prefs.getString(KEY_MODEL, null) == "kitten_nano") {
             prefs.edit().putString(KEY_MODEL, "kitten2_nano_en").putString(KEY_VOICE, SpeechModelDefaults.voice("kitten2_nano_en")).apply()
         }
-        if (prefs.getString(KEY_MODEL, null) == "moss_nano") {
+        if (!DistributionModels.offlineOnly && prefs.getString(KEY_MODEL, null) == "moss_nano") {
             prefs.edit().putString(KEY_MODEL, EngineSelection.BUNDLED_PIPER)
                 .putString(KEY_VOICE, EngineSelection.BUNDLED_VOICE).apply()
         }
@@ -88,7 +88,9 @@ class PrefsManager(
         }
 
     override var currentVoice: String
-        get() = prefs.getString(KEY_VOICE, null) ?: SpeechModelDefaults.voice(currentModel)
+        get() = prefs.getString(KEY_VOICE, null)?.takeIf {
+            !DistributionModels.offlineOnly || SpeechModelDefaults.acceptsVoice(currentModel, it)
+        } ?: SpeechModelDefaults.voice(currentModel)
         set(value) { selectModel(currentModel, value) }
 
     override var currentModel: String

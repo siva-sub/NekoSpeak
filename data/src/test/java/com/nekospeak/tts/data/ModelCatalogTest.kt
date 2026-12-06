@@ -5,6 +5,21 @@ import org.junit.Test
 
 class ModelCatalogTest {
     @Test fun languageComponentsAreNeverSelectableSpeechEngines() {
+        if (DistributionModels.offlineOnly) {
+            val starter = SpeechModelIdentity.PARADEE_ENGLISH_ID
+            assertEquals(listOf(starter), ModelRepository.models.map { it.id })
+            assertEquals(listOf(starter), ModelRepository.speechModels.map { it.id })
+            assertTrue(ModelRepository.languageComponents.isEmpty())
+            assertTrue(ModelRepository.isBundled(starter))
+            assertTrue(DistributionModels.permitsExternalId(starter))
+            for (id in listOf(EngineSelection.BUNDLED_PIPER, "pocket_v1", "mithi_tiny", "supertonic", "reverb_q8", PhononImport.ID, PhononLibrary.MULTI)) {
+                assertFalse(id, ModelRepository.isBundled(id))
+                assertFalse(id, DistributionModels.permitsExternalId(id))
+            }
+            assertTrue(PocketVoiceRepository.celebrityVoices.isEmpty())
+            assertTrue(VoiceDefinitions.CELEBRITY_VOICES.isEmpty())
+            return
+        }
         assertEquals(setOf("libtashkeel", "misaki_bart"), ModelRepository.languageComponents.map { it.id }.toSet())
         assertEquals(setOf("phonon_40m_en", "phonon_multi_onnx", "pocket_v1", "kitten2_nano_en", "kitten2_mini_en", "supertonic", "kokoro_v1.0", SpeechModelIdentity.PARADEE_ENGLISH_ID) + SpeechModelIdentity.indicModels + setOf("mithi_tiny", "mithi_edge", "mithi_flash", "reverb_q8"), ModelRepository.speechModels.map { it.id }.toSet())
         assertTrue(ModelRepository.speechModels.all { it.isSpeechEngine })
@@ -22,8 +37,10 @@ class ModelCatalogTest {
             assertFalse(SpeechModelDefaults.acceptsVoice(bank.id,"af_heart"))
             assertEquals(lang,ReaderVoices.voiceIdToLocale(SpeechModelDefaults.voice(bank.id)).language)
         }
-        val p = ModelRepository.models.single { it.id == PhononImport.ID }
-        assertTrue(p.files.all { it.downloadUrl.startsWith(PhononImport.MIRROR + "/") })
+        if (!DistributionModels.offlineOnly) {
+            val p = ModelRepository.models.single { it.id == PhononImport.ID }
+            assertTrue(p.files.all { it.downloadUrl.startsWith(PhononImport.MIRROR + "/") })
+        }
     }
 
     @Test fun presetsBelongToTheirOwnRelease() {
@@ -45,6 +62,12 @@ class ModelCatalogTest {
     }
 
     @Test fun staleComponentSelectionsRecoverWithoutChangingValidEngineIds() {
+        if (DistributionModels.offlineOnly) {
+            for (stale in listOf(null, "moss_nano", "pocket_v1", "piper_en_US-amy-low"))
+                assertEquals(SpeechModelIdentity.PARADEE_ENGLISH_ID, PrefsManager.speechEngineId(stale))
+            assertEquals(SpeechModelIdentity.PARADEE_ENGLISH_ID, PrefsManager.offlineStarter)
+            return
+        }
         assertEquals(EngineSelection.BUNDLED_PIPER, PrefsManager.speechEngineId(null))
         assertEquals(EngineSelection.BUNDLED_PIPER, PrefsManager.speechEngineId("moss_nano"))
         for (id in listOf( "libtashkeel", "misaki_bart", "misaki", "espeak", "espeak-ng")) {

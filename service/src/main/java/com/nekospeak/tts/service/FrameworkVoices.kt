@@ -4,6 +4,7 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.Voice
 import android.util.Log
 import com.nekospeak.tts.data.PrefsManager
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.ReaderVoices
 import com.nekospeak.tts.data.ReaderVoices.voiceIdToLocale
 import com.nekospeak.tts.engine.TtsEngine
@@ -28,7 +29,7 @@ internal class FrameworkVoices(
     ): Int {
         val bank=installed(prefs.currentModel)
         val availability=ReaderLocales.availability(prefs.currentModel,lang,country,bank.orEmpty())
-        if(english(lang) && (bank?.isEmpty()==true || availability<0))return TextToSpeech.LANG_AVAILABLE
+        if(!DistributionModels.offlineOnly && english(lang) && (bank?.isEmpty()==true || availability<0))return TextToSpeech.LANG_AVAILABLE
         return if(bank?.isEmpty()==true) TextToSpeech.LANG_MISSING_DATA else availability
     }
 
@@ -41,7 +42,8 @@ internal class FrameworkVoices(
             val model = prefs.currentModel
             val available = installed(model) ?: currentEngine?.takeIf { it.isInitialized() }?.getVoices()
                 ?: com.nekospeak.tts.data.VoiceDefinitions.getVoicesForModel(model).map { it.id }
-            if (english(lang) && available.none { voiceIdToLocale(it).language == "en" }) amy else if (available.isEmpty()) null else
+            if (DistributionModels.offlineOnly && ReaderLocales.availability(model, lang, country, available) < 0) return null
+            if (!DistributionModels.offlineOnly && english(lang) && available.none { voiceIdToLocale(it).language == "en" }) amy else if (available.isEmpty()) null else
                 ReaderVoices.defaultVoice(lang, country, available, prefs.currentVoice)
         } catch (e: Exception) {
             Log.e(TAG, "Error getting default voice", e)
@@ -53,7 +55,7 @@ internal class FrameworkVoices(
     // Returning LANG_COUNTRY_AVAILABLE (1) causes Android setLanguage and setVoice to fail.
     fun onIsValidVoiceName(voiceName: String?): Int {
         if (voiceName.isNullOrBlank()) return TextToSpeech.ERROR
-        if (voiceName == amy) return TextToSpeech.SUCCESS
+        if (!DistributionModels.offlineOnly && voiceName == amy) return TextToSpeech.SUCCESS
         val available = installed(prefs.currentModel) ?: currentEngine?.takeIf { it.isInitialized() }?.getVoices()
         val valid = available?.contains(voiceName)
             ?: com.nekospeak.tts.data.SpeechModelDefaults.acceptsVoice(prefs.currentModel, voiceName)
@@ -85,7 +87,7 @@ internal class FrameworkVoices(
         val model = prefs.currentModel
         val fixed = installed(model)
         val names = fixed ?: readyEngine()?.getVoices() ?: listOf(prefs.currentVoice)
-        return (if(names.none { voiceIdToLocale(it).language == "en" }) names+amy else names).map { name ->
+        return (if(!DistributionModels.offlineOnly && names.none { voiceIdToLocale(it).language == "en" }) names+amy else names).map { name ->
             val locale = voiceIdToLocale(name)
             Voice(
                 name,

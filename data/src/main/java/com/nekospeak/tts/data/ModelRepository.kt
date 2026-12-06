@@ -71,7 +71,7 @@ object ModelRepository {
         },
     )
 
-    val models =
+    val models = if (DistributionModels.offlineOnly) listOf(paradee) else
         listOf(
             paradee,
             MultilingualPhonon.model,
@@ -256,13 +256,22 @@ object ModelRepository {
             }.getOrDefault(false)
     }
 
-    fun isBundled(modelId: String) = modelId == SpeechModelIdentity.PARADEE_ENGLISH_ID || modelId == "mithi_tiny"
+    fun isBundled(modelId: String) = modelId == SpeechModelIdentity.PARADEE_ENGLISH_ID ||
+        (!DistributionModels.offlineOnly && modelId == "mithi_tiny")
 
     fun isInstalled(
         context: Context,
         modelId: String,
     ): Boolean {
-        if (isBundled(modelId)) return true // Verified assets are inside every APK.
+        if (DistributionModels.offlineOnly) {
+            if (!DistributionModels.allows(modelId)) return false
+            // Cheap discovery check; ParadeeEngine verifies both SHA-256 digests before use.
+            return paradee.files.all { part ->
+                val asset = "paradee/" + part.fileName.removePrefix("$PARADEE_DIRECTORY/")
+                try { context.assets.open(asset).use { it.read() >= 0 } } catch (_: IOException) { false }
+            }
+        }
+        if (isBundled(modelId)) return true
         val model = models.find { it.id == modelId } ?: return false
         return model.files.all { fileDef ->
             val file = ModelArtifacts(context.filesDir).resolve(fileDef.fileName)
@@ -282,6 +291,12 @@ object ModelRepository {
         onFileProgress: (ModelFileProgress) -> Unit,
         onComplete: (Boolean) -> Unit,
     ) = withContext(Dispatchers.IO) {
+        if (DistributionModels.offlineOnly) {
+            val ready = isInstalled(context, modelId)
+            if (!ready) downloadErrors[modelId] = "This offline edition only uses the Paradee files included in the app."
+            withContext(Dispatchers.Main) { onComplete(ready) }
+            return@withContext
+        }
         val model = models.find { it.id == modelId }
         if(!PhononTerms.allowed(context,modelId)){downloadErrors[modelId]="Review the Phonon model terms in Downloads before continuing.";withContext(Dispatchers.Main){onComplete(false)};return@withContext}
         if (isBundled(modelId)) {

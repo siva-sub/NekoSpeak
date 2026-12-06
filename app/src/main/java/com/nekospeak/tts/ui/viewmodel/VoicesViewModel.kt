@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Context
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.PrefsManager
 import com.nekospeak.tts.data.VoiceDefinitions
 import com.nekospeak.tts.support.SupportLogStore
@@ -86,9 +87,11 @@ class VoicesViewModel(
 
     init {
         loadVoices()
-        startPollLoop()
+        if (!DistributionModels.offlineOnly) {
+            startPollLoop()
+            observeEncodingStatus()
+        }
         observePrefsChanges()
-        observeEncodingStatus()
     }
 
     private fun observePrefsChanges() {
@@ -138,6 +141,7 @@ class VoicesViewModel(
     }
 
     fun downloadVoice(voice: Voice) {
+        if (DistributionModels.offlineOnly) return
         // Handle celebrity voices
         if (VoiceDefinitions.requiresDownload(voice.id)) {
             downloadCelebrityVoice(voice.id)
@@ -204,7 +208,7 @@ class VoicesViewModel(
                                     else -> 4
                                 }
                             },
-                    selectedVoiceId = voiceToSelect,
+                    selectedVoiceId = voiceToSelect.takeUnless { DistributionModels.offlineOnly && loaded.isEmpty() },
                 )
             }
             applyFilters()
@@ -225,7 +229,7 @@ class VoicesViewModel(
     }
 
     fun selectVoice(voiceId: String) {
-        val voice = allVoices.find { it.id == voiceId }
+        val voice = allVoices.find { it.id == voiceId } ?: return
 
         // Check if this is a celebrity voice that needs download
         if (VoiceDefinitions.requiresDownload(voiceId)) {
@@ -239,7 +243,7 @@ class VoicesViewModel(
         }
 
         // Only select if downloaded
-        if (voice != null && voice.downloadState == com.nekospeak.tts.data.DownloadState.Downloaded) {
+        if (voice.downloadState == com.nekospeak.tts.data.DownloadState.Downloaded) {
             _uiState.update { it.copy(selectedVoiceId = voiceId) }
             val prefs = PrefsManager.forApp(context)
             prefs.selectModel(voice.modelType, voiceId)
@@ -249,7 +253,7 @@ class VoicesViewModel(
     /**
      * Download a celebrity voice from HuggingFace.
      */
-    fun downloadCelebrityVoice(voiceId: String) {
+    private fun downloadCelebrityVoice(voiceId: String) {
         viewModelScope.launch {
             if (!pocketTransfers.add(voiceId)) return@launch
             fun showTransfer(state: com.nekospeak.tts.data.DownloadState) {
@@ -373,6 +377,7 @@ class VoicesViewModel(
     fun cloneVoice(draftId: String, name: String) = startClone(name) { draftId }
 
     private fun startClone(name: String, claimInput: () -> String) {
+        if (DistributionModels.offlineOnly) return
         viewModelScope.launch(kotlinx.coroutines.Dispatchers.IO) {
             encoderLock.withLock {
                 _uiState.update { it.copy(isLoading = true, cloneErrorMessage = null, processingStatus = "Encoding voice: $name (this may take a moment)...") }

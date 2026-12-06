@@ -64,7 +64,9 @@ internal fun ReadAloudOptions(chooseLanguage: () -> Unit) {
             }
             ReaderToggle(
                 "Allow basic offline voice",
-                "If no matching neural model is ready, use a simpler voice. When off, report missing speech instead. Nothing downloads automatically.",
+                if (DistributionModels.offlineOnly)
+                    "Use a simpler voice if Paradee is unavailable for English, Spanish, French or Hindi. Other languages are not supported."
+                else "If no matching neural model is ready, use a simpler voice. When off, report missing speech instead. Nothing downloads automatically.",
                 basic,
             ) {
                 basic = it

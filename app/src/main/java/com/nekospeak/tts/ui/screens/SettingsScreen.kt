@@ -15,6 +15,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.navigation.NavController
+import com.nekospeak.tts.data.DistributionModels
 import com.nekospeak.tts.data.ModelRepository
 import com.nekospeak.tts.data.SpeechModelDefaults
 import com.nekospeak.tts.data.SpeechModelIdentity
@@ -62,7 +63,7 @@ fun SettingsScreen(navController: NavController) {
             LifecycleResumeEffect(context) {
                 currentModel = prefs.currentModel
                 savedVoice = prefs.currentVoice
-                val load = scope.launch {
+                val load = if (DistributionModels.offlineOnly) null else scope.launch {
                     choices =
                         withContext(Dispatchers.IO) {
                             ModelRepository.speechModels.map {
@@ -81,7 +82,7 @@ fun SettingsScreen(navController: NavController) {
                                 )
                         }
                 }
-                onPauseOrDispose { load.cancel() }
+                onPauseOrDispose { load?.cancel() }
             }
             awaitingModel?.let { id -> com.nekospeak.tts.ui.screens.settings.PhononTermsDialog(id,{awaitingModel=null},{savedVoice=prefs.selectModel(id);currentModel=id;awaitingModel=null}) }
             if(!com.nekospeak.tts.data.PhononTerms.allowed(context,currentModel)) Button(onClick={awaitingModel=currentModel}){Text("Review Phonon terms to enable playback")}
@@ -91,9 +92,17 @@ fun SettingsScreen(navController: NavController) {
             SettingsSection(title = "Speech engine") {
                 SettingsItem(
                     title = "Set up a reading language",
-                    subtitle = "Choose a language, model and voice together",
+                    subtitle = if (DistributionModels.offlineOnly) "Choose a language and bundled voice" else "Choose a language, model and voice together",
                     onClick = { navController.navigate(Screen.Onboarding.route) },
                 )
+                if (DistributionModels.offlineOnly) {
+                    SettingsItem(
+                        title = "Choose a bundled voice",
+                        subtitle = "Paradee · ${readerVoiceName(context, currentModel, savedVoice)}",
+                        onClick = { navController.selectMainTab(Screen.Voices) },
+                    )
+                    return@SettingsSection
+                }
                 val piper = currentModel.startsWith("piper")
                 val voiceName =
                     remember(currentModel, savedVoice) {

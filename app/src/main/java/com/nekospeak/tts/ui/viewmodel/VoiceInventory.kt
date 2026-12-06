@@ -22,8 +22,11 @@ internal class VoiceInventory(private val context: Context, private val voiceDow
         )
 
     fun load(currentModel: String): List<Voice> {
+        if (!DistributionModels.allows(currentModel)) return emptyList()
+        val installed = ModelRepository.isInstalled(context, currentModel)
+        if (DistributionModels.offlineOnly && !installed) return emptyList()
         val voices = loadCatalog(currentModel)
-        if (currentModel.startsWith("piper") || ModelRepository.isInstalled(context, currentModel)) return voices
+        if (currentModel.startsWith("piper") || installed) return voices
         return voices.map { it.copy(downloadState = DownloadState.NotDownloaded) }
     }
 
@@ -54,7 +57,6 @@ internal class VoiceInventory(private val context: Context, private val voiceDow
 
             currentModel == SpeechModelIdentity.PARADEE_ENGLISH_ID || SpeechModelIdentity.from(currentModel) == SpeechModelIdentity.Kitten2 || currentModel == PhononImport.ID || SpeechModelIdentity.from(currentModel) in setOf(SpeechModelIdentity.IndicTiny, SpeechModelIdentity.Reverb, SpeechModelIdentity.Mithi) -> VoiceDefinitions.getVoicesForModel(currentModel).map { def ->
                 Voice(def.id, def.name, ReaderVoices.voiceIdToLanguageTag(def.id), def.gender, def.region,
-                    downloadState = if (ModelRepository.isInstalled(context, currentModel)) DownloadState.Downloaded else DownloadState.NotDownloaded,
                     modelType = currentModel)
             } + NativeCloneVoices.ids(context,currentModel).map{id->Voice(id,NativeCloneVoices.name(context,currentModel,id) ?: "Custom voice", ReaderVoices.voiceIdToLanguageTag(id),"Unknown","",downloadState=DownloadState.Downloaded,modelType=currentModel,
                 isCloned=currentModel == NativeCloneVoices.REVERB || PhononLibrary.entries.none { it.localId == id })}

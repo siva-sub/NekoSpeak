@@ -6,7 +6,8 @@ project("nekospeak")
 set(NEKO_JNI_INPUT "${CMAKE_CURRENT_SOURCE_DIR}/../jniLibs" CACHE PATH "Native engine input directory")
 
 if (NEKO_REQUIRE_SOURCE_INPUTS)
-    foreach(name ttsespeak openjtalk ptts_ffi phonon_jni reverb_render)
+    # The F-Droid edition does not ship the Phonon or Reverb runtimes.
+    foreach(name ttsespeak openjtalk)
         if (NOT EXISTS "${NEKO_JNI_INPUT}/${ANDROID_ABI}/lib${name}.so")
             message(FATAL_ERROR "Missing F-Droid native build output: ${ANDROID_ABI}/lib${name}.so")
         endif()

@@ -26,7 +26,9 @@ class ReaderPreferences(context: Context) {
 
     fun preferred(lang: String): ReaderVoiceChoice? {
         val v = prefs.getString(key(lang), null)?.split('|', limit = 2) ?: return null
-        return if (v.size == 2) ReaderVoiceChoice(v[0], v[1]) else null
+        if (v.size != 2 || !DistributionModels.allows(v[0])) return null
+        if (DistributionModels.offlineOnly && !SpeechModelDefaults.acceptsVoice(v[0], v[1])) return null
+        return ReaderVoiceChoice(v[0], v[1])
     }
 
     fun enabled(lang: String) = preferred(lang) != null && prefs.getBoolean("enabled.$lang", true)
@@ -48,7 +50,8 @@ class ReaderPreferences(context: Context) {
     }
 
     fun languages() =
-        prefs.all.keys.filter { it.startsWith("voice.") }.map { it.removePrefix("voice.") }.sorted()
+        prefs.all.keys.filter { it.startsWith("voice.") }.map { it.removePrefix("voice.") }
+            .filter { !DistributionModels.offlineOnly || preferred(it) != null }.sorted()
 
     fun forget(lang: String) {
         prefs.edit().remove(key(lang)).remove("enabled.$lang").apply()

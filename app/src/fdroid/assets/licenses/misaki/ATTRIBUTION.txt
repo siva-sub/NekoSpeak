@@ -1,0 +1,4 @@
+Misaki by Hexgrad — English (US and GB) gold and silver pronunciation dictionaries.
+Unmodified from https://github.com/hexgrad/misaki/tree/fba1236595f2d2bf21d414ba6e57d25256afada3/misaki/data
+The publisher licenses this revision under Apache License 2.0, included here.
+The F-Droid edition does not include the spaCy POS weights.

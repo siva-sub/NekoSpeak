@@ -28,8 +28,9 @@ object SetupLanguages {
             "pl" to "pl_male_standard",
             "pt" to "pt_female_standard",
         )
-    val codes =
-        (listOf("en") + indic.sorted() + kokoro.keys + SupertonicLocales.languages + reverb.keys)
+    val codes = if (DistributionModels.offlineOnly)
+        VoiceDefinitions.PARADEE_VOICES.map { ReaderVoices.voiceIdToLocale(it.id).language }.distinct()
+    else (listOf("en") + indic.sorted() + kokoro.keys + SupertonicLocales.languages + reverb.keys)
             .distinct()
 
     fun choices(language: String): List<SetupChoice> {
@@ -39,7 +40,7 @@ object SetupLanguages {
                 ?: return emptyList()
         return buildList {
             fun offer(model: String, voice: String) {
-                add(SetupChoice(model, voice))
+                if (DistributionModels.allows(model)) add(SetupChoice(model, voice))
             }
             if (lang == "en") offer(EngineSelection.BUNDLED_PIPER, "en_US-amy-low")
             if (lang in indic && lang != "en") offer("indic_tiny_$lang", "indic:$lang:female")

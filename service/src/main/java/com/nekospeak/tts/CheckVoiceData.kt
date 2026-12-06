@@ -32,12 +32,15 @@ class CheckVoiceData : Activity() {
         }
 
         val missing = installed?.isEmpty() == true
-        // Bundled Amy always services the initial English/system-locale handshake.
+        // The standard build also accepts an English handshake via bundled Piper.
         val ready=if(missing) arrayListOf<String>() else availableVoices
-        val english=listOf(java.util.Locale.US,java.util.Locale.getDefault()).filter { it.language=="en" && it.country.isNotEmpty() }.map { "eng-${it.isO3Country}" }
+        val english = if (com.nekospeak.tts.data.DistributionModels.offlineOnly) emptyList() else
+            listOf(java.util.Locale.US,java.util.Locale.getDefault()).filter { it.language=="en" && it.country.isNotEmpty() }.map { "eng-${it.isO3Country}" }
         result.putStringArrayListExtra(TextToSpeech.Engine.EXTRA_AVAILABLE_VOICES, ArrayList((ready+english).distinct()))
         result.putStringArrayListExtra(TextToSpeech.Engine.EXTRA_UNAVAILABLE_VOICES,if(missing)ArrayList(availableVoices-english.toSet()) else arrayListOf())
-        setResult(TextToSpeech.Engine.CHECK_VOICE_DATA_PASS, result)
+        val status = if (missing && com.nekospeak.tts.data.DistributionModels.offlineOnly)
+            TextToSpeech.Engine.CHECK_VOICE_DATA_FAIL else TextToSpeech.Engine.CHECK_VOICE_DATA_PASS
+        setResult(status, result)
         finish()
     }
 }
