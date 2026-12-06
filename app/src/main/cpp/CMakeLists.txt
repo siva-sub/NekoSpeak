@@ -6,6 +6,11 @@ project("nekospeak")
 set(NEKO_JNI_INPUT "${CMAKE_CURRENT_SOURCE_DIR}/../jniLibs" CACHE PATH "Native engine input directory")
 
 if (NEKO_REQUIRE_SOURCE_INPUTS)
+    # lld computes the build ID before AGP strips DWARF. Keep useful debug
+    # info without embedding the builder’s checkout, build or NDK paths.
+    add_compile_options("-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=/src/nekospeak"
+                        "-ffile-prefix-map=${CMAKE_ANDROID_NDK}=/ndk"
+                        "-fdebug-compilation-dir=.")
     # The F-Droid edition does not ship the Phonon or Reverb runtimes.
     foreach(name ttsespeak openjtalk)
         if (NOT EXISTS "${NEKO_JNI_INPUT}/${ANDROID_ABI}/lib${name}.so")
