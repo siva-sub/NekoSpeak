@@ -1,8 +1,8 @@
 # NekoSpeak for F-Droid
 
-The packaging branch builds an offline edition of NekoSpeak 1.5.9 (version code 26) for ARM64. It has the same application ID as the GitHub release (`com.nekospeak.tts`), but it is **not** a signed GitHub update. An APK signed by F-Droid cannot update a GitHub-signed installation in place. Do not uninstall a working installation just to try the candidate.
+The offline edition of NekoSpeak 1.5.9 (26) is ARM64-only. Its application ID and release signing certificate match the general GitHub APK; its bundled voices and permissions differ.
 
-This is an upstream request for [F-Droid inclusion](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/60902), not an F-Droid-signed or published release.
+The [upstream-signed offline APK](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-fdroid-arm64.apk) is available on GitHub. [F-Droid inclusion](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/60902) is still under review; publishing the reference APK on GitHub is not publication in F-Droid.
 
 ## What is in this edition?
 
@@ -16,7 +16,7 @@ The application sources are MIT. The combined F-Droid build links eSpeak NG (GPL
 
 Three independently built, unsigned APKs (upstream GitHub Actions, GitLab F-Droid CI and a local run of the F-Droid CI image) matched **byte for byte**: 51,192,592 bytes, SHA-256 `eafd6da2e4591d17e3861e7f846d2cfc332735b3e5f098736980b5d8ba8c6451`. The [MR pipeline](https://gitlab.com/sivasub987/fdroiddata/-/pipelines/3160271634) passed all nine jobs; its reports contained only informational entries. The standalone APK scan exited 0. An independent reader on Android 16 in airplane mode produced a 72,044-byte WAV (PCM peak 12,285) using `af_heart` from a test-signed copy.
 
-**Upstream signing is not enabled.** An ephemeral test key proved the v2/v3 signature could be transferred from the upstream APK to the independent build with matching signed output. Build Tools 37.0.0 required `apksigner sign --alignment-preserved true`: the default signing mode changed the ZIP layout and failed the transfer test. No release key was used and no signed release asset was published.
+The [signed reference](https://github.com/siva-sub/NekoSpeak/releases/download/v1.5.9/NekoSpeak-1.5.9-fdroid-arm64.apk) is 51,285,167 bytes; SHA-256 `3da4c8ff4d94f6b4176df6bc2d8f8351322b03d455d738cd0eadfbc0ed457c46`. The published v2/v3 signature verified on an [independently built GitLab APK](https://gitlab.com/sivasub987/fdroiddata/-/jobs/18692070273) using F-Droid’s verifier. The [signed-reference pipeline](https://gitlab.com/sivasub987/fdroiddata/-/pipelines/3172672908) passed all nine jobs and reported a reproducible build. Its binary, the public reference and the signed reconstruction were byte-identical ([signed verification record](verification/1.5.9-upstream-signature.json)).
 
 ## Previous verified recipe (before submodule migration)
 
@@ -57,11 +57,11 @@ Successful builds and scans alone did not establish reproducibility. Comparing t
 
 A repeatable unsigned APK is only the first step. For F-Droid to publish an upstream-signed build, it must verify the signature against its own build. The [general v1.5.9 APKs](https://github.com/siva-sub/NekoSpeak/releases/tag/v1.5.9) contain different code and voices and cannot serve as the reference. Do not pin a GitLab CI test certificate or sign a downloaded MR artifact.
 
-Before the **first F-Droid publication**, if the release owner chooses upstream signing:
+For each new offline release:
 
 1. Build this edition in an upstream-controlled checkout of the exact commit using the submitted recipe. Compare the untouched unsigned output with a separate F-Droid build; investigate any differences before signing.
 2. Sign a **copy** of that reviewed upstream output with the established NekoSpeak release key through the existing secure release process, using Build Tools 37.0.0 `apksigner sign --alignment-preserved true`. Keep the key and passwords out of the repository and issue tracker. Verify the signed copy using `apksigner verify --verbose --print-certs`. The SHA-256 fingerprint on the public v1.5.9 ARM64 release is `0f9e1865041815fa9a33b714a7281ce8c97eb1424686d7b446196b181d1f1c8a`.
-3. Publish the signed F-Droid edition as a **distinct asset**, without overwriting the general APKs. Pin the verified certificate using `AllowedAPKSigningKeys` and the exact asset URL using `Builds.binary` in downstream metadata. Verify that the public signed APK matches an independent unsigned build with `apksigcopier compare --unsigned signed-reference.apk independently-built-unsigned.apk`, then rerun downstream CI. Only then mark upstream-signed reproducible builds enabled.
+3. Publish the signed F-Droid edition as a **distinct asset**, without overwriting the general APKs. Pin the verified certificate using `AllowedAPKSigningKeys` and the exact asset URL using the versioned `Binaries` URL in downstream metadata. Verify that the public signed APK matches an independent unsigned build with `apksigcopier compare --unsigned signed-reference.apk independently-built-unsigned.apk`, then rerun downstream CI. The recipe must never fall back to the general-release APK or a different certificate.
 
 See [F-Droid’s signing and verification policy](https://f-droid.org/docs/Reproducible_Builds/).
 
