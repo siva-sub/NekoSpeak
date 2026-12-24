@@ -9,6 +9,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import com.nekospeak.tts.data.*
+import com.nekospeak.tts.i18n.Text
 
 @Composable internal fun PhononTermsDialog(model:String,onCancel:()->Unit,onAccepted:()->Unit){
     val context=LocalContext.current;val links=LocalUriHandler.current;var consent by remember(model){mutableStateOf(false)}

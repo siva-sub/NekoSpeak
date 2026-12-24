@@ -12,6 +12,7 @@ import androidx.compose.ui.unit.dp
 import com.nekospeak.tts.audio.NekoTtsPreviewSpeaker
 import com.nekospeak.tts.data.*
 import java.util.Locale
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 internal fun ReaderVoiceComparison(

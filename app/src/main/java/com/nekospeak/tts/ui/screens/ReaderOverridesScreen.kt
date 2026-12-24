@@ -14,6 +14,7 @@ import com.nekospeak.tts.data.*
 import java.util.Locale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import com.nekospeak.tts.i18n.Text
 
 internal fun modelName(id: String) =
     ModelRepository.speechModels.firstOrNull { it.id == id }?.name ?: id.removePrefix("piper_")

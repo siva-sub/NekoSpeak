@@ -24,6 +24,7 @@ import com.nekospeak.tts.ui.navigation.Screen
 import com.nekospeak.tts.ui.screens.onboarding.*
 import java.util.Locale
 import kotlinx.coroutines.launch
+import com.nekospeak.tts.i18n.Text
 
 private fun languageName(code: String): String {
     val locale = Locale.forLanguageTag(code)

@@ -27,6 +27,7 @@ import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
+import com.nekospeak.tts.i18n.Text
 
 private val REVERB_PRESETS = listOf(
     "de_female_standard",

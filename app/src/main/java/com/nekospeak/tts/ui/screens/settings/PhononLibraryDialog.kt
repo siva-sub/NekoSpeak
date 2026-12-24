@@ -9,6 +9,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.nekospeak.tts.data.PhononLibrary
 import kotlinx.coroutines.*
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 internal fun PhononLibraryDialog(

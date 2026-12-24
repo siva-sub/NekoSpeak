@@ -8,6 +8,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.nekospeak.tts.data.PrefsManager
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 internal fun CpuThreads(prefs: PrefsManager, kitten: Boolean = false) {

@@ -12,6 +12,7 @@ import com.nekospeak.tts.data.ModelRepository
 import com.nekospeak.tts.data.PhononImport
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import com.nekospeak.tts.i18n.Text
 
 private data class VoiceMethod(
     val id: String,

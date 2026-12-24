@@ -316,7 +316,7 @@ class VoicesViewModel(
             allVoices.filter { voice ->
                 val matchesSearch =
                     voice.name.lowercase().contains(query) ||
-                        voice.language.contains(query)
+                        voice.language.lowercase().contains(query)
 
                 val matchesLang = currentState.selectedLanguage?.let { it == voice.language } ?: true
                 val matchesGender = currentState.selectedGender?.let { it == voice.gender } ?: true
@@ -347,6 +347,9 @@ class VoicesViewModel(
         if (voiceId?.startsWith("indic:") == true || voiceId?.startsWith("mithi:") == true) {
             return com.nekospeak.tts.data.IndicSamples.byLanguage[voiceId.split(':')[1]] ?: "Please bring the red flowers inside."
         }
+        if (voiceId?.substringBefore('@')?.startsWith("supertonic_") == true && voiceId.substringAfter('@', "").startsWith("ru")) {
+            return "Привет, я NekoSpeak."
+        }
         val voice = allVoices.find { it.id == voiceId } ?: return "Hello, I am NekoSpeak."
         val lang = voice.language.lowercase()
 
@@ -362,6 +365,7 @@ class VoicesViewModel(
             lang.startsWith("vi") || lang.contains("vietnamese") -> "Xin chao, toi la NekoSpeak."
             lang.startsWith("hi") || lang.contains("hindi") -> "Namaste, main NekoSpeak hoon."
             lang.startsWith("pt") || lang.contains("portuguese") -> "Ola, eu sou o NekoSpeak."
+            lang.startsWith("ru") || lang.contains("russian") -> "Привет, я NekoSpeak."
             else -> "Hello, I am NekoSpeak."
         }
     }

@@ -10,6 +10,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.nekospeak.tts.i18n.Text
 
 internal data class EngineChoice(val id: String, val name: String, val description: String, val installed: Boolean)
 

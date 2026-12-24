@@ -22,6 +22,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.nekospeak.tts.data.DownloadState
 import com.nekospeak.tts.ui.viewmodel.Voice
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 fun VoiceCard(
