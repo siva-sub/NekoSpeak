@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import com.nekospeak.tts.data.PrefsManager
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 internal fun SupertonicSteps(prefs: PrefsManager) {

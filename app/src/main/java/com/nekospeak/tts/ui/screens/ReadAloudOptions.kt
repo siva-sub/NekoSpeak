@@ -12,6 +12,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import com.nekospeak.tts.data.*
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 internal fun ReadAloudOptions(chooseLanguage: () -> Unit) {

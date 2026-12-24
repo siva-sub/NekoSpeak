@@ -11,6 +11,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import com.nekospeak.tts.data.PrefsManager
+import com.nekospeak.tts.i18n.Localizer
 import com.nekospeak.tts.support.SupportCrashHandler
 import com.nekospeak.tts.support.SupportLogStore
 import com.nekospeak.tts.support.SupportReportManager
@@ -21,6 +22,7 @@ import com.nekospeak.tts.ui.theme.NekoSpeakTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Localizer.initialize(this)
         SupportCrashHandler.install(this)
         SupportReportManager.cleanupReports(this)
         SupportLogStore.log(this, "MainActivity", "Application UI started")

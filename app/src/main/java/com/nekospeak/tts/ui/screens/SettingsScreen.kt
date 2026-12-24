@@ -30,6 +30,8 @@ import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import com.nekospeak.tts.i18n.Text
+import com.nekospeak.tts.i18n.tr
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
@@ -151,6 +153,8 @@ fun SettingsScreen(navController: NavController) {
             HorizontalDivider()
             SettingsSection(title = "Appearance") {
                 Column {
+                    com.nekospeak.tts.i18n.AppLanguagePicker()
+                    Spacer(modifier = Modifier.height(16.dp))
                     var appTheme by remember { mutableStateOf(prefs.appTheme) }
                     var darkMode by remember { mutableStateOf(prefs.darkMode) }
 
@@ -251,10 +255,10 @@ fun SettingsScreen(navController: NavController) {
                                     }
                                 lastReport = report
                                 snackbarHostState.showSnackbar(
-                                    "Support report ready: ${report.name}",
+                                    tr("Support report ready: ${report.name}"),
                                 )
                             } catch (t: Throwable) {
-                                snackbarHostState.showSnackbar("Failed to generate support report")
+                                snackbarHostState.showSnackbar(tr("Failed to generate support report"))
                             } finally {
                                 generatingReport = false
                             }
@@ -271,7 +275,7 @@ fun SettingsScreen(navController: NavController) {
                         if (report == null || !report.exists()) {
                             scope.launch {
                                 snackbarHostState.showSnackbar(
-                                    "No support report yet. Generate one first.",
+                                    tr("No support report yet. Generate one first."),
                                 )
                             }
                             return@SettingsItem
@@ -282,7 +286,7 @@ fun SettingsScreen(navController: NavController) {
                             SupportShareHelper.shareReport(context, report)
                         } catch (t: Throwable) {
                             scope.launch {
-                                snackbarHostState.showSnackbar("Unable to share support report")
+                                snackbarHostState.showSnackbar(tr("Unable to share support report"))
                             }
                         }
                     },
@@ -299,7 +303,7 @@ fun SettingsScreen(navController: NavController) {
                             SupportShareHelper.openIssue(context, reportName)
                         } catch (t: Throwable) {
                             scope.launch {
-                                snackbarHostState.showSnackbar("Unable to open GitHub bug form")
+                                snackbarHostState.showSnackbar(tr("Unable to open GitHub bug form"))
                             }
                         }
                     },

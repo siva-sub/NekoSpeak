@@ -12,6 +12,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.nekospeak.tts.data.*
 import kotlinx.coroutines.*
+import com.nekospeak.tts.i18n.Text
 
 @Composable
 internal fun NativeCloneControls(model: String, voice: String, onSelect: (String) -> Unit) {

@@ -30,6 +30,8 @@ import com.nekospeak.tts.ui.viewmodel.Voice
 import com.nekospeak.tts.ui.viewmodel.VoicesViewModel
 import kotlinx.coroutines.launch
 import java.util.Locale
+import com.nekospeak.tts.i18n.Text
+import com.nekospeak.tts.i18n.tr
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -47,7 +49,7 @@ fun VoicesScreen(
 
     // Test Speech State
     val previewModel = uiState.model ?: prefs.currentModel
-    var testText by remember(previewModel) { mutableStateOf(com.nekospeak.tts.data.IndicSamples.byLanguage[previewModel.removePrefix("indic_tiny_")] ?: "Hello, I am NekoSpeak.") }
+    var testText by remember(previewModel) { mutableStateOf(com.nekospeak.tts.data.IndicSamples.byLanguage[previewModel.removePrefix("indic_tiny_")] ?: if (com.nekospeak.tts.i18n.Localizer.language == "ru") "Привет, я NekoSpeak." else "Hello, I am NekoSpeak.") }
     var tts: TextToSpeech? by remember { mutableStateOf(null) }
     var ttsReady by remember { mutableStateOf(false) }
     var ttsInitFailed by remember { mutableStateOf(false) }
@@ -84,7 +86,7 @@ fun VoicesScreen(
     }
 
     LaunchedEffect(ttsInitFailed) {
-        if (ttsInitFailed) snackbarHostState.showSnackbar("Could not connect to NekoSpeak's speech service. Reopen Voices to retry.")
+        if (ttsInitFailed) snackbarHostState.showSnackbar(tr("Could not connect to NekoSpeak's speech service. Reopen Voices to retry."))
     }
     // Loading a catalog is read-only. Only a user selection may change speech preferences.
     LaunchedEffect(uiState.selectedVoiceId) {
@@ -102,7 +104,7 @@ fun VoicesScreen(
     LaunchedEffect(uiState.cloneErrorMessage) {
         val message = uiState.cloneErrorMessage
         if (!message.isNullOrBlank()) {
-            snackbarHostState.showSnackbar(message)
+            snackbarHostState.showSnackbar(tr(message))
             viewModel.clearCloneError()
         }
     }
@@ -110,7 +112,7 @@ fun VoicesScreen(
     LaunchedEffect(uiState.cloneNotice) {
         uiState.cloneNotice?.let { notice ->
             val saved = uiState.newPocketVoice
-            if(snackbarHostState.showSnackbar(notice,actionLabel="Use voice",withDismissAction=true,duration=SnackbarDuration.Long)==SnackbarResult.ActionPerformed && saved!=null){
+            if(snackbarHostState.showSnackbar(tr(notice),actionLabel=tr("Use voice"),withDismissAction=true,duration=SnackbarDuration.Long)==SnackbarResult.ActionPerformed && saved!=null){
                 prefs.selectModel("pocket_v1");prefs.currentVoice=saved;viewModel.clearFilters();viewModel.loadVoices()
             }
             viewModel.clearCloneNotice()
@@ -197,7 +199,7 @@ fun VoicesScreen(
                                         if (!success) {
                                             scope.launch {
                                                 snackbarHostState.showSnackbar(
-                                                    "Speech synthesis failed. Check that this engine is downloaded.",
+                                                    tr("Speech synthesis failed. Check that this engine is downloaded."),
                                                 )
                                             }
                                         }
@@ -206,7 +208,7 @@ fun VoicesScreen(
 
                             if (speakResult == TextToSpeech.ERROR) {
                                 scope.launch {
-                                    snackbarHostState.showSnackbar("Unable to play preview speech")
+                                    snackbarHostState.showSnackbar(tr("Unable to play preview speech"))
                                 }
                             }
                         },
@@ -536,7 +538,7 @@ fun VoicesScreen(
             if(model=="pocket_v1")showCloneOptionsSheet=true else nativeClone=model
         },onDownload={model->showCustomVoices=false;navController.navigate(com.nekospeak.tts.ui.navigation.Screen.ModelManager.route+"?filter="+android.net.Uri.encode(model))})
         nativeClone?.let { model -> key(model) { com.nekospeak.tts.ui.screens.settings.NativeCloneDialog(model,onClose={nativeClone=null},onSelect={ id ->
-            prefs.selectModel(model);prefs.currentVoice=id;viewModel.clearFilters();viewModel.loadVoices();scope.launch{snackbarHostState.showSnackbar("Voice saved and selected. Tap Speak to try it.")}
+            prefs.selectModel(model);prefs.currentVoice=id;viewModel.clearFilters();viewModel.loadVoices();scope.launch{snackbarHostState.showSnackbar(tr("Voice saved and selected. Tap Speak to try it."))}
         }) } }
         // Voice Cloning Options Sheet
         if (showCloneOptionsSheet) {

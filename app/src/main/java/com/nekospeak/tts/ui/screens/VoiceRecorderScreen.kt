@@ -33,6 +33,7 @@ import androidx.core.content.ContextCompat
 import com.nekospeak.tts.ui.components.AudioRecorder
 import java.io.IOException
 import kotlinx.coroutines.launch
+import com.nekospeak.tts.i18n.Text
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
